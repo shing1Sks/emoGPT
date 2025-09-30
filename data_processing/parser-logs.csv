@@ -1,0 +1,938 @@
+request_id,created_at,status_code,time_to_first_token,time_to_completion,model,api_key_id,input_tokens,input_non_cached_tokens,input_cached_tokens,input_audio_seconds,output_tokens
+req_01k5yj89s4et0b1hfwk20n9ny2,1758741145380,200,0.265553,0.318801,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,356,356,0,0,30
+req_01k5yj87rhfnvst0cb15c150ff,1758741143313,429,0,0.000647,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.498s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj878tesxbz7cwh2fbespz,1758741142810,200,0.263556,0.444421,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,332,332,0,0,100
+req_01k5yj8589fnrv2635nqqy42ba,1758741140745,429,0,0.000585,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.496s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj84rhessrrjr05prkrb1a,1758741140241,200,0.275703,0.457232,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,935,935,0,0,100
+req_01k5yj82rcesrtmm3za3je4zbk,1758741138188,429,0,0.001204,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.003s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj81s7fnhv7b2srcz7j638,1758741137191,200,0.925987,0.945522,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,11
+req_01k5yj80r8fng8kw9c1nfg389d,1758741136136,429,0,0.000749,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 591ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj7zc6fne8t4ctk8drd26y,1758741134726,200,1.3025039999999999,1.334206,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,18
+req_01k5yj7xayfnartfcjfggppsht,1758741132638,429,0,0.000637,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.618s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj7wz0fna9gx433va67smw,1758741132256,200,0.259038,0.305568,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,26
+req_01k5yj7tynfn9bzty8k32eges3,1758741130197,429,0,0.000775,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.547s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj7tggesht5g89ktmfpm15,1758741129744,200,0.263521,0.388536,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,328,328,0,0,70
+req_01k5yj7rgdejqamvyhd2j72x9p,1758741127693,429,0,0.000889,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.667s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj7r61fn789r0tjccmpr3g,1758741127361,200,0.259875,0.276407,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,10
+req_01k5yj7qs8fn791q9a1vea66n6,1758741126952,200,0.260218,0.293396,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,19
+req_01k5yj7qdjfn7a3p0ch5khp385,1758741126578,200,0.259735,0.288545,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,252,252,0,0,17
+req_01k5yj7q0sfn6sv86wve487hjr,1758741126169,200,0.262555,0.356064,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,361,361,0,0,52
+req_01k5yj7pmzescrdghjfby6dpj3,1758741125791,200,0.264246,0.328513,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,324,324,0,0,36
+req_01k5yj7p6vejnb751yjbmv3x1f,1758741125339,200,0.25878,0.397482,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,313,313,0,0,77
+req_01k5yj7nwhejm97cgy8xdw3qq6,1758741125009,200,0.257491,0.285086,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,16
+req_01k5yj7nhpesatr03d3mcr1t8z,1758741124662,200,0.258464,0.299702,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,23
+req_01k5yj7n20fn5bh89vkc1vy7qe,1758741124160,200,0.263068,0.44471,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,412,412,0,0,100
+req_01k5yj7mpqesa82x4aq9tfw4ye,1758741123799,200,0.261539,0.291889,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,298,298,0,0,17
+req_01k5yj7mbmfn4s9gyj8cjs4stp,1758741123444,200,0.257225,0.289677,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,19
+req_01k5yj7m0jfn4tbe7yn2hccajh,1758741123090,200,0.260919,0.275387,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,247,247,0,0,9
+req_01k5yj7kh4fn3b89bcffbttdzk,1758741122596,200,0.258774,0.44012,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,403,403,0,0,100
+req_01k5yj7k74fn2scghf031gqgb7,1758741122276,200,0.257125,0.268905,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,259,259,0,0,7
+req_01k5yj7jw5fn2vkst8gag6x8rs,1758741121925,200,0.258409,0.273646,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,9
+req_01k5yj7jgafn29vcdf703h7w8k,1758741121546,200,0.257307,0.327552,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,292,292,0,0,39
+req_01k5yj7hndfn18sp1k8k4zs60s,1758741120685,200,0.785342,0.807889,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,13
+req_01k5yj7gsvejbrvm847czyg534,1758741119803,200,0.80784,0.833237,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,306,306,0,0,15
+req_01k5yj7gd0fn0b4hm16dxmmhsg,1758741119392,200,0.258336,0.358758,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,56
+req_01k5yj7g16fn0a59canrhh6hvy,1758741119014,200,0.255985,0.328935,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,40
+req_01k5yj7fnzejav7hbfa2xrt6mn,1758741118655,200,0.262989,0.310085,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,317,317,0,0,27
+req_01k5yj7f7sfmzbq3wzsh7s8v41,1758741118201,200,0.26265,0.407407,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,359,359,0,0,80
+req_01k5yj7exbes1sezk71m1qzz57,1758741117867,200,0.262803,0.284762,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,13
+req_01k5yj7ef6erzrxpfg0gpnbg46,1758741117414,200,0.264186,0.395494,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,374,374,0,0,73
+req_01k5yj7e1tej9vhkv9enmpjrrs,1758741116986,200,0.256149,0.311773,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,31
+req_01k5yj7dgyerys9mjsfk60nb9n,1758741116446,200,0.265221,0.413883,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,414,414,0,0,82
+req_01k5yj7d3yfmwvh0gzagr1wcry,1758741116030,200,0.256744,0.270955,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,253,253,0,0,8
+req_01k5yj7cq7fmwss94vss1bfn2e,1758741115623,200,0.259171,0.333725,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,42
+req_01k5yj7c9qfmwb3amhf8p272xs,1758741115191,200,0.261181,0.376995,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,356,356,0,0,64
+req_01k5yj7bybfmvsnfcscmyfc636,1758741114827,200,0.261448,0.297473,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,21
+req_01k5yj5gtxepsbczwd3hsd5sa7,1758741054301,200,0.261548,0.29919,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,21
+req_01k5yj5et6epqa82ndc2q3rpf5,1758741052230,429,0,0.001135,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.664s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj5efpfjgs5ap9h7bhc0my,1758741051894,200,0.258712,0.28792,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,17
+req_01k5yj5cfnephsk3e33embz9n2,1758741049845,429,0,0.001097,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.625s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj5c3xepht6b7tv71z6jaa,1758741049469,200,0.265822,0.324345,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,394,394,0,0,33
+req_01k5yj5a3repg9y6wdhkjj0q0a,1758741047416,429,0,0.001171,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.085s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj5975efp8sw3hcff63wvs,1758741046501,200,0.784895,0.848458,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,36
+req_01k5yj576nepfa7fdnfndbhjh4,1758741044437,429,0,0.001072,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.643s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj56vhfj9vtqjnb7k1007p,1758741044081,200,0.256542,0.285823,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,16
+req_01k5yj54vgepdrmsh1djcr0kan,1758741042032,429,0,0.001211,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.622s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj54fpepdvnte8qhkq0xbz,1758741041654,200,0.265025,0.317962,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,30
+req_01k5yj52fqepc8x6a3bszcj4b3,1758741039607,429,0,0.001279,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.553s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj521rfj2rbm04cefntxsy,1758741039160,200,0.261246,0.397461,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,76
+req_01k5yj501rfj1ak7c84qqvrax1,1758741037112,429,0,0.000619,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.637s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj4zpcef8bh7b892kegjpq,1758741036748,200,0.259524,0.300589,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,288,288,0,0,23
+req_01k5yj4z99epaak0gp09621ft3,1758741036329,200,0.273241,0.366094,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,680,680,0,0,52
+req_01k5yj4yw0fhztdkkqy3kxej4h,1758741035904,200,0.25794,0.318573,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,294,294,0,0,34
+req_01k5yj4ye6fhysbq8n92xzgbcd,1758741035462,200,0.263124,0.354283,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,377,377,0,0,51
+req_01k5yj4y3tep9brymyd517zfw4,1758741035130,200,0.260063,0.282208,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,287,287,0,0,13
+req_01k5yj4xqsfhybrw7kxh0seydj,1758741034745,200,0.259255,0.2885,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,253,253,0,0,17
+req_01k5yj4xd6fhy8ctg89r0w0fjk,1758741034406,200,0.259208,0.288773,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,250,250,0,0,17
+req_01k5yj4wzrfhyb7h3b9shfjfx3,1758741033976,200,0.262108,0.37656,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,327,327,0,0,63
+req_01k5yj4wkmef2ve1xkrdr5aczn,1758741033588,200,0.261057,0.337728,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,412,412,0,0,43
+req_01k5yj4w67ep6t74jzdtqf9m5n,1758741033159,200,0.2625,0.374443,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,62
+req_01k5yj4vssfhvrc0m4ya0b3t74,1758741032761,200,0.259422,0.346129,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,383,383,0,0,48
+req_01k5yj4vfgef2tnn221t90hgrs,1758741032432,200,0.258366,0.27847,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,12
+req_01k5yj4v47ep4vd7rf7kea87vz,1758741032071,200,0.263573,0.302769,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,22
+req_01k5yj4tqgef197at9s2nyd9nm,1758741031664,200,0.256281,0.301562,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,25
+req_01k5yj4tc7ef0r6mpsmkd1wzn5,1758741031303,200,0.258179,0.30767,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,309,309,0,0,28
+req_01k5yj4t1vep1sbeapc08mxrs0,1758741030971,200,0.2615,0.282967,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,264,264,0,0,13
+req_01k5yj4sq5eeyaegksethj4cq9,1758741030629,200,0.258622,0.280647,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,13
+req_01k5yj4sbmeexrh5ne37kpte1q,1758741030260,200,0.262346,0.323313,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,34
+req_01k5yj4rz0ep19zbegw5jsb535,1758741029856,200,0.259019,0.337303,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,44
+req_01k5yj4rjnfhr9fxdvmq7ca6he,1758741029461,200,0.267829,0.3375,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,331,331,0,0,38
+req_01k5yj4r7heevv2w05gv14d9a8,1758741029105,200,0.260128,0.279122,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,11
+req_01k5yj4qwxeevt7g2fdb4rebf3,1758741028765,200,0.261778,0.282452,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,12
+req_01k5yj4qhreevtqxtawk4592gt,1758741028408,200,0.259949,0.30454,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,273,273,0,0,25
+req_01k5yj4q31fhqtz5mp6hxvaw7v,1758741027937,200,0.262054,0.380552,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,66
+req_01k5yj4pkmep093we0wsrth5h3,1758741027444,200,0.261962,0.304503,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,24
+req_01k5yj4p61fhpvtvnmb884yg29,1758741027009,200,0.258382,0.332851,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,337,337,0,0,41
+req_01k5yj4nv3fhpben3n5cwdc3ve,1758741026659,200,0.257844,0.293586,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,20
+req_01k5yj4ngyfhnt3rhq3md1fxqq,1758741026334,200,0.257238,0.277455,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,11
+req_01k5yj4n5efhnrts7nn5c6bddx,1758741025966,200,0.262254,0.315729,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,325,325,0,0,30
+req_01k5yj4mnvenw87a8zhe77s7d8,1758741025467,200,0.266361,0.437871,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,564,564,0,0,95
+req_01k5yj2sgxff099rkr0jva45sg,1758740964893,200,0.260693,0.299407,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,308,308,0,0,22
+req_01k5yj2qgwejk8e5wmjhy8fz8q,1758740962844,429,0,0.001135,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.494s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj2q12ebf8ggjrvv355js4,1758740962338,200,0.265269,0.445221,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,422,422,0,0,100
+req_01k5yj2p0dfetvwk8mmz49xjah,1758740961293,429,0,0.000848,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 800ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj2mtwejh8fvfvejbkx3jb,1758740960092,200,0.954343,1.050939,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,377,377,0,0,54
+req_01k5yj2jsaejcr9yaabzg2y46d,1758740957994,429,0,0.001204,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.618s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj2jdbejcbcqaznaz47w08,1758740957611,200,0.263128,0.323298,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,371,371,0,0,34
+req_01k5yj2gd7fekrbzgtyvvfq97z,1758740955559,429,0,0.000686,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.526s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj2fyceb7rzft9b25h0ahf,1758740955084,200,0.306768,0.380402,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,294,294,0,0,41
+req_01k5yj2dydej7bf3pbcc8gsxcr,1758740953037,429,0,0.001888,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.559s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj2dgmfeh8hnevs4s6009x,1758740952596,200,0.261282,0.38998,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,355,355,0,0,71
+req_01k5yj2bgjfef9fm9d1q925yx3,1758740950546,429,0,0.00069,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.576s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj2b39feert0nv0hzyhyth,1758740950121,200,0.260488,0.305021,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,300,300,0,0,25
+req_01k5yj2937fedvv1ckp6d2kxny,1758740948071,429,0,0.000601,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.609s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yj28pzfedbqznetmsw2fqk,1758740947679,200,0.262961,0.337337,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,313,313,0,0,42
+req_01k5yj285feara28vdmrddqab2,1758740947119,200,0.39941,0.476736,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,297,297,0,0,43
+req_01k5yj27k0febvx2syvs00gk9w,1758740946528,200,0.486707,0.496302,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,6
+req_01k5yj273xeaqb8dafq7fe38d6,1758740946045,200,0.339731,0.432023,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,51
+req_01k5yj26q4eap96p5n75na1spa,1758740945636,200,0.326075,0.355472,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,17
+req_01k5yj26a1ehtvx1spx90nmtw6,1758740945217,200,0.261277,0.357266,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,299,299,0,0,53
+req_01k5yj25x2eht821gc8myyvht3,1758740944802,200,0.262853,0.346187,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,281,281,0,0,46
+req_01k5yj25gjfe7swkxw90h61wy7,1758740944402,200,0.261679,0.291016,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,17
+req_01k5yj255zehsbpvzm50gvhkge,1758740944063,200,0.26099,0.28623,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,345,345,0,0,15
+req_01k5yj24t8eakvzysvxmxjhxhw,1758740943688,200,0.259485,0.31683,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,324,324,0,0,32
+req_01k5yj24cgfe5vgxmsx7k9g2a9,1758740943248,200,0.259178,0.387297,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,324,324,0,0,71
+req_01k5yj23x5fe4vnkx3znh60wvt,1758740942757,200,0.259266,0.440057,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,100
+req_01k5yj23fmeagba1r9kgnfdz1p,1758740942324,200,0.261726,0.32724,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,272,272,0,0,36
+req_01k5yj235neafarswdrt1r4vgh,1758740942005,200,0.258158,0.269439,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,7
+req_01k5yj22r7eaetz0ft36q33ytv,1758740941575,200,0.260354,0.362986,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,338,338,0,0,57
+req_01k5yj22daehrb2n6r30tv8bda,1758740941226,200,0.263321,0.290634,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,16
+req_01k5yj21y5fe392nbfny63syh1,1758740940741,200,0.257871,0.319292,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,288,288,0,0,35
+req_01k5yj21htehqvahj7zd7a117t,1758740940346,200,0.260013,0.346227,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,48
+req_01k5yj2173ehqvv2gy7h3rb213,1758740940003,200,0.259349,0.285198,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,15
+req_01k5yj20vmfe2by9s75mfcpvh5,1758740939636,200,0.260379,0.311803,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,29
+req_01k5yj20gkehpv7nasax7ram07,1758740939283,200,0.264723,0.304604,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,23
+req_01k5yj2040ea9r1r2tpenrkf4r,1758740938880,200,0.261294,0.351484,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,325,325,0,0,50
+req_01k5yj1zsrea8vj25g236t0yed,1758740938552,200,0.258685,0.276522,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,11
+req_01k5yj1zd9fe19eykhqfxrcbkz,1758740938153,200,0.265328,0.345654,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,468,468,0,0,45
+req_01k5yj1yy1ea89cjpw30yc05fn,1758740937665,200,0.258943,0.316128,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,281,281,0,0,32
+req_01k5yj1yhdfdzsxqjhk537qfbd,1758740937261,200,0.258396,0.348485,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,304,304,0,0,50
+req_01k5yj1y65fdzrc7naqaqwz0fb,1758740936901,200,0.257756,0.275695,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,11
+req_01k5yj1xt1ea891ff911q9qgay,1758740936513,200,0.264109,0.332962,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,464,464,0,0,39
+req_01k5yj1xcqehhrpz6gyt8v9c19,1758740936087,200,0.258478,0.30545,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,26
+req_01k5yj1wyrfdw8fncv0gtexg2g,1758740935640,200,0.257616,0.392955,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,323,323,0,0,75
+req_01k5yj01safbeakc27ev3344vn,1758740875050,200,0.264336,0.444779,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,456,456,0,0,100
+req_01k5yj00pref59nypanrq6kms5,1758740873944,429,0,0.00131,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 205ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yhzyyne78sv4gqdhsayw9v,1758740872149,200,1.637033,1.673246,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,21
+req_01k5yhzwyqef1apawm7aazmcd8,1758740870103,429,0,0.001155,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.62s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yhzwjte75s9pt4t9m7syze,1758740869722,200,0.261321,0.330898,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,287,287,0,0,38
+req_01k5yhztj2eezrcjcavnnwwj7n,1758740867650,429,0,0.001111,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.635s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yhzt6meezampqkx1e9mcn4,1758740867284,200,0.267153,0.309596,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,24
+req_01k5yhzr6afb2s1pk4qxxpqbks,1758740865226,429,0,0.000886,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.548s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yhzqr5ees9vy82z8dp8hyv,1758740864773,200,0.261743,0.350237,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,312,312,0,0,49
+req_01k5yhznr1faysmm2fxwktz8yz,1758740862721,429,0,0.000649,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.65s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yhznd3e6ks5parymj0vr99,1758740862371,200,0.261245,0.299474,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,22
+req_01k5yhzkd4e6gbkmefyfqsct2d,1758740860324,429,0,0.000946,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.596s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yhzk0eeej9a96mvv7chjy2,1758740859918,200,0.315423,0.354278,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,22
+req_01k5yhzh0he6db3kjvkk87f6qn,1758740857873,429,0,0.000894,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.675s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yhzgpbeecss5shktn26the,1758740857547,200,0.259144,0.277783,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,11
+req_01k5yhzgase6csjb1yvfntxsjn,1758740857177,200,0.262454,0.31706,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,329,329,0,0,30
+req_01k5yhzfzhe6cvn7nnry14n06b,1758740856817,200,0.256758,0.310615,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,30
+req_01k5yhzfn5e6c8q7tf5hmppxba,1758740856485,200,0.257386,0.283984,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,256,256,0,0,15
+req_01k5yhzf7beecax1d21rrhce2b,1758740856043,200,0.264212,0.3866,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,68
+req_01k5yhzevfe6bsxmb4h9czmtq6,1758740855663,200,0.2578,0.323712,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,37
+req_01k5yhzefme6bbjajndjps34sj,1758740855284,200,0.259415,0.33257,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,41
+req_01k5yhze4zfapae7jdxaate0ze,1758740854943,200,0.261988,0.286708,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,14
+req_01k5yhzdthfan9mvs4ebyf8pfr,1758740854609,200,0.257861,0.28661,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,302,302,0,0,16
+req_01k5yhzdche6abxz3fwr3x1syg,1758740854161,200,0.279933,0.391157,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,904,904,0,0,62
+req_01k5yhzd09ee98j6mhjd6xw36m,1758740853769,200,0.26604,0.341086,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,372,372,0,0,42
+req_01k5yhzckgee88mbzr6g35pxqr,1758740853360,200,0.263845,0.358304,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,301,301,0,0,53
+req_01k5yhzc9hee7rddahpbdfcxw1,1758740853041,200,0.258784,0.273583,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,249,249,0,0,9
+req_01k5yhzbxxe67acf4e2k4h8aej,1758740852669,200,0.26221,0.324221,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,35
+req_01k5yhzbhcee6sd0wmg8acf5x9,1758740852268,200,0.263121,0.294321,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,18
+req_01k5yhzb6te66t5zznn2pyhpyq,1758740851930,200,0.262301,0.294596,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,19
+req_01k5yhzapqe66rx7jpp1db26h9,1758740851415,200,0.259895,0.4274,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,328,328,0,0,93
+req_01k5yhzac9ee59zvy1rn91bvfp,1758740851081,200,0.258337,0.285758,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,15
+req_01k5yhza25faetv3hgz7esja2r,1758740850757,200,0.256554,0.27851,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,12
+req_01k5yhz9nje65t1zp7j543yfv8,1758740850354,200,0.262556,0.317653,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,312,312,0,0,31
+req_01k5yhz9a1e659q7m9p40py0m2,1758740849985,200,0.263243,0.314744,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,329,329,0,0,29
+req_01k5yhz8x4ee3866jbvscpe9jr,1758740849572,200,0.265542,0.362159,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,347,347,0,0,54
+req_01k5yhz8dke649nh0310w5n4aj,1758740849075,200,0.26519,0.446915,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,547,547,0,0,100
+req_01k5yhz820fads2a5zzg63235t,1758740848704,200,0.281871,0.321013,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,22
+req_01k5yhz7ngee0sn6sxdexgaecp,1758740848304,200,0.266651,0.348395,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,335,335,0,0,46
+req_01k5yhz7a3facv0maw8d6pjjmp,1758740847939,200,0.259416,0.312703,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,30
+req_01k5yhz6zje62vjthhts3c9et2,1758740847602,200,0.260971,0.289934,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,16
+req_01k5yhz6n8fac8j0yv55zt44bk,1758740847272,200,0.261334,0.277179,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,248,248,0,0,9
+req_01k5yhz69yfabrgvw6bz2dhsd5,1758740846910,200,0.257629,0.314656,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,32
+req_01k5yhz5q9edwrpngq2e4bws86,1758740846313,200,0.265357,0.443779,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,99
+req_01k5yhxap9e2nbtqt7c25bd3qj,1758740785865,200,0.258427,0.278554,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,12
+req_01k5yhxabbeamvjhqyvawt2fs5,1758740785515,200,0.26473,0.282761,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,305,305,0,0,11
+req_01k5yhx9zzeak8z1rymnr2gwtd,1758740785151,200,0.259857,0.284131,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,257,257,0,0,14
+req_01k5yhx9eye2jtekc7yyv87pd9,1758740784606,200,0.283848,0.464046,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,1096,1096,0,0,100
+req_01k5yhx90deaht58q6twkwdw7k,1758740784141,200,0.260885,0.344868,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,47
+req_01k5yhx8h5eah872zx4rs3fq6t,1758740783653,200,0.264775,0.381256,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,65
+req_01k5yhx83teagaexy6b6ngsans,1758740783226,200,0.259982,0.324579,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,281,281,0,0,36
+req_01k5yhx7s9e2g8dka9arrec84g,1758740782889,200,0.262263,0.28369,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,12
+req_01k5yhx7c4eadbvhe34x55r70m,1758740782468,200,0.261925,0.372577,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,367,367,0,0,62
+req_01k5yhx6z4ead8nwh8d7wmqz7h,1758740782052,200,0.261005,0.310954,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,306,306,0,0,28
+req_01k5yhx6k8eacrsms8gwke2bjn,1758740781672,200,0.261271,0.337833,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,405,405,0,0,42
+req_01k5yhx65ae2er1a688qn1c3t0,1758740781226,200,0.260402,0.311918,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,29
+req_01k5yhx5pweaarqry8m59bteqq,1758740780764,200,0.266007,0.412593,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,372,372,0,0,82
+req_01k5yhx5b0eaa9nh89nybvv6pm,1758740780384,200,0.261315,0.317836,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,328,328,0,0,32
+req_01k5yhx4y9f6sawnc29b7rde3s,1758740779977,200,0.261444,0.361407,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,56
+req_01k5yhx4jff6s8fz08fm0dvcph,1758740779599,200,0.264093,0.32868,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,396,396,0,0,36
+req_01k5yhx45pea9t2mryba0q48jf,1758740779190,200,0.265107,0.355628,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,332,332,0,0,50
+req_01k5yhx3sce2782hwm31zcrxt3,1758740778796,200,0.261409,0.346274,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,320,320,0,0,47
+req_01k5yhx3d8ea7v5rx7za71s3sg,1758740778408,200,0.262007,0.272184,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,249,249,0,0,6
+req_01k5yhx315f6qbd35z5x0w1s91,1758740778021,200,0.263256,0.336304,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,354,354,0,0,41
+req_01k5yhx2m1ea7ba98bstedh9dn,1758740777601,200,0.2648,0.348605,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,342,342,0,0,46
+req_01k5yhx24wea6bnpwqcgwgtgs6,1758740777116,200,0.270409,0.433485,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,629,629,0,0,90
+req_01k5yhx0gbe229amgb0tnffnz5,1758740775435,200,0.277323,0.457324,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,996,996,0,0,100
+req_01k5yhx04sea38k8qnj5ccfhnw,1758740775065,200,0.263991,0.320826,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,32
+req_01k5yhwznfea2smeg7hjdvz2tz,1758740774575,200,0.263958,0.386078,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,321,321,0,0,68
+req_01k5yhwz3xe20bw0rtpps6zm14,1758740774013,200,0.261576,0.350349,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,408,408,0,0,49
+req_01k5yhwypff6h9fy8zkhy7b99x,1758740773583,200,0.262979,0.35515,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,309,309,0,0,51
+req_01k5yhwa85e108q8a5jwje2y7z,1758740752645,200,0.262051,0.383177,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,323,323,0,0,67
+req_01k5yhw9vae10b3bf6m9akhm3a,1758740752234,200,0.261011,0.321936,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,278,278,0,0,34
+req_01k5yhw9eke0zv6xtj0ptdwr53,1758740751827,200,0.262202,0.351155,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,284,284,0,0,50
+req_01k5yhw91xf5ftxe7e1gpb1kg1,1758740751421,200,0.259655,0.292829,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,321,321,0,0,19
+req_01k5yhw8cje0xvb5hrcf3zehde,1758740750738,200,0.269515,0.45042,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,803,803,0,0,100
+req_01k5yhq0jceyhtjdxkf8p3gq7h,1758740578892,200,0.353491,0.390021,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,244,244,0,0,21
+req_01k5yhq063e1st6dgfcyy2s9nw,1758740578499,200,0.270603,0.337517,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,604,604,0,0,37
+req_01k5yhpzv7fsb9xxwgnh9ww7k2,1758740578151,200,0.260608,0.292768,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,256,256,0,0,18
+req_01k5yhpzbkeyha8cj0jwsmdmt5,1758740577651,200,0.260486,0.441819,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,332,332,0,0,100
+req_01k5yhpyvkeygrjgdnqgc9m6fj,1758740577139,200,0.263002,0.44456,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,419,419,0,0,100
+req_01k5yh50n1ekd845gg51874p61,1758739989153,200,0.26413,0.33165,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,250,250,0,0,38
+req_01k5yh4ymyekc89etaja9mfd90,1758739987102,429,0,0.000857,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.57s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh4y7ffc196x97jee5q8e4,1758739986671,200,0.265782,0.373276,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,320,320,0,0,60
+req_01k5yh4w7efpgbb2536pzeysrm,1758739984622,429,0,0.001304,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.607s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh4vv4fc09czt0kb1mry0w,1758739984228,200,0.260183,0.341475,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,45
+req_01k5yh4ttbfc09gt9gs7se7x3v,1758739983179,429,0,0.000918,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 282.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh4s4nekba1qx2t4wk0xwt,1758739981461,200,1.6004559999999999,1.660352,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,33
+req_01k5yh4q1ffpf8heazr8yqfsb7,1758739979311,429,0,0.001203,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.547s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh4pkafbz8b00bd6ck5djf,1758739978858,200,0.263807,0.401003,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,407,407,0,0,76
+req_01k5yh4mk8ekatbjmet1hgsacf,1758739976808,429,0,0.00079,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.643s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh4m83ekar821z94zvqwqs,1758739976451,200,0.263864,0.282873,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,248,248,0,0,11
+req_01k5yh4j82fpebkpz3dzn02gmw,1758739974402,429,0,0.001414,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.557s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh4ht6fpe8egw8gjjwz5xq,1758739973958,200,0.26374,0.380712,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,370,370,0,0,65
+req_01k5yh4ft0eka8aep31qzjtcnq,1758739971904,429,0,0.00064,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.587s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh4fd3fbxb8f7bfwt67q9r,1758739971491,200,0.263492,0.285263,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,13
+req_01k5yh4eynfbxbdkd940267k1t,1758739971029,200,0.267127,0.408992,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,403,403,0,0,78
+req_01k5yh4eggfbws6je7z6m99wz9,1758739970576,200,0.260493,0.40323,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,313,313,0,0,79
+req_01k5yh4e5mek9shz7v111ffc96,1758739970228,200,0.259498,0.280415,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,264,264,0,0,12
+req_01k5yh4dtffbw87dgtezdr2kr8,1758739969871,200,0.263735,0.302367,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,242,242,0,0,22
+req_01k5yh4dfzek9skxktxjvveyne,1758739969535,200,0.257606,0.282035,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,257,257,0,0,14
+req_01k5yh4d4jek98y6frdq9thz0z,1758739969170,200,0.261106,0.299412,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,22
+req_01k5yh4cq9fpcrbbrmycnkggdk,1758739968745,200,0.262656,0.291576,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,252,252,0,0,17
+req_01k5yh4cbqek9abqj652n2pdf2,1758739968375,200,0.259899,0.300462,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,243,243,0,0,23
+req_01k5yh4c02fpcrmeycy9w576ba,1758739968002,200,0.263923,0.323246,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,349,349,0,0,33
+req_01k5yh4bg1fpcv0tm1wrzz8wnp,1758739967489,200,0.265042,0.445689,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,517,517,0,0,100
+req_01k5yh4b2gfpcsqvje8z8k2jp8,1758739967056,200,0.267118,0.376233,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,338,338,0,0,61
+req_01k5yh4anqfpcrwz6vbq3bsjff,1758739966647,200,0.259117,0.301521,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,256,256,0,0,24
+req_01k5yh4a7fek99f4fy7jv729bf,1758739966191,200,0.263703,0.358499,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,385,385,0,0,53
+req_01k5yh49s8ek9b1vwp3q17jd5t,1758739965736,200,0.270688,0.386481,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,294,294,0,0,64
+req_01k5yh49defbt8akmemny7xtvx,1758739965358,200,0.261694,0.322861,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,313,313,0,0,34
+req_01k5yh48wwfbsr56tb3at5avye,1758739964828,200,0.264755,0.445011,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,502,502,0,0,100
+req_01k5yh48btfbstjfqb0cvt2cm0,1758739964282,200,0.265797,0.446735,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,407,407,0,0,100
+req_01k5yh4804ek9bhj6qqb3rgrxp,1758739963908,200,0.259172,0.304281,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,25
+req_01k5yh47p0fbsa5eq09c7v3q5k,1758739963584,200,0.26183,0.270927,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,6
+req_01k5yh476eek9avmm09k1pkcv5,1758739963086,200,0.265522,0.446436,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,313,313,0,0,100
+req_01k5yh46pnek9bfnk25x72sns5,1758739962581,200,0.267019,0.447483,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,652,652,0,0,100
+req_01k5yh46byek98ewqxtdhzh5gp,1758739962238,200,0.25762,0.289446,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,247,247,0,0,18
+req_01k5yh4610fpb9gc3fwwv88wrh,1758739961888,200,0.261877,0.294556,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,19
+req_01k5yh45pkfbrs8z608sdp4nyv,1758739961555,200,0.259483,0.283147,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,14
+req_01k5yh45bgek98sgjze412v9jc,1758739961200,200,0.259722,0.299058,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,259,259,0,0,22
+req_01k5yh44ypfpass267scmat0mq,1758739960790,200,0.261587,0.349765,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,280,280,0,0,49
+req_01k5yh44eyfparcvryz2vxqwe4,1758739960286,200,0.265567,0.447426,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,386,386,0,0,100
+req_01k5yh4444fpasapnaf4knc73e,1758739959940,200,0.260132,0.298705,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,22
+req_01k5yh43msfparfqy1v59c1y0x,1758739959449,200,0.264005,0.430989,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,363,363,0,0,92
+req_01k5yh28knek29sq2jb0fgym9g,1758739898997,200,0.263883,0.296159,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,255,255,0,0,18
+req_01k5yh26k5fp3bf3m99fvjxdga,1758739896933,429,0,0.001193,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.596s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh266hek1rgfnbswfvxhfn,1758739896529,200,0.261003,0.308023,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,247,247,0,0,26
+req_01k5yh2448fp398qvrqshc0zp6,1758739894408,429,0,0.001224,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.637s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh23rwfp29pd5s70nnwwnc,1758739894044,200,0.262205,0.312461,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,245,245,0,0,28
+req_01k5yh21rwfbcswzqdf6vf3z49,1758739891996,429,0,0.000929,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh219cfbcs9jhrcjanbg6h,1758739891500,200,0.264322,0.442636,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,332,332,0,0,99
+req_01k5yh1z9cejxsd1qa3x574am9,1758739889452,429,0,0.000703,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.464s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh1yrmejxrvy8sfsmedzp1,1758739888916,200,0.267227,0.43278,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,429,429,0,0,92
+req_01k5yh1wpqfnyvktrxcknxvb0f,1758739886807,429,0,0.001447,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.526s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh1w7xfbabxv7yd206ga9f,1758739886333,200,0.26447,0.311052,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,26
+req_01k5yh1v74fnytq5hr8mx8aqkk,1758739885284,429,0,0.001276,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 921ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh1t5dejwbax6bmzn4ev4b,1758739884205,200,0.906449,1.022265,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,481,481,0,0,64
+req_01k5yh1r4yejwbsf16qk4tvep4,1758739882142,429,0,0.000724,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.579s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yh1qqsfb882aehs80zcs32,1758739881721,200,0.261343,0.366695,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,59
+req_01k5yh1qbcfnxr8nd8f9mb925k,1758739881324,200,0.264088,0.292155,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,16
+req_01k5yh1pwhejts0j0bs1peftbn,1758739880849,200,0.262499,0.368355,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,309,309,0,0,59
+req_01k5yh1pe1fb8b8m4bxp79157b,1758739880385,200,0.261112,0.405585,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,332,332,0,0,80
+req_01k5yh1nysfnxbhqah4nw0jekp,1758739879897,200,0.266087,0.423537,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,87
+req_01k5yh1nd0ejst1x1pnx6gatb4,1758739879328,200,0.295517,0.46887,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,434,434,0,0,96
+req_01k5yh1mvpfnwa7cv7zq0t3svk,1758739878774,200,0.270493,0.45133,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,474,474,0,0,100
+req_01k5yh1mefejsv2g89a5q19406,1758739878351,200,0.266452,0.371176,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,569,569,0,0,58
+req_01k5yh1m2afnw9yjb0y9f3264k,1758739877962,200,0.267165,0.319477,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,296,296,0,0,29
+req_01k5yh1knyfnw9sgter1t61pg8,1758739877566,200,0.260515,0.34025,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,45
+req_01k5yh1kanfb6bma5x24w4b9xz,1758739877205,200,0.263426,0.281192,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,10
+req_01k5yh1jyvfnvrvh8remx2a5zx,1758739876827,200,0.260876,0.313971,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,30
+req_01k5yh1jkeejsrqryfb8j1zvxd,1758739876462,200,0.26287,0.310787,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,240,240,0,0,27
+req_01k5yh1j0kfnvtmf3sn567qr90,1758739875859,200,0.265543,0.446532,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,372,372,0,0,100
+req_01k5yh1hhxfnvrz5e5gts0aamd,1758739875389,200,0.264137,0.412716,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,373,373,0,0,82
+req_01k5yh1h45ejsvcv21qpse5e1r,1758739874949,200,0.261041,0.334132,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,41
+req_01k5yh1gpwfnvt3k46h6pjrnc8,1758739874524,200,0.282341,0.319301,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,21
+req_01k5yh1g7sfb5s2pmey0d75brb,1758739874041,200,0.261421,0.383617,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,297,297,0,0,68
+req_01k5yh1fqpfb5tj28ckphzr35c,1758739873526,200,0.266285,0.448022,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,572,572,0,0,100
+req_01k5yh1fazfnvv46yhvfmzprqn,1758739873119,200,0.265895,0.29543,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,17
+req_01k5yh1exffnvrm31pgdnsssma,1758739872687,200,0.262948,0.370057,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,382,382,0,0,60
+req_01k5yh1ejhfnvsayb30ddrj8c5,1758739872337,200,0.260152,0.294664,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,20
+req_01k5yh1e4afb4t9asvqpn5y8nx,1758739871882,200,0.267024,0.403454,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,400,400,0,0,76
+req_01k5yh1dsrfnvrtaj21vkd615s,1758739871544,200,0.265678,0.281586,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,239,239,0,0,9
+req_01k5yh1d6tfnvvmqf4yqx17h9g,1758739870938,200,0.266194,0.446624,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,389,389,0,0,100
+req_01k5yh1crdejsacer8t2f58ppc,1758739870477,200,0.264521,0.288347,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,241,241,0,0,14
+req_01k5yh1c9rejs8c9st145s1hy5,1758739870008,200,0.262267,0.401886,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,341,341,0,0,77
+req_01k5yh1bt5ejsa7x4wdnfxvt2s,1758739869509,200,0.259901,0.438558,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,324,324,0,0,99
+req_01k5yh1bc4ejs9f9s541es9sba,1758739869060,200,0.263857,0.393694,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,459,459,0,0,72
+req_01k5yh1az6fnvrh3mc0fe0j0ft,1758739868646,200,0.265619,0.306726,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,296,296,0,0,23
+req_01k5ygzfwsfa8ajtawftchb4jc,1758739808153,200,0.295734,0.32155,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,240,240,0,0,15
+req_01k5ygzdw0ej1vkw3vd2xd7qx5,1758739806080,429,0,0.00061,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.522s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygzdd1ej1s5tsx3dpfh7eq,1758739805601,200,0.264285,0.419728,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,346,346,0,0,86
+req_01k5ygzbcxfa6t4dfy33xtseyf,1758739803549,429,0,0.00098,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.627s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygzb18ej1rs7q4mnq83576,1758739803176,200,0.26159,0.320442,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,33
+req_01k5ygz90xej1s9kacymbd5ch9,1758739801117,429,0,0.000727,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.585s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygz8kwfa694cah8rbbagjj,1758739800700,200,0.269746,0.325475,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,328,328,0,0,32
+req_01k5ygz6k1ej0ry4p655mfbtvk,1758739798625,429,0,0.000759,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.505s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygz63jej0tapqqcm4cwtyp,1758739798130,200,0.270303,0.438862,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,414,414,0,0,93
+req_01k5ygz43cfn79669h17g28w9w,1758739796076,429,0,0.001413,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.568s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygz3nvfn7b4dwsye8hzjpb,1758739795643,200,0.270556,0.382823,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,278,278,0,0,62
+req_01k5ygz1njfn7avkhs7ptmm719,1758739793586,429,0,0.001132,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.588s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygz18nfn79kbsv31t2e6a3,1758739793173,200,0.268681,0.350657,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,475,475,0,0,46
+req_01k5ygyz8eej0b5f7gb5nfz2jw,1758739791118,429,0,0.000831,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.659s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygyyxqfn69j13tctg2vqac,1758739790775,200,0.260439,0.291423,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,18
+req_01k5ygyyg2ej08ac3qyep1f821,1758739790338,200,0.2621,0.388999,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,352,352,0,0,70
+req_01k5ygyy47ej0apr84f7vk3qh2,1758739789959,200,0.261089,0.302421,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,245,245,0,0,23
+req_01k5ygyxppfa58kxy4fre3h99a,1758739789526,200,0.270096,0.36311,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,321,321,0,0,52
+req_01k5ygyx9nfn5tsw7zs1qfja4d,1758739789109,200,0.262642,0.363451,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,56
+req_01k5ygywtffa59tc0ese2xfhsr,1758739788623,200,0.261505,0.393359,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,332,332,0,0,73
+req_01k5ygywbxej092gq3n1fmmgvh,1758739788157,200,0.261182,0.418566,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,322,322,0,0,87
+req_01k5ygyw0pej08besnq76cvste,1758739787798,200,0.261576,0.297834,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,21
+req_01k5ygyvgrehzszfnnknx4evy3,1758739787288,200,0.27686,0.457377,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,612,612,0,0,100
+req_01k5ygyv54fa48erdq91rf3qkr,1758739786916,200,0.273839,0.321697,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,300,300,0,0,27
+req_01k5ygytqtfa3rwe3c58kj24ts,1758739786490,200,0.268218,0.378666,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,61
+req_01k5ygytcyfa3szbcpzkny3y4b,1758739786142,200,0.267662,0.294568,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,16
+req_01k5ygysvgehyrxs8g4kka6ew0,1758739785584,200,0.352291,0.501738,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,358,358,0,0,83
+req_01k5ygysc8fa3910ba3ykmzqad,1758739785096,200,0.26317,0.432446,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,331,331,0,0,94
+req_01k5ygyrwrfn2spa3xbtcnqcdy,1758739784600,200,0.269788,0.449894,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,562,562,0,0,100
+req_01k5ygyrejehxvan48rz4ctpta,1758739784146,200,0.260286,0.313551,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,30
+req_01k5ygyqzhehxvzyg4fqcg0dsn,1758739783665,200,0.259913,0.432884,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,96
+req_01k5ygyqjxfa2t8w42m1a28fgm,1758739783261,200,0.261542,0.354027,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,325,325,0,0,51
+req_01k5ygyq3fehxafjffmtw124m9,1758739782767,200,0.262673,0.442442,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,100
+req_01k5ygypksfa1stxjc1gmk06tb,1758739782265,200,0.271659,0.440488,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,387,387,0,0,94
+req_01k5ygyp3qehx9a430s6nyr0t8,1758739781751,200,0.270851,0.346304,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,378,378,0,0,42
+req_01k5ygynpmehx981cnqx5gan58,1758739781332,200,0.260534,0.336546,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,291,291,0,0,43
+req_01k5ygyn6vfn1s59fcqc8vna9h,1758739780827,200,0.268142,0.353693,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,47
+req_01k5ygymqbfa1vze5vj12ez2w6,1758739780331,200,0.264975,0.446994,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,439,439,0,0,100
+req_01k5ygyma3ehxb6bf3nyfedj89,1758739779907,200,0.262234,0.324245,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,308,308,0,0,35
+req_01k5ygykswfn1bvz2dywe6g1gg,1758739779388,200,0.270753,0.43279,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,318,318,0,0,90
+req_01k5ygykecehwtgd70ffgspg92,1758739779020,200,0.26106,0.310503,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,281,281,0,0,28
+req_01k5ygyk3wehwrm02s84bzn3c3,1758739778684,200,0.260626,0.281609,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,247,247,0,0,12
+req_01k5ygyjn7fn19ntkjmxjc2czd,1758739778215,200,0.263293,0.35937,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,299,299,0,0,53
+req_01k5ygyj9sehwvhzr8240pvbt0,1758739777849,200,0.261801,0.310885,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,27
+req_01k5ygwq7behgb4jb7v784k90d,1758739717355,200,0.26503,0.345629,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,45
+req_01k5ygwn6pehfr7hd6frmgkq8b,1758739715286,429,0,0.00063,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.613s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygwmtff99svapp7rdqgaxz,1758739714895,200,0.271818,0.327295,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,429,429,0,0,31
+req_01k5ygwkspehfrtdw2ah27qn67,1758739713846,429,0,0.000604,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 917.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygwjqvehfr6kerbghgm3af,1758739712763,200,0.944084,1.029497,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,278,278,0,0,48
+req_01k5ygwhpwehf8was6hp5qge1f,1758739711708,429,0,0.000739,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 877ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygwgkrfmb887sa8t6ay7mv,1758739710584,200,1.041582,1.073239,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,18
+req_01k5ygwekffmavktp8s9ak334c,1758739708527,429,0,0.001329,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.423s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygwe1efvytfkcn1f9jjd79,1758739707950,200,0.264037,0.444637,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,379,379,0,0,100
+req_01k5ygwc10fmaazkd47zcngmav,1758739705888,429,0,0.001229,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.571s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygwbkkfvybfv545g4tzmb4,1758739705459,200,0.260293,0.365876,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,291,291,0,0,58
+req_01k5ygw9kafm9t1e2tzd72ng19,1758739703402,429,0,0.001378,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.533s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygw94nfm9v8beaxqqqt67y,1758739702933,200,0.260778,0.364745,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,58
+req_01k5ygw74mehcb4v391vdwvw0v,1758739700884,429,0,0.000706,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.51s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygw6naehba1s2fcppcrgd3,1758739700394,200,0.26063,0.43044,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,335,335,0,0,94
+req_01k5ygw69qfm8tnaxpd1rxynxd,1758739700023,200,0.263629,0.319929,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,365,365,0,0,31
+req_01k5ygw5wzehb8gy8hd91zz11d,1758739699615,200,0.258424,0.35918,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,56
+req_01k5ygw5gaehb94t28kbqmp54t,1758739699210,200,0.260587,0.311362,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,29
+req_01k5ygw52kfm890gy538np84ax,1758739698771,200,0.264022,0.298895,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,250,250,0,0,19
+req_01k5ygw4nhfm8b1b5n8sxde2re,1758739698353,200,0.261698,0.36958,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,304,304,0,0,60
+req_01k5ygw49heh98kwzs0j0k8ngc,1758739697969,200,0.25987,0.325945,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,37
+req_01k5ygw3wrfvvbm58884akadwa,1758739697560,200,0.262295,0.352181,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,349,349,0,0,50
+req_01k5ygw3d3eh99r1mwwspy9asw,1758739697060,200,0.264865,0.44564,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,451,451,0,0,100
+req_01k5ygw30ffvvawgsqf6hkrcxn,1758739696655,200,0.259849,0.346184,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,255,255,0,0,48
+req_01k5ygw2h0fm7rgqbcgzhw2wxj,1758739696160,200,0.282903,0.443981,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,89
+req_01k5ygw21afm7swmyvvdn07vnb,1758739695658,200,0.268577,0.449438,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,584,584,0,0,100
+req_01k5ygw1nvfvtr55t6chwk7gd3,1758739695291,200,0.260733,0.316546,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,31
+req_01k5ygw1a3fvt8hmnyznntsmkz,1758739694915,200,0.262488,0.314321,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,29
+req_01k5ygw0vxeh8aqqynvt8avnr4,1758739694461,200,0.261737,0.396559,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,332,332,0,0,75
+req_01k5ygw0dpeh8axvf7xa6yan3e,1758739694006,200,0.287214,0.403257,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,315,315,0,0,64
+req_01k5ygw032eh8am7ckqt3t4cx4,1758739693666,200,0.259173,0.287344,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,237,237,0,0,16
+req_01k5ygvzkffvsseh9btwvkc457,1758739693167,200,0.268444,0.448356,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,379,379,0,0,100
+req_01k5ygvz87fvrtnqh2y0ptjx96,1758739692807,200,0.278651,0.308433,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,829,829,0,0,17
+req_01k5ygvyvsfm6a5ntpjx44rsea,1758739692409,200,0.261037,0.34456,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,47
+req_01k5ygvyenfm5tt8nkzwgj131c,1758739691989,200,0.263623,0.349014,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,48
+req_01k5ygvxwxeh68zh8hfajnkbg3,1758739691421,200,0.271357,0.451845,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,545,545,0,0,100
+req_01k5ygvxfvfvrb5fbmzqmsvyaq,1758739691003,200,0.306724,0.335076,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,240,240,0,0,16
+req_01k5ygvx4yfvr9qn5w44ezjy34,1758739690654,200,0.258539,0.290602,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,241,241,0,0,18
+req_01k5ygvwskfvrb1aws2vd707j9,1758739690291,200,0.262101,0.311149,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,288,288,0,0,28
+req_01k5ygvwcwfvr9dktec9bx0rnt,1758739689884,200,0.260527,0.359694,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,294,294,0,0,55
+req_01k5ygvvygeh4ae77h762h8zeq,1758739689424,200,0.263664,0.35431,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,51
+req_01k5ygvvhefvr82hz2gmvpgjvw,1758739689006,200,0.263494,0.36833,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,58
+req_01k5ygvv5mfm2vj2faqcte72rb,1758739688628,200,0.268631,0.322396,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,256,256,0,0,30
+req_01k5ygvtnyeh3t8qnn60wrce59,1758739688126,200,0.271797,0.453178,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,484,484,0,0,100
+req_01k5ygsymyekjs9v0j3yy53f24,1758739626654,200,1.058011,1.238568,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,374,374,0,0,100
+req_01k5ygswmeftgtkbwfh7zztmzc,1758739624590,429,0,0.001089,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.505s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygsw4xfettpg85dt2wh0dt,1758739624093,200,0.267714,0.448762,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,376,376,0,0,100
+req_01k5ygst4rftfvd101qntdkd18,1758739622040,429,0,0.001072,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.536s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygssp7ftett9dz2vzmsb9w,1758739621575,200,0.269734,0.405424,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,517,517,0,0,75
+req_01k5ygsqmpekgszsdpr8xkqc09,1758739619478,429,0,0.00081,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygsq4nfesbqmxd4z4eeh7p,1758739618965,200,0.272857,0.453187,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,775,775,0,0,100
+req_01k5ygsn4rftcssw36mjc953ze,1758739616920,429,0,0.001031,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.618s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygsmrtftctkdb96wc91aw2,1758739616538,200,0.277852,0.334568,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,32
+req_01k5ygsjrrfersxncsqn8e1n8n,1758739614488,429,0,0.001179,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.474s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygsj89ftbrjbe6b5z5zjpg,1758739613961,200,0.263773,0.44451,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,392,392,0,0,100
+req_01k5ygsg82fersjgdpetwhgmyv,1758739611906,429,0,0.001235,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.578s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygsftvekebyky3x2c9z6ym,1758739611483,200,0.269826,0.351676,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,45
+req_01k5ygsdtsekebs07x40x3t7sx,1758739609433,429,0,0.000651,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.642s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygsdfjekdsykstvyq81ygd,1758739609074,200,0.259351,0.309639,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,28
+req_01k5ygsczhfervavknxcqkq5tx,1758739608561,200,0.264339,0.444647,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,424,424,0,0,100
+req_01k5ygsckffertafcrr5gtb2x6,1758739608175,200,0.260652,0.332499,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,40
+req_01k5ygsc5sekcakbhx01srssth,1758739607737,200,0.265971,0.384422,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,346,346,0,0,66
+req_01k5ygsbp1feqr8bkhv1rzyxdb,1758739607233,200,0.263062,0.443885,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,447,447,0,0,100
+req_01k5ygsbahft88jsak85j4qgv1,1758739606865,200,0.264755,0.319418,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,255,255,0,0,31
+req_01k5ygsazsft7tamda8evvtgc0,1758739606521,200,0.268296,0.277783,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,6
+req_01k5ygsag9ft7t2rm8k8h349md,1758739606025,200,0.267692,0.448009,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,364,364,0,0,100
+req_01k5ygsa2bft7s2gbpxgft42ts,1758739605579,200,0.2619,0.34487,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,46
+req_01k5ygs9qwekc8wndwakr5cmz2,1758739605244,200,0.26345,0.279687,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,236,236,0,0,10
+req_01k5ygs9agekbt4g3jhefdenb9,1758739604816,200,0.261968,0.327136,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,350,350,0,0,37
+req_01k5ygs8tqfeq8fd7vec86p4yj,1758739604311,200,0.2666,0.446675,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,488,488,0,0,100
+req_01k5ygs8dsekbbzmxeh40z1qwh,1758739603897,200,0.264258,0.362723,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,305,305,0,0,54
+req_01k5ygs82eft6a2by5x3rrarza,1758739603534,200,0.260708,0.313857,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,30
+req_01k5ygs7gjft5sda37g7s6j0pm,1758739602962,200,0.277365,0.454049,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,944,944,0,0,98
+req_01k5ygs70zekbb1cynhnkwke7c,1758739602463,200,0.263333,0.444585,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,403,403,0,0,100
+req_01k5ygs6n1ekba0p804aabxynf,1758739602081,200,0.268398,0.329208,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,270,270,0,0,34
+req_01k5ygs69tft5bpjerare2vvvq,1758739601722,200,0.263984,0.300491,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,250,250,0,0,21
+req_01k5ygs5wpfeptd1gd45tar8yc,1758739601302,200,0.270875,0.314075,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,379,379,0,0,24
+req_01k5ygs5g3fepv5e9che2rez5y,1758739600899,200,0.265253,0.309158,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,25
+req_01k5ygs508ekba3ppmcsmsfhfa,1758739600393,200,0.260636,0.403194,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,317,317,0,0,79
+req_01k5ygs4hjfepvx3zhdtg3q0pw,1758739599922,200,0.262311,0.349583,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,49
+req_01k5ygs3xcfeprvnvepyn6carg,1758739599276,200,0.398737,0.580227,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,543,543,0,0,100
+req_01k5ygs37yft4smd7gtbyz01q5,1758739598590,200,0.472621,0.629235,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,87
+req_01k5ygs1cwfep9vtknb61wtrb9,1758739596700,200,1.632652,1.813469,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,352,352,0,0,100
+req_01k5ygs0z8ekarvk5tjnhz274m,1758739596264,200,0.260771,0.308107,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,27
+req_01k5ygs0kkft39sfke28s7ghkh,1758739595891,200,0.264856,0.312518,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,27
+req_01k5ygs08xekatybh5r99d281b,1758739595549,200,0.264675,0.287192,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,13
+req_01k5ygrzt9ft3bt62nyeab77mq,1758739595081,200,0.261304,0.378442,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,65
+req_01k5ygrzesfenvq6vg95c6v190,1758739594713,200,0.26331,0.30654,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,295,295,0,0,25
+req_01k5ygq4bqejrrzsw2prpejya3,1758739534199,200,0.261148,0.319946,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,327,327,0,0,33
+req_01k5ygq2bvejraznsx29jfzebh,1758739532155,429,0,0.000783,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.586s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygq1yxfs7rs0agp2mnkv73,1758739531741,200,0.266241,0.36032,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,52
+req_01k5ygpzx5ejpsbhysskv6mdgd,1758739529637,429,0,0.000811,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygpzg6ejpsqy8m0qxqc2w1,1758739529222,200,0.263291,0.368684,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,58
+req_01k5ygpxg7fs5b15hymhmb3t4j,1758739527175,429,0,0.00101,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.601s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygpx3qfs4rv8zmrdf6ayen,1758739526775,200,0.261969,0.349024,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,324,324,0,0,49
+req_01k5ygpv3rejmb95ypj9trcje0,1758739524728,429,0,0.000737,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.563s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygptp2feabtp7w4f2b2gp1,1758739524290,200,0.267287,0.33137,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,36
+req_01k5ygprnrejkssmv74nqkfk7q,1758739522232,429,0,0.000683,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.585s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygpr8sfs3rhh9pf96z4x6w,1758739521817,200,0.266375,0.365633,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,55
+req_01k5ygpqxzejktdc1bd2gbez4c,1758739521471,200,0.25829,0.294205,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,252,252,0,0,20
+req_01k5ygpqk3fe8922f3rh98vrbj,1758739521123,200,0.261259,0.295669,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,19
+req_01k5ygpq89ejksv4k5wbev5a70,1758739520777,200,0.267786,0.298081,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,264,264,0,0,17
+req_01k5ygppsdejkscedctw24aft5,1758739520301,200,0.260415,0.36504,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,280,280,0,0,58
+req_01k5ygppa1ejks4p1knjgexmb3,1758739519809,200,0.261445,0.441282,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,335,335,0,0,100
+req_01k5ygpny1ejks74zyp4cjb3cc,1758739519425,200,0.271467,0.322825,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,500,500,0,0,28
+req_01k5ygpnk6fs3r75s459xn29g4,1758739519078,200,0.260095,0.288891,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,16
+req_01k5ygpn3ffs39w4t2jmj8g5q1,1758739518575,200,0.269515,0.44659,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,343,343,0,0,98
+req_01k5ygpm4ffe7v908bkt4gpwap,1758739517583,200,0.834182,0.916979,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,305,305,0,0,46
+req_01k5ygpkk6fe7rny8yr19yy3nc,1758739517030,200,0.442966,0.499515,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,252,252,0,0,32
+req_01k5ygpjp8fe78e0n8228gd4kk,1758739516104,200,0.789055,0.874752,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,48
+req_01k5ygpj6jejjtdgw0fr56kcwb,1758739515602,200,0.268759,0.427307,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,346,346,0,0,88
+req_01k5ygphp4ejjvkyq3gphb3ag3,1758739515076,200,0.268767,0.392659,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,353,353,0,0,69
+req_01k5ygphb5ejjvvbb0rc00aaa3,1758739514725,200,0.260775,0.293818,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,19
+req_01k5ygph09fe5sh35cc6xfy111,1758739514377,200,0.262184,0.289941,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,16
+req_01k5ygpgknejjttebda9e8n6bw,1758739513973,200,0.267377,0.305402,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,22
+req_01k5ygpg0kejj9h0ba8cxgk9ma,1758739513363,200,0.269134,0.449895,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,416,416,0,0,100
+req_01k5ygpfg6ejj9308esj7rzcvp,1758739512838,200,0.266088,0.324703,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,255,255,0,0,33
+req_01k5ygpeynfrz8fa58jkp6n0mb,1758739512277,200,0.262789,0.443298,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,100
+req_01k5ygpejrejhrg6fd4f10k7z2,1758739511896,200,0.26481,0.330982,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,272,272,0,0,37
+req_01k5ygpe7mejht1k7nbp6azxgv,1758739511540,200,0.259791,0.30442,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,25
+req_01k5ygpdv3frz9s1c1m2rwfvtc,1758739511139,200,0.268002,0.343518,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,295,295,0,0,42
+req_01k5ygpdcvfrz8xzh2y710zzq6,1758739510683,200,0.262165,0.407805,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,318,318,0,0,81
+req_01k5ygpcwhfrzbm67a2xeamay1,1758739510161,200,0.268564,0.37681,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,296,296,0,0,60
+req_01k5ygpcgxfryscejgwj7qw82g,1758739509789,200,0.26026,0.318668,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,255,255,0,0,33
+req_01k5ygpbyafe4808bkqy672eyy,1758739509194,200,0.263302,0.444534,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,339,339,0,0,100
+req_01k5ygp47hejethvs6wbn73wg3,1758739501297,200,0.260859,0.297697,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,272,272,0,0,21
+req_01k5ygp3rsfe182j4xvcn3ypyk,1758739500825,200,0.269569,0.414629,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,337,337,0,0,80
+req_01k5ygp3dbejerkfxp1ebb7zft,1758739500459,200,0.259623,0.314883,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,239,239,0,0,31
+req_01k5ygp32cfrv8tv3me69g001e,1758739500108,200,0.26811,0.284621,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,246,246,0,0,10
+req_01k5ygp2m9fe1avwx1ffjmtdab,1758739499657,200,0.269823,0.376564,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,323,323,0,0,60
+req_01k5ygn1c0fdxbf4fmq6mgy5kn,1758739465600,200,0.318353,0.471653,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,489,489,0,0,85
+req_01k5ygn10rej49cnv66vw5b8rh,1758739465240,200,0.271806,0.310037,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,347,347,0,0,22
+req_01k5ygmyg6fdvt15j2sjrn9m98,1758739462662,200,0.268025,0.441219,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,339,339,0,0,96
+req_01k5ygmy3hfrgv74p7xnj8gh9t,1758739462257,200,0.267568,0.35211,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,273,273,0,0,47
+req_01k5ygmxktfdvadgbbbq2tafbx,1758739461754,200,0.27256,0.453708,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,450,450,0,0,100
+req_01k5ygmx85ej3ade3521ca653g,1758739461381,200,0.268526,0.321856,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,298,298,0,0,30
+req_01k5ygmwx8fdv8k2sawq8tr2ng,1758739461032,200,0.261254,0.281388,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,12
+req_01k5ygkrepfqtaxw4z8pg9wkjp,1758739423702,200,0.268238,0.309982,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,24
+req_01k5ygkr38fqs85dk3djwqb50k,1758739423336,200,0.266781,0.31574,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,27
+req_01k5ygkqmkfqsakcg3cm4jcgbr,1758739422867,200,0.260653,0.344475,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,296,296,0,0,46
+req_01k5ygkq6sfqs8zfgqnkpfc0dx,1758739422425,200,0.267914,0.365672,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,331,331,0,0,54
+req_01k5ygkppsfqrrbd2p6kw9ew8q,1758739421913,200,0.26155,0.406152,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,339,339,0,0,80
+req_01k5ygkp78fqqs1z5vvprdk2cs,1758739421416,200,0.265568,0.446056,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,412,412,0,0,100
+req_01k5ygknqsehjrrky5hk6bhzy7,1758739420921,200,0.266124,0.446703,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,544,544,0,0,100
+req_01k5ygknatehjrmnm6wms5kw5g,1758739420506,200,0.278372,0.366593,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,297,297,0,0,49
+req_01k5ygkmz3fddvhy9zfzb7evg7,1758739420131,200,0.272042,0.322474,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,378,378,0,0,29
+req_01k5ygkmjrehjrkf4jppce0mv4,1758739419736,200,0.262417,0.341367,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,44
+req_01k5ygkm6zehjtn13r88gf6byg,1758739419359,200,0.259739,0.325262,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,36
+req_01k5ygkkswehhstceth8qezmfa,1758739418940,200,0.269815,0.358782,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,365,365,0,0,50
+req_01k5ygkk9kfqn896wdrq2vfzr1,1758739418419,200,0.26907,0.448778,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,318,318,0,0,100
+req_01k5ygkjwxehgtt7hryzxpkpqr,1758739418013,200,0.261216,0.296643,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,20
+req_01k5ygkjg1fqk9bx02rm0eqast,1758739417601,200,0.261613,0.336815,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,42
+req_01k5ygkj2nehganrq1zazd69vk,1758739417173,200,0.259168,0.29425,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,20
+req_01k5ygkhnzfqk99jktkyqn53ak,1758739416767,200,0.268516,0.359659,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,299,299,0,0,51
+req_01k5ygkh7xfqjrmhxp57xpd0fc,1758739416317,200,0.267801,0.337448,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,284,284,0,0,39
+req_01k5ygkgtpfqjrknegqtcvh1hv,1758739415894,200,0.280787,0.328222,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,365,365,0,0,27
+req_01k5ygkge6fd993rcxrn8qwna4,1758739415494,200,0.270886,0.317323,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,357,357,0,0,26
+req_01k5ygkfzzfqht3xcrr8dp4mxc,1758739415039,200,0.269933,0.402236,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,358,358,0,0,74
+req_01k5ygkfk9fqh8yes6qh6tnn8v,1758739414633,200,0.269549,0.32663,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,356,356,0,0,32
+req_01k5ygkf5sfqgs10k4eqka5mfj,1758739414201,200,0.263704,0.360227,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,398,398,0,0,54
+req_01k5ygkemtfd8sewmdd3by0gbb,1758739413658,200,0.263961,0.435369,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,329,329,0,0,95
+req_01k5ygkea1fd8vga454s3ttfma,1758739413313,200,0.260132,0.289379,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,308,308,0,0,16
+req_01k5ygkdwdfd8tfah3ag98yd18,1758739412877,200,0.264754,0.327531,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,389,389,0,0,35
+req_01k5ygkd8sehg9swmq5vpwq2z1,1758739412249,200,0.264758,0.402682,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,420,420,0,0,76
+req_01k5ygkcxkfqeavnmhxmvmvafv,1758739411891,200,0.261905,0.307592,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,26
+req_01k5ygkcgtehgam79c4vjqvmdr,1758739411482,200,0.259723,0.361321,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,298,298,0,0,56
+req_01k5ygkbq6fqcvm4xt1bc6mw4w,1758739410662,200,0.679491,0.769317,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,50
+req_01k5ygk9pdehga5wb7ep7cybf5,1758739408589,200,1.9172479999999998,2.013759,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,681,681,0,0,54
+req_01k5yghemafperv3z7m0km3m0a,1758739348106,200,0.262094,0.322175,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,292,292,0,0,33
+req_01k5yghdk9fpetfcdwrx9d7nw2,1758739347049,429,0,0.001311,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 877.999999ms. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yghcg6egvbgnjh9d2gh2vf,1758739345926,200,0.880443,1.016051,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,348,348,0,0,75
+req_01k5yghag5fpcrza3mde1f1x6d,1758739343878,429,0,0.001057,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.554s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygha26fcets3xw0346bps2,1758739343430,200,0.266251,0.34478,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,459,459,0,0,44
+req_01k5ygh820fcd80jj79j401jt9,1758739341376,429,0,0.001151,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.64s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygh7prfpcv3z76wyzwkbdq,1758739341016,200,0.260513,0.306157,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,264,264,0,0,26
+req_01k5ygh5pkfccvpzd7r4zs6kh5,1758739338963,429,0,0.001158,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.637s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygh5b7fccs6b1tjjyg8ms9,1758739338599,200,0.264787,0.313622,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,365,365,0,0,28
+req_01k5ygh3b9egvbz900ej2wacyt,1758739336553,429,0,0.000687,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.617s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygh2z9egv8tp1p7d2wn5dk,1758739336169,200,0.264749,0.330284,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,457,457,0,0,37
+req_01k5ygh0zafpaaspfc7ebyfvdk,1758739334122,429,0,0.000947,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.588s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygh0jdfcatzardpzy8mhck,1758739333709,200,0.268887,0.361794,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,318,318,0,0,52
+req_01k5ygh054egt982mnz0rdbrjd,1758739333284,200,0.260673,0.376884,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,65
+req_01k5yggzsqfpa8et3m24vs1g59,1758739332919,200,0.261566,0.313187,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,29
+req_01k5yggzcqfpaayjmqrrx6senf,1758739332503,200,0.265055,0.302841,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,255,255,0,0,21
+req_01k5yggyzdfc9snf1dhcbe9q8k,1758739332077,200,0.262146,0.358311,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,273,273,0,0,53
+req_01k5yggym9egst2fmtfbhjnsg1,1758739331721,200,0.266031,0.300224,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,272,272,0,0,20
+req_01k5yggy8hfp9s37df2x5ys5ag,1758739331345,200,0.269783,0.324715,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,446,446,0,0,31
+req_01k5yggxwpfp9tcvwd23spp74n,1758739330966,200,0.261704,0.327344,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,327,327,0,0,37
+req_01k5yggxfjfc9aehv840cyb5g0,1758739330546,200,0.262338,0.310942,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,27
+req_01k5yggwzwfp8apeb5hc2jy0sj,1758739330044,200,0.266153,0.447035,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,456,456,0,0,100
+req_01k5yggwjgegstwmw1ya5spjjb,1758739329616,200,0.26065,0.351834,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,51
+req_01k5yggw70egsa6qc9xwrhxzm3,1758739329248,200,0.260867,0.316036,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,31
+req_01k5yggvrsfp8bx072p6544hzr,1758739328793,200,0.265049,0.387829,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,431,431,0,0,68
+req_01k5yggv6bfc8tdyexefxmk0wv,1758739328203,200,0.358962,0.539893,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,399,399,0,0,100
+req_01k5yggtf6fc8v3f6z679dhejx,1758739327462,200,0.610896,0.676648,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,37
+req_01k5yggt0qfc8s0saabzjgt1gn,1758739326999,200,0.265019,0.362624,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,54
+req_01k5yggrq9fp7bwjjd3vntr26e,1758739325673,200,1.22473,1.271515,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,349,349,0,0,26
+req_01k5yggrcffc8v3n0sh6rgpk2c,1758739325327,200,0.260032,0.294424,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,270,270,0,0,20
+req_01k5yggr02fc8tystfagffk7nd,1758739324930,200,0.268091,0.335605,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,552,552,0,0,37
+req_01k5yggqj7fc8sbp00abe5txjc,1758739324487,200,0.277551,0.347418,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,671,671,0,0,39
+req_01k5yggq6kfp78xws6tpw2bmjy,1758739324115,200,0.260203,0.319497,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,295,295,0,0,33
+req_01k5yggpv9fc8a0t59k7r4pyg6,1758739323753,200,0.269213,0.307765,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,22
+req_01k5yggpe7fp5tqv8zchxewpbr,1758739323335,200,0.259493,0.306276,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,27
+req_01k5yggp2negqajr0520kqxeej,1758739322965,200,0.260568,0.321067,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,34
+req_01k5yggnphegq94gn2954jv9te,1758739322577,200,0.266153,0.325869,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,584,584,0,0,33
+req_01k5yggn82egqavsn5jyetb3a4,1758739322114,200,0.265969,0.361394,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,53
+req_01k5yggj7cfp2tf7z3x0g60as8,1758739319020,200,0.268342,0.379213,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,343,343,0,0,61
+req_01k5ygghrxfp2tkya1ygkt9f0n,1758739318557,200,0.266584,0.412685,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,299,299,0,0,81
+req_01k5ygghcwegprxrx641jk7cba,1758739318172,200,0.261224,0.308857,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,331,331,0,0,27
+req_01k5yggh0nfp1t9db11p72vpwy,1758739317781,200,0.265244,0.321614,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,31
+req_01k5ygggm3fc7bdxm7m0anga9a,1758739317379,200,0.268064,0.318039,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,29
+req_01k5ygc1c7faj82stdtqfat4sn,1758739170695,200,0.423827,0.476206,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,30
+req_01k5ygbzbzeextxw14v3enphrk,1758739168639,429,0,0.000776,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.535s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygbyxefk3a8nm5hge1cn3s,1758739168174,200,0.260811,0.398813,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,309,309,0,0,76
+req_01k5ygbwx9fagvbfyxqn8qjd2y,1758739166121,429,0,0.001725,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.433s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygbwbjeev97sat7fevxv30,1758739165554,200,0.268925,0.449909,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,453,453,0,0,100
+req_01k5ygbt9beervkzts5qev7cxt,1758739163435,429,0,0.000946,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.584s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygbswceervcvnjrbabk37x,1758739163020,200,0.259027,0.312528,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,272,272,0,0,30
+req_01k5ygbqtneerrd5fv7bnve16r,1758739160917,429,0,0.000627,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.595s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygbqdyfaevtqbvw0nb8sb5,1758739160510,200,0.266786,0.316056,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,259,259,0,0,28
+req_01k5ygbncvfae9frg1gmj3qnnh,1758739158427,429,0,0.001147,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.292s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygbmpqeera0q832bmjj67j,1758739157719,200,0.613971,0.656392,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,24
+req_01k5ygbjpmeeqs9pc563hxfw36,1758739155668,429,0,0.000663,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.618s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygbjamfad9c4m5ehnj0hz0,1758739155284,200,0.264292,0.330352,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,331,331,0,0,37
+req_01k5ygbg8heepre0dg15a9tmfh,1758739153169,429,0,0.000741,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.624s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5ygbfwseepabg2ydt1p3p04,1758739152793,200,0.259538,0.328639,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,287,287,0,0,39
+req_01k5ygbffyfjrbegxy6a21m0wp,1758739152382,200,0.260748,0.34847,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,49
+req_01k5ygbf4eeep854qdbz10bsmk,1758739152014,200,0.260312,0.30475,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,25
+req_01k5ygbeq1eensgpwyg5bd77r6,1758739151585,200,0.263257,0.32318,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,375,375,0,0,34
+req_01k5ygbebsfjq8ham4121mbh9k,1758739151225,200,0.26141,0.310976,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,28
+req_01k5ygbdypeentdfm1hzy6sp2z,1758739150806,200,0.264158,0.368355,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,407,407,0,0,58
+req_01k5ygbdk0faaapz0ty6qdbxwh,1758739150432,200,0.262552,0.320516,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,254,254,0,0,32
+req_01k5ygbd21eenv6m1td9c76vs7,1758739149889,200,0.279535,0.388988,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,894,894,0,0,61
+req_01k5ygbcpefaaaje5x6082yv81,1758739149518,200,0.263674,0.310893,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,27
+req_01k5ygbc9bfjnapz3dwy6mx8vg,1758739149099,200,0.26391,0.32503,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,302,302,0,0,34
+req_01k5ygbbxyeenb21469nzh3c9p,1758739148734,200,0.262768,0.312251,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,296,296,0,0,28
+req_01k5ygbbfgfjnbfbx3vbkh2gj6,1758739148272,200,0.262622,0.40305,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,294,294,0,0,77
+req_01k5ygbb2deembme81nbvtm80r,1758739147853,200,0.261846,0.366476,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,376,376,0,0,58
+req_01k5ygbap4fjmt7h6bx9k7gv8x,1758739147460,200,0.262914,0.334847,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,379,379,0,0,40
+req_01k5ygbaakfjmtb2zy2988rkce,1758739147091,200,0.268102,0.310383,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,24
+req_01k5ygb9z2eem8fqqcynrd8n0j,1758739146722,200,0.261147,0.317113,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,31
+req_01k5ygb9k6fjm9xhrdmvf4gwbf,1758739146342,200,0.261739,0.326883,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,36
+req_01k5ygb96meekre5drknwd10hs,1758739145940,200,0.263488,0.341985,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,44
+req_01k5ygb8tgfa7t7k4pq3t7s67r,1758739145552,200,0.272367,0.336574,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,602,602,0,0,36
+req_01k5ygb8cvfjm8f1mhh2kgahsf,1758739145115,200,0.26237,0.383278,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,325,325,0,0,67
+req_01k5ygb7zwfa79qj5zv42m0nzv,1758739144700,200,0.264981,0.359983,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,53
+req_01k5ygb7jvfa78xgh8s3e90p4n,1758739144283,200,0.265761,0.288397,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,13
+req_01k5ygb737fjka684s9r1kvn74,1758739143783,200,0.263842,0.444457,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,396,396,0,0,100
+req_01k5ygb6n4eekt2nm6nxtkgph8,1758739143332,200,0.261463,0.353382,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,294,294,0,0,51
+req_01k5ygb69gfa6rzpq40rg7amdh,1758739142960,200,0.262525,0.315035,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,368,368,0,0,30
+req_01k5ygb5sjfa6v33v3b276v5np,1758739142450,200,0.263705,0.386192,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,309,309,0,0,68
+req_01k5ygb5d1fa6vh70pgrexym04,1758739142049,200,0.268267,0.344944,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,326,326,0,0,43
+req_01k5ygb503fa6rhqjptf2aj1qv,1758739141635,200,0.268458,0.360673,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,355,355,0,0,51
+req_01k5ygb4g8fa6r0tk7n6f9wfve,1758739141128,200,0.270913,0.452082,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,432,432,0,0,100
+req_01k5ygb44ceehaxcw0d8gd9thb,1758739140748,200,0.261073,0.323539,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,259,259,0,0,35
+req_01k5yg98ygedwbzwqb6nwvm3ca,1758739080144,200,0.291576,0.436314,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,317,317,0,0,80
+req_01k5yg96ybedv882h00hvp2vmj,1758739078091,429,0,0.000824,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.615s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg96j9edvbe4gdds8ysnna,1758739077705,200,0.263272,0.336017,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,432,432,0,0,41
+req_01k5yg94hkfhqs8k2ets29w4qx,1758739075635,429,0,0.001019,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.578s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg944bfhqtvdpgj4m7rgbj,1758739075211,200,0.268176,0.366736,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,393,393,0,0,55
+req_01k5yg923cfhq8rm45mqh676mw,1758739073132,429,0,0.001107,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.55s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg91n9f9nve6ygpm87qz08,1758739072681,200,0.26736,0.375114,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,292,292,0,0,60
+req_01k5yg8zkbfhnbe0x5y9hptbfa,1758739070571,429,0,0.001038,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.605s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg8z70fhn94h9c7f8179se,1758739070176,200,0.265207,0.307552,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,251,251,0,0,24
+req_01k5yg8x6yedt92g11121jw34b,1758739068126,429,0,0.000679,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.607s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg8wtmf9nbg7msdrpt5pt5,1758739067732,200,0.266945,0.343023,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,391,391,0,0,42
+req_01k5yg8tt8fhmbj7a3q5bgasmf,1758739065672,429,0,0.001106,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.563s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg8tcjedssm4p1dgjq1vzx,1758739065234,200,0.262976,0.383063,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,375,375,0,0,67
+req_01k5yg8rcmeds99bh9f0amn5ft,1758739063188,429,0,0.00093,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.596s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg8qzzf9naz7855ajbwn5b,1758739062783,200,0.263459,0.357834,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,297,297,0,0,52
+req_01k5yg8qghf9nbkywcxxb1n95v,1758739062289,200,0.262701,0.339429,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,43
+req_01k5yg8q5mf9n8r2412e7a5kse,1758739061940,200,0.262243,0.299732,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,21
+req_01k5yg8ngneds9p8yhncfan339,1758739060245,200,1.550004,1.642639,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,51
+req_01k5yg8mvkeds926zkk5bhmx52,1758739059571,200,0.54618,0.62466,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,44
+req_01k5yg8mcef9n8rdakrhnk1hss,1758739059086,200,0.346451,0.434079,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,49
+req_01k5yg8kzsedsbnd8sd5389r76,1758739058681,200,0.259256,0.315438,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,31
+req_01k5yg8kmwedr98f27bcy74x4n,1758739058332,200,0.260385,0.284847,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,264,264,0,0,14
+req_01k5yg8k7nf9mtj0a72kfnjsye,1758739057909,200,0.264419,0.314022,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,270,270,0,0,28
+req_01k5yg8jw7edqtbm72tjmh99mg,1758739057543,200,0.260734,0.31226,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,273,273,0,0,29
+req_01k5yg8jdnfhhtmaqx4nbczn7w,1758739057077,200,0.265925,0.406441,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,397,397,0,0,78
+req_01k5yg8hwhf9mrw9a21rwgh54p,1758739056529,200,0.264374,0.444217,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,325,325,0,0,100
+req_01k5yg8hezedqat27we5fqqsva,1758739056095,200,0.259793,0.332741,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,41
+req_01k5yg8gsjf9mv5ea1ve8nztys,1758739055410,200,0.270016,0.433298,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,545,545,0,0,90
+req_01k5yg8gb5fhhbv86j5wa9s0qr,1758739054949,200,0.261996,0.370806,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,306,306,0,0,61
+req_01k5yg8fxzfhhbqqye1kc12qw8,1758739054527,200,0.262624,0.364791,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,351,351,0,0,57
+req_01k5yg8fdxfhgtkndqb7a6pgkm,1758739054013,200,0.264067,0.445098,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,368,368,0,0,100
+req_01k5yg8f0ffhgvztxkwjqe50a1,1758739053583,200,0.275363,0.37111,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,897,897,0,0,53
+req_01k5yg8em0edq93rha0xktyw1b,1758739053184,200,0.261279,0.328236,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,343,343,0,0,37
+req_01k5yg8e5kfhgb6g5a2m9db1ed,1758739052723,200,0.265465,0.402795,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,458,458,0,0,76
+req_01k5yg8dszfhgb59tys0mw4s3y,1758739052351,200,0.263115,0.317267,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,30
+req_01k5yg8ddsf9m8k1nh0f35r06x,1758739051961,200,0.263285,0.339387,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,292,292,0,0,42
+req_01k5yg8cwjf9m80erp9scm67vj,1758739051410,200,0.26503,0.44508,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,460,460,0,0,100
+req_01k5yg8cgwfhg9ws94g4jbtfrs,1758739051036,200,0.260531,0.320054,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,293,293,0,0,33
+req_01k5yg8c46edqbpg6cz8j06vdy,1758739050630,200,0.263059,0.348254,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,48
+req_01k5yg8brnf9ma51r1w42m2nph,1758739050261,200,0.264152,0.317413,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,366,366,0,0,30
+req_01k5yg8bcvfhgbrsx9zd9x7as5,1758739049883,200,0.259977,0.325187,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,37
+req_01k5yg8az7edpr4jph29jm6c1z,1758739049447,200,0.268355,0.387774,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,491,491,0,0,66
+req_01k5yg8aj9edpsaawz6e6vhh5j,1758739049033,200,0.258739,0.348657,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,50
+req_01k5yg8a4ff9mb01q4hdmr0wkt,1758739048591,200,0.261235,0.382454,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,293,293,0,0,67
+req_01k5yg6exwf979j4psc23sdtvz,1758738987964,200,0.267044,0.447482,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,411,411,0,0,100
+req_01k5yg6cxheddr26gy6t2rq81f,1758738985905,429,0,0.000741,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.567s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg6cg0eddsazpdjh02j1f3,1758738985472,200,0.262268,0.38015,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,383,383,0,0,65
+req_01k5yg6ag0f97bpazze4qb4r91,1758738983424,429,0,0.001246,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.526s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg6a15f979myk06h76tfqr,1758738982949,200,0.267874,0.424801,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,523,523,0,0,87
+req_01k5yg67z4eddtvcjgrxsagebk,1758738980836,429,0,0.000674,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.576s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg67hwfgm9ft5w2wnrpnkg,1758738980412,200,0.261365,0.366046,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,311,311,0,0,58
+req_01k5yg65hkfgkaafqram8h1x75,1758738978355,429,0,0.000939,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.578s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg654cfgkapqkhvtkb3cpw,1758738977932,200,0.267247,0.364585,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,430,430,0,0,54
+req_01k5yg632vedbs66d5y03n9xy1,1758738975835,429,0,0.000798,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.621s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg62pyf95tdb159ct4q3h4,1758738975454,200,0.264237,0.31179,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,27
+req_01k5yg60pxedb93symax69c2xd,1758738973405,429,0,0.000707,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.572s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg609gf95t1ympz7hvweh3,1758738972976,200,0.263155,0.375279,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,307,307,0,0,63
+req_01k5yg5zsgf959sj70ksd8tzf6,1758738972464,200,0.267751,0.386532,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,299,299,0,0,66
+req_01k5yg5zchfgj9vzsbp050ebrb,1758738972049,200,0.260825,0.327162,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,37
+req_01k5yg5yzmedbb70gzf10yknqa,1758738971636,200,0.258948,0.322219,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,35
+req_01k5yg5yjzedbb705gb0pqnxxm,1758738971231,200,0.25981,0.351323,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,51
+req_01k5yg5y4dedb85v3dvzbpx1cp,1758738970765,200,0.294493,0.378558,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,428,428,0,0,47
+req_01k5yg5xpgfghb8rghg96fvq6q,1758738970320,200,0.268316,0.395128,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,420,420,0,0,70
+req_01k5yg5x9jfggrgq445n9rvrd5,1758738969906,200,0.260228,0.318183,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,311,311,0,0,32
+req_01k5yg5wwgf95a5wcbyq648g04,1758738969488,200,0.262495,0.31753,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,263,263,0,0,31
+req_01k5yg5weqfggb5v88vgemc36y,1758738969047,200,0.266849,0.341369,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,378,378,0,0,42
+req_01k5yg5w10f95b0fvz6094egn7,1758738968608,200,0.274874,0.386113,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,815,815,0,0,62
+req_01k5yg5vmaedbaaggkm5w98hsr,1758738968202,200,0.259776,0.323091,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,257,257,0,0,35
+req_01k5yg5v5xedav3rfsm7ea71bg,1758738967741,200,0.262791,0.386739,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,390,390,0,0,69
+req_01k5yg5tp9f94tegbm79et1r4a,1758738967241,200,0.268334,0.448215,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,501,501,0,0,100
+req_01k5yg5t90fggbrefncnkpv1e9,1758738966816,200,0.262127,0.375455,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,63
+req_01k5yg5swaf94t38zwt51at9dq,1758738966410,200,0.262571,0.345732,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,46
+req_01k5yg5sctedavs9rhc988s0gt,1758738965914,200,0.261468,0.394515,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,339,339,0,0,74
+req_01k5yg5s08fgg8201degdvz7cs,1758738965512,200,0.266465,0.336356,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,324,324,0,0,39
+req_01k5yg5rjheda9njgs9q09p79c,1758738965073,200,0.260116,0.3541,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,293,293,0,0,53
+req_01k5yg5r69fgg95drx3xmx39hg,1758738964681,200,0.267777,0.342687,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,341,341,0,0,42
+req_01k5yg5q3eed8sx4nsdwhhsxqy,1758738963566,200,0.965409,1.060935,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,792,792,0,0,53
+req_01k5yg5ngbed7aynhr0cza12mh,1758738961931,200,1.466667,1.52939,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,35
+req_01k5yg5kaaf939xy9pwxkscs6b,1758738959690,200,2.042954,2.103288,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,253,253,0,0,34
+req_01k5yg5jshf938bvkrkg63g9q5,1758738959153,200,0.264917,0.432112,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,376,376,0,0,93
+req_01k5yg5jcxfgdstp73kwc4jghz,1758738958749,200,0.26454,0.338083,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,305,305,0,0,41
+req_01k5yg5hzyed688tbrg17c164c,1758738958334,200,0.266127,0.330134,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,36
+req_01k5yg5hfwf9391jvs1y057t8j,1758738957820,200,0.265686,0.418632,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,301,301,0,0,85
+req_01k5yg5h2zed5v4rqcr8zm2h0t,1758738957407,200,0.260557,0.313112,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,29
+req_01k5yg5gq8ed5sjmg3fa40tths,1758738957032,200,0.26312,0.319532,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,378,378,0,0,31
+req_01k5yg5g9nf93bwfh32x1q2jgd,1758738956597,200,0.262962,0.375142,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,362,362,0,0,62
+req_01k5yg5fsmf9382pb4d6sq8rae,1758738956084,200,0.267873,0.448561,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,100
+req_01k5yg3mmxech86vxjzx8gn0da,1758738895517,200,0.263632,0.322026,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,270,270,0,0,33
+req_01k5yg3jjyf8k8z4qwxx614m3e,1758738893406,429,0,0.001245,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.492s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg3j32ffhr3bdnv7beza9b,1758738892898,200,0.265129,0.316636,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,29
+req_01k5yg3g32ffhv6292a00119z9,1758738890850,429,0,0.000728,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.547s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg3fmwf8hr5fa25hqt8f2m,1758738890396,200,0.29946,0.391659,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,453,453,0,0,52
+req_01k5yg3dmsffhtqf6t7b3y4pzk,1758738888345,429,0,0.00109,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.541s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg3d6dffhs4wc52m7809ew,1758738887885,200,0.275224,0.362782,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,388,388,0,0,49
+req_01k5yg3b6cecftx1e0qevwfbk1,1758738885836,429,0,0.000683,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.496s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg3apkecfrahaejxnak6qz,1758738885331,200,0.261175,0.392193,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,300,300,0,0,72
+req_01k5yg38pcf8f8pwzh6jrky42f,1758738883276,429,0,0.001205,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.405s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg383rffg8akwzb8bzb5bv,1758738882680,200,0.274511,0.454573,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,794,794,0,0,100
+req_01k5yg363mf8e8dwddfcahcje9,1758738880628,429,0,0.00117,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.587s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg35pqece8gqkh0yea43a3,1758738880215,200,0.26362,0.344572,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,311,311,0,0,45
+req_01k5yg33m4ffdbb5czsvxa781x,1758738878084,429,0,0.001133,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.591s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg337af8ebt9t9m3km9p3r,1758738877674,200,0.262763,0.354738,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,296,296,0,0,51
+req_01k5yg31pxffc8vanddvkzya2y,1758738876125,200,1.445101,1.490769,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,276,276,0,0,26
+req_01k5yg31b9f8ds44zm23e3m8y0,1758738875753,200,0.267889,0.317533,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,341,341,0,0,28
+req_01k5yg30x2f8dt4d5agf6h70nn,1758738875298,200,0.26336,0.35499,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,295,295,0,0,51
+req_01k5yg30j6eccbzrb1r9anw4ba,1758738874950,200,0.261053,0.301365,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,23
+req_01k5yg306deccahk12fwxt7jm0,1758738874573,200,0.261252,0.323804,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,35
+req_01k5yg2zk4ffbte08znyf1939v,1758738873956,200,0.284013,0.453662,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,1227,1227,0,0,94
+req_01k5yg2z2hffbtfnqvyshbj697,1758738873425,200,0.263135,0.440288,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,98
+req_01k5yg2ypwffbv9jjnspp7hnrb,1758738873052,200,0.259635,0.31824,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,33
+req_01k5yg2y6fffbttbd0s8g6n7cf,1758738872527,200,0.263441,0.363811,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,321,321,0,0,56
+req_01k5yg2xszf8canmpa35ykrycz,1758738872127,200,0.262933,0.338109,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,293,293,0,0,42
+req_01k5yg2xahf8bvkq3vx5a8w5v5,1758738871633,200,0.261481,0.439486,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,367,367,0,0,98
+req_01k5yg2wxfecbrx88q9n6e84nq,1758738871215,200,0.264787,0.367924,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,421,421,0,0,58
+req_01k5yg2wggecbsfx2xnprxkkv2,1758738870800,200,0.26401,0.35576,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,304,304,0,0,51
+req_01k5yg2w5tf8btxjgetzz497n4,1758738870458,200,0.264046,0.292017,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,259,259,0,0,16
+req_01k5yg2vp7ecasc4qa660cagg5,1758738869959,200,0.262907,0.444529,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,421,421,0,0,100
+req_01k5yg2v7tffbazp2wp0drgn8r,1758738869498,200,0.262888,0.412225,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,387,387,0,0,83
+req_01k5yg2twsf8a8ytz8pp6r16h8,1758738869145,200,0.260187,0.300641,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,23
+req_01k5yg2temf8a8y5t2pwe34hf7,1758738868692,200,0.261615,0.333023,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,321,321,0,0,40
+req_01k5yg2t08ecavhsnwty23q9wg,1758738868232,200,0.262197,0.40566,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,80
+req_01k5yg2se6ecabmdys767y69r9,1758738867654,200,0.260667,0.44065,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,355,355,0,0,100
+req_01k5yg2s04ec9scxx0y38f6pzk,1758738867204,200,0.269353,0.386675,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,298,298,0,0,65
+req_01k5yg2rfzff8stv49jkcxte14,1758738866687,200,0.260372,0.354247,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,264,264,0,0,52
+req_01k5yg2r1mff8t89b8jwr9fd09,1758738866228,200,0.261995,0.328855,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,37
+req_01k5yg2qhkec9vtm5c3kg2acn4,1758738865715,200,0.262622,0.397108,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,325,325,0,0,75
+req_01k5yg2q64ec9r7szw2czc8df5,1758738865348,200,0.258274,0.307563,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,27
+req_01k5yg2prwec9rbqzkwab7f8xa,1758738864924,200,0.263832,0.366364,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,328,328,0,0,57
+req_01k5yg2p94ec992ekkhga3w5gz,1758738864420,200,0.268424,0.448138,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,531,531,0,0,100
+req_01k5yg2ntnff8afwd766gq1r3e,1758738863957,200,0.262792,0.381786,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,349,349,0,0,66
+req_01k5yg2ne1ff888ybf8xmbmgs9,1758738863553,200,0.263609,0.349074,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,48
+req_01k5yg0t84ebwbg893qgew92mw,1758738802948,200,0.264069,0.444673,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,315,315,0,0,100
+req_01k5yg0r7qf7zry54pefsvp12g,1758738800887,429,0,0.001302,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.627s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg0qw2ebvtk56s3f26fywd,1758738800514,200,0.263777,0.318042,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,31
+req_01k5yg0nvkf7zv8zjxqnz7baqt,1758738798451,429,0,0.001167,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.503s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg0nc2f7zvq95ks4kn5fm4,1758738797954,200,0.266122,0.447091,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,371,371,0,0,100
+req_01k5yg0kbsf7zb9epb51kkr5am,1758738795897,429,0,0.00139,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.588s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg0jyyebvajcgfq69gfrq8,1758738795486,200,0.260421,0.360357,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,291,291,0,0,55
+req_01k5yg0gyyfegrm3ewwtdn2c43,1758738793438,429,0,0.001019,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.632s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg0gkeebtsjn0crprk2ecn,1758738793070,200,0.263952,0.315649,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,29
+req_01k5yg0ekcebt89kh3ernmsrpb,1758738791020,429,0,0.000766,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.622s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg0e7jfefr24vsmewxva63,1758738790642,200,0.262389,0.322069,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,34
+req_01k5yg0c5pf7yv7t2z4nzg0g90,1758738788534,429,0,0.001283,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.57s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg0br8fefawft8dssew7tc,1758738788104,200,0.262165,0.371205,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,342,342,0,0,60
+req_01k5yg09r5fee8r34wf8a4z0gf,1758738786053,429,0,0.000892,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.613999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yg09c1fee8jshd5w7atdgq,1758738785665,200,0.264327,0.330241,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,313,313,0,0,37
+req_01k5yg08tbfeea5g0q6fr0nqjw,1758738785099,200,0.262215,0.313127,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,29
+req_01k5yg08c5f7y8jd2t2npdxybh,1758738784645,200,0.275707,0.397813,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,718,718,0,0,68
+req_01k5yg080qebs9bfrsc8h1543k,1758738784279,200,0.261957,0.316995,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,257,257,0,0,31
+req_01k5yg07f6f7xtk030gebw67qe,1758738783718,200,0.268186,0.448721,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,476,476,0,0,100
+req_01k5yg06zkf7xtmengkkzc9q5n,1758738783219,200,0.266167,0.446362,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,418,418,0,0,100
+req_01k5yg06jkebs9pe7vz47b1gqh,1758738782803,200,0.260578,0.349907,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,50
+req_01k5yg062xfedabqcbmcd02r5m,1758738782301,200,0.266446,0.426894,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,444,444,0,0,89
+req_01k5yg05knebsbaxpywfw4e3xr,1758738781813,200,0.264036,0.407046,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,421,421,0,0,79
+req_01k5yg0568ebrrne0crk3x2e96,1758738781384,200,0.26446,0.372712,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,355,355,0,0,60
+req_01k5yg04rwfeca7jqt9r0ys44f,1758738780956,200,0.260602,0.350034,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,50
+req_01k5yg04ccfec9q6q1ha7mak3b,1758738780556,200,0.261561,0.333668,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,366,366,0,0,40
+req_01k5yg03xqebrvpenzc78cb9n5,1758738780087,200,0.263939,0.41289,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,83
+req_01k5yg03fbf7x83st2gc25767z,1758738779627,200,0.265531,0.400421,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,322,322,0,0,75
+req_01k5yg02zaebrtxrpn9bkfggqn,1758738779114,200,0.264734,0.444647,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,100
+req_01k5yg02kwebrs649g3bqmfyp6,1758738778748,200,0.261804,0.315302,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,30
+req_01k5yg026wf7xb1y99bh991k1e,1758738778332,200,0.264234,0.367175,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,58
+req_01k5yg01tnebrvw25z78sq697z,1758738777941,200,0.267941,0.332977,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,662,662,0,0,36
+req_01k5yg01f7f7xb0v6apc9ftxe6,1758738777575,200,0.261356,0.305619,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,25
+req_01k5yg010vebrtbgb1qxpj321b,1758738777115,200,0.265327,0.392846,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,370,370,0,0,71
+req_01k5yg00ndf7x8w5xaeh36cpbw,1758738776749,200,0.265213,0.308801,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,273,273,0,0,24
+req_01k5yg00adebrr1vwe7p8c20zr,1758738776397,200,0.262865,0.302731,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,278,278,0,0,23
+req_01k5yfzzz1ebrvfv56ctc31np8,1758738776033,200,0.265402,0.311637,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,331,331,0,0,26
+req_01k5yfzzjhf7x8e57262y0qrjs,1758738775633,200,0.26437,0.336418,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,325,325,0,0,40
+req_01k5yfzz5zfeb84t3w5bcwg4x8,1758738775231,200,0.264663,0.308345,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,273,273,0,0,25
+req_01k5yfzys2ebrskywegz58r2z8,1758738774818,200,0.260355,0.33001,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,39
+req_01k5yfzy8vfebagcgxd873rgyv,1758738774299,200,0.278549,0.409542,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,278,278,0,0,73
+req_01k5yfzxpdf7x8x6v0qgym50sx,1758738773709,200,0.268399,0.449565,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,457,457,0,0,100
+req_01k5yfzx6cfeatq35h09mjwn71,1758738773196,200,0.266144,0.347928,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,304,304,0,0,46
+req_01k5yfzwpeebq9hfnvpswe65gw,1758738772686,200,0.330847,0.453295,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,331,331,0,0,68
+req_01k5yfy09deb7r87mjn25sahr0,1758738710829,200,1.5785019999999998,1.623182,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,25
+req_01k5yfxy90f7h8nd128sy5y38j,1758738708768,429,0,0.001292,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.611s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfxxwtf7h8mq916ph1n69f,1758738708378,200,0.263255,0.339221,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,368,368,0,0,43
+req_01k5yfxvtsf7h80ykp2ze7g40m,1758738706265,429,0,0.001248,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.618s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfxvetfdnt87qctnfb602v,1758738705882,200,0.262193,0.323736,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,280,280,0,0,34
+req_01k5yfxsekeb796b1ec35zzg69,1758738703827,429,0,0.000854,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.551s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfxs0jeb792pdgvf4fcjpt,1758738703378,200,0.267004,0.345679,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,338,338,0,0,44
+req_01k5yfxpzqf7gac6k1ej8gajsb,1758738701303,429,0,0.00158,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfxpg6f7g9zft0bfxe1k94,1758738700806,200,0.264758,0.445898,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,318,318,0,0,100
+req_01k5yfxmg2fdkbse3a34ee450m,1758738698754,429,0,0.001036,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.578s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfxm2veb79jrv68xkjt9pc,1758738698331,200,0.260976,0.296843,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,20
+req_01k5yfxj2cf7g8f40pbt1qyytv,1758738696268,429,0,0.001266,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.592s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfxhnkeb6sf6sq1bs5601n,1758738695859,200,0.262237,0.351977,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,311,311,0,0,50
+req_01k5yfxfnff7gb71b2wgz889ze,1758738693807,429,0,0.001424,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.518s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfxf6cf7gbgdgytrab6zjg,1758738693324,200,0.26816,0.390516,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,521,521,0,0,68
+req_01k5yfxepqf7g8yke1e9r34yg6,1758738692823,200,0.264576,0.440205,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,373,373,0,0,97
+req_01k5yfxe93eb6tavdtw7mjcq4y,1758738692387,200,0.261984,0.325702,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,36
+req_01k5yfxdx7f7g8m1kg6tv7wmm5,1758738692007,200,0.261273,0.304133,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,272,272,0,0,24
+req_01k5yfxdfhf7gbsm37xgqxjszz,1758738691569,200,0.262888,0.347401,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,47
+req_01k5yfxd1yeb6szqjp67ntbjhm,1758738691134,200,0.26475,0.383047,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,333,333,0,0,66
+req_01k5yfxcj3eb6tqwbj68x4en68,1758738690627,200,0.263774,0.385439,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,441,441,0,0,68
+req_01k5yfxc5zf7g9tem940y9z4sk,1758738690239,200,0.264645,0.336522,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,346,346,0,0,40
+req_01k5yfxbsvf7gbv8796x39bf8k,1758738689851,200,0.263967,0.336737,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,41
+req_01k5yfxbbhfdh96xp6etstnysn,1758738689393,200,0.266133,0.395777,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,340,340,0,0,72
+req_01k5yfxayxeb6spbb74ct9h0pk,1758738688989,200,0.261984,0.345882,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,280,280,0,0,47
+req_01k5yfxagqfdg96cmv3eyqg43h,1758738688535,200,0.344081,0.385361,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,23
+req_01k5yfxa4yf7fspbyhyy46qyvv,1758738688158,200,0.26358,0.326421,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,283,283,0,0,35
+req_01k5yfx9rvf7fr13ys5hfh5hv7,1758738687771,200,0.262814,0.315115,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,280,280,0,0,30
+req_01k5yfx993eb6vsggdv9v37q7n,1758738687267,200,0.263421,0.417045,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,326,326,0,0,85
+req_01k5yfx8v1f7fsp2xg0yg5943m,1758738686817,200,0.303327,0.363804,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,34
+req_01k5yfx8drfdfscbw637vrdha2,1758738686392,200,0.261139,0.370394,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,320,320,0,0,60
+req_01k5yfx6w7f7erbs15mgt1thd3,1758738684807,200,1.334107,1.5147460000000001,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,501,501,0,0,100
+req_01k5yfx61bf7et26t7ftx3214d,1758738683947,200,0.645383,0.72825,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,46
+req_01k5yfx5ghfdfagcw5q29a2j9x,1758738683409,200,0.265656,0.383411,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,361,361,0,0,65
+req_01k5yfx529eb59rpbsf38t2bgk,1758738682953,200,0.261071,0.28904,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,16
+req_01k5yfx4mgfdesbxdchhk563bw,1758738682512,200,0.265773,0.386438,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,333,333,0,0,67
+req_01k5yfx484fdebvbh7tc0wvk87,1758738682116,200,0.263818,0.313338,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,262,262,0,0,28
+req_01k5yfx3snfdea1s4rnhfv33gc,1758738681653,200,0.267518,0.412056,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,543,543,0,0,80
+req_01k5yfx3e6f7era4n1pc2vpmaz,1758738681286,200,0.27296,0.312953,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,270,270,0,0,22
+req_01k5yfx31veb5846p84hnc1qhk,1758738680891,200,0.266323,0.338008,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,412,412,0,0,40
+req_01k5yfx2m2eb5askbg3t7tsgsa,1758738680450,200,0.266918,0.383168,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,462,462,0,0,65
+req_01k5yfx266eb5a5ep9np3xaqay,1758738680006,200,0.267448,0.388283,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,606,606,0,0,67
+req_01k5yfx1p9eb59cw454v6vc6gt,1758738679497,200,0.262767,0.443344,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,406,406,0,0,100
+req_01k5yfx18kfdcb413tftanfb3h,1758738679059,200,0.263178,0.378653,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,64
+req_01k5yfv661f79byqq0pjmy3twj,1758738618561,200,0.267517,0.299782,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,256,256,0,0,19
+req_01k5yfv44xfd1adqjjt6h1x4rt,1758738616477,429,0,0.001023,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.553s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfv3pyeaway2qbsfqx8tbw,1758738616030,200,0.259337,0.382814,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,297,297,0,0,68
+req_01k5yfv1pcfd1b1ffppcwdtv50,1758738613964,429,0,0.00104,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.597s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yfv19reaw8j5gyvxqz3y4f,1758738613560,200,0.263155,0.343538,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,380,380,0,0,45
+req_01k5yftz95fd0rjhprqvfcjbx8,1758738611493,429,0,0.000993,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.566s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yftyvjf77rfch688vztt9p,1758738611058,200,0.263155,0.368728,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,343,343,0,0,58
+req_01k5yftwsef778rswnra9xjbyn,1758738608942,429,0,0.001185,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.116s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yftvxtfczskkcsj4azph60,1758738608058,200,0.727811,0.811227,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,314,314,0,0,47
+req_01k5yftsvqfcza5d7rwtbkxkde,1758738605943,429,0,0.000983,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yftsf6eatvy0nyqq0p0y45,1758738605542,200,0.259664,0.335379,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,285,285,0,0,42
+req_01k5yftqeeeasrxmhcs1byt6kv,1758738603470,429,0,0.000757,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.576s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yftq15fcy8qpaxhpmxejff,1758738603045,200,0.26693,0.34939,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,298,298,0,0,46
+req_01k5yftn04f779anzaqb4y0r5j,1758738600964,429,0,0.001342,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,0,0,0,0,0,"{\"code\":\"rate_limit_exceeded\",\"message\":\"Rate limit reached for model `gemma2-9b-it` in organization `org_01jm2r45cpfar98bgtz3a9f9g2` service tier `on_demand` on requests per minute (RPM): Limit 30, Used 30, Requested 1. Please try again in 1.487s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"param\":\"\",\"type\":\"requests\"}"
+req_01k5yftmg3fcy9x980jp9jc9je,1758738600451,200,0.26697,0.391241,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,300,300,0,0,69
+req_01k5yftm05eassg17dt35c5bdd,1758738599941,200,0.27189,0.343262,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,522,522,0,0,40
+req_01k5yftkfreastsdek673pgcps,1758738599416,200,0.261279,0.437218,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,274,274,0,0,98
+req_01k5yftk4bf779ekhbxqddk3qz,1758738599051,200,0.263814,0.313403,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,28
+req_01k5yftjp8fcyb76g1nsjvqghj,1758738598600,200,0.271566,0.399772,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,438,438,0,0,71
+req_01k5yftj6jeasrex9z0r1ave70,1758738598098,200,0.260135,0.440257,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,100
+req_01k5yfthpdf77b0jx2hbwtrn8d,1758738597581,200,0.272727,0.453737,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,481,481,0,0,100
+req_01k5yfth39f7787jasgjbja54a,1758738596969,200,0.341349,0.517912,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,744,744,0,0,98
+req_01k5yftgp8earv7rdzpgv7s77b,1758738596552,200,0.265987,0.337048,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,264,264,0,0,40
+req_01k5yftg7sears7pkdp2b5xap2,1758738596089,200,0.264047,0.398228,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,74
+req_01k5yftfref76ra1cgsnts18fs,1758738595598,200,0.262973,0.441649,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,337,337,0,0,99
+req_01k5yftfcpf76rn829758fm1ve,1758738595222,200,0.259611,0.324948,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,36
+req_01k5yftf0df76rv7m9eh2etdw9,1758738594829,200,0.269137,0.320148,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,310,310,0,0,29
+req_01k5yfteftearrbj3nh4x6spqb,1758738594298,200,0.300017,0.341295,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,23
+req_01k5yfte3tearvdrnde2a60nkp,1758738593914,200,0.260848,0.335259,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,320,320,0,0,42
+req_01k5yftdm5fcwt0tfrtwr5njq2,1758738593413,200,0.26272,0.442959,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,307,307,0,0,100
+req_01k5yftd6searrchbqzw5362zk,1758738592985,200,0.268151,0.373601,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,343,343,0,0,59
+req_01k5yftcvdearrj38jgq403gmp,1758738592621,200,0.27157,0.311849,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,270,270,0,0,23
+req_01k5yftcfbearsymtayyb02wmp,1758738592235,200,0.260542,0.322912,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,35
+req_01k5yftc30earvhds4jxb2tkqr,1758738591840,200,0.260727,0.339646,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,295,295,0,0,43
+req_01k5yftbkzf75rtce316dt1kr1,1758738591359,200,0.264495,0.33887,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,319,319,0,0,42
+req_01k5yftb7qf75se35mn4pv8hsh,1758738590967,200,0.262397,0.311252,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,344,344,0,0,28
+req_01k5yftaqtearrgxnq9g6dgb9t,1758738590458,200,0.261223,0.347641,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,282,282,0,0,48
+req_01k5yfta85earskfbzpvqgvf1a,1758738589957,200,0.26643,0.415332,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,293,293,0,0,83
+req_01k5yft9vhfcvvxmyp5xc4a8z5,1758738589553,200,0.267524,0.327963,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,320,320,0,0,34
+req_01k5yft9e0f75bc0dp5jhz7368,1758738589120,200,0.263331,0.318552,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,267,267,0,0,31
+req_01k5yft90hf75afbm22skvd883,1758738588689,200,0.262634,0.347185,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,318,318,0,0,47
+req_01k5yft8hhf7593tsvajqsx46c,1758738588210,200,0.308464,0.41121,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,2040,2040,0,0,57
+req_01k5yft85hear97cgrdhz7wyqh,1758738587825,200,0.261072,0.319071,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,275,275,0,0,33
+req_01k5yft7t0f758j2shh5z5g0bx,1758738587456,200,0.260904,0.317466,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,268,268,0,0,31
+req_01k5yfrck7fce9wwqetsxymptk,1758738526823,200,0.271178,0.452698,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,767,767,0,0,100
+req_01k5yfrc49eaet58e2y6qd0hk1,1758738526345,200,0.260746,0.37006,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,294,294,0,0,61
+req_01k5yfrbqmeadvsfk8a5wbhkze,1758738525940,200,0.261502,0.355833,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,327,327,0,0,52
+req_01k5yfrbbtfcdabw450pjr37ty,1758738525562,200,0.266916,0.325717,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,302,302,0,0,33
+req_01k5yfrawreadrq3cjbamd0r44,1758738525080,200,0.259561,0.360038,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,303,303,0,0,56
+req_01k5yfrafyeadv7tgrzdkp743g,1758738524670,200,0.262844,0.326292,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,277,277,0,0,36
+req_01k5yfra30eadr1m3xmqseeh2v,1758738524256,200,0.266998,0.313393,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,348,348,0,0,26
+req_01k5yfr9p8eadrvqyhqtpapdtv,1758738523848,200,0.260232,0.310887,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,289,289,0,0,28
+req_01k5yfr93gfcd9fg1888w5fx08,1758738523248,200,0.267686,0.398644,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,375,375,0,0,72
+req_01k5yfr8jff6ztd9dqg759rh8j,1758738522703,200,0.263226,0.376614,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,63
+req_01k5yfr86pfccadgp4y3t41gpb,1758738522326,200,0.265126,0.319782,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,337,337,0,0,31
+req_01k5yfr3t1eacvwkj5rzwwrge9,1758738517825,200,0.259783,0.305246,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,26
+req_01k5yfr36keacrjwz6qrw1gf1y,1758738517203,200,0.270188,0.419861,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,548,548,0,0,83
+req_01k5yfr2t8fca8rce68e2z9wme,1758738516808,200,0.26324,0.338352,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,290,290,0,0,42
+req_01k5yfr2d9f6yt1yekntpj4970,1758738516393,200,0.272181,0.355097,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,369,369,0,0,46
+req_01k5yfr1qkeacsjjnrkvq9g6hp,1758738515699,200,0.432896,0.558771,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,525,525,0,0,70
+req_01k5yfq5zwfc6b4ft2vht42644,1758738487292,200,0.260457,0.345914,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,300,300,0,0,48
+req_01k5yfq5fqea7rgca053p5wh8q,1758738486775,200,0.267655,0.424189,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,424,424,0,0,87
+req_01k5yfq540ea7vfvtbf4a8jx66,1758738486400,200,0.260243,0.320768,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,286,286,0,0,34
+req_01k5yfq4pxf6xb97gkw79annw6,1758738485981,200,0.267842,0.32208,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,260,260,0,0,31
+req_01k5yfq475f6xbtedck7fp4w5m,1758738485477,200,0.267278,0.309322,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,24
+req_01k5yfq3nvfc5b51m3j9hcbzc3,1758738484923,200,0.353587,0.435026,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,414,414,0,0,46
+req_01k5yfq3a8ea7rxt7h377knbmy,1758738484552,200,0.263655,0.312974,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,28
+req_01k5yfq2tpea7t8gdkepa58n6q,1758738484054,200,0.267054,0.447207,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,300,300,0,0,100
+req_01k5yfq2axea7t1q4892tf93fe,1758738483549,200,0.265034,0.445982,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,350,350,0,0,100
+req_01k5yfq1ypf6x8wgngvprxt57x,1758738483158,200,0.265897,0.331195,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,36
+req_01k5yfq1jqea7ragch3j4730p1,1758738482775,200,0.262093,0.329287,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,273,273,0,0,38
+req_01k5yfq173f6x8j1menyjxcrs5,1758738482403,200,0.266821,0.309456,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,265,265,0,0,24
+req_01k5yfq0t6ea7r85r0jv2ymq1m,1758738481990,200,0.262067,0.338008,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,279,279,0,0,42
+req_01k5yfjpd6f9ntem5vc9p3fm4p,1758738340262,200,0.265046,0.356398,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,51
+req_01k5yfjnxxf56vxjrsz8hyzmve,1758738339773,200,0.26997,0.378996,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,427,427,0,0,61
+req_01k5yfjne8f9mvvg6h99e7b0wx,1758738339272,200,0.273187,0.453582,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,667,667,0,0,100
+req_01k5yfjn29f9mtpqbca9zq1132,1758738338889,200,0.26238,0.334168,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,353,353,0,0,40
+req_01k5yfjmkaf56v48ftntkn5app,1758738338410,200,0.273556,0.386971,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,552,552,0,0,63
+req_01k5yfjm63e8jaxhr3vh0mxhtd,1758738337987,200,0.267158,0.366704,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,568,568,0,0,56
+req_01k5yfjkr3f56sxgxrvd4ey5vp,1758738337539,200,0.26633,0.333914,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,38
+req_01k5yfjkchf9kbh3r2g1xbc752,1758738337169,200,0.26435,0.310189,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,252,252,0,0,26
+req_01k5yfgr8he84bqezw36epsxqv,1758738276625,200,0.261312,0.386155,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,335,335,0,0,69
+req_01k5yfgqrqe83s4z4yvtm1c4bk,1758738276119,200,0.268512,0.448821,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,371,371,0,0,100
+req_01k5yfgpk2f8rv55zj0hqndqv4,1758738274914,200,0.264398,0.357426,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,425,425,0,0,52
+req_01k5yfgp68f4nt1c8qh6ag3kb1,1758738274504,200,0.267014,0.361159,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,445,445,0,0,52
+req_01k5yfgnp9e83tpry9tcfe450k,1758738273993,200,0.266734,0.382841,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,336,336,0,0,64
+req_01k5yfgn93f4nvymt0qpm6jzkg,1758738273571,200,0.260316,0.310684,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,257,257,0,0,29
+req_01k5yfgmx7e83td34j5hf8zrzw,1758738273191,200,0.262657,0.314067,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,389,389,0,0,29
+req_01k5yfgkwaf4mvrddp5yzen385,1758738272138,200,0.268236,0.318292,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,272,272,0,0,28
+req_01k5yfgkg2e82acdvh1rcd67s9,1758738271746,200,0.260496,0.331974,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,271,271,0,0,40
+req_01k5yfgk45f8nvp3vn6aw8ppx1,1758738271365,200,0.260183,0.328573,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,269,269,0,0,38
+req_01k5yfgjree81s04gs3x89etg8,1758738270990,200,0.261031,0.315629,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,299,299,0,0,31
+req_01k5yfgj8pe81s80gzhbc6cwtf,1758738270486,200,0.263933,0.446171,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,354,354,0,0,100
+req_01k5yfg4zse81bgcyd20nrqfgf,1758738256889,200,0.262639,0.328094,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,341,341,0,0,37
+req_01k5yfg4jyf4k8rxnspsfj0tw7,1758738256478,200,0.27427,0.339369,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,261,261,0,0,37
+req_01k5yfg46mf4k8d267ennn4et2,1758738256084,200,0.263235,0.326923,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,258,258,0,0,36
+req_01k5yfg3tbe80sd1d7fapy2jhy,1758738255691,200,0.263158,0.335106,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,278,278,0,0,40
+req_01k5yfg3bff4k9t7s9jbnc137e,1758738255215,200,0.262016,0.303805,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,266,266,0,0,24
+req_01k5yfakd4f2t9xgjtt7gwvyr7,1758738075044,200,0.257106,0.279682,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,82,82,0,0,13
+req_01k5yfajzxf2srmhf9wjv3tcqz,1758738074621,200,0.259266,0.306391,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,109,109,0,0,26
+req_01k5yfahjye68b2hr5dwqqsa3q,1758738073182,200,1.112283,1.2932109999999999,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,134,134,0,0,100
+req_01k5yfah3jf5stg4egfhykx7wd,1758738072690,200,0.256536,0.313243,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,81,81,0,0,32
+req_01k5yfagkhe688tr09v4579vh7,1758738072177,200,0.253519,0.341016,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,100,100,0,0,48
+req_01k5yf66a2f44twvk6abpj8tx0,1758737930562,200,0.259902,0.369718,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,159,159,0,0,61
+req_01k5yf65tdf44v86bvzgmn7ndv,1758737930061,200,0.259053,0.433598,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,160,160,0,0,97
+req_01k5yf65g5e529bqh7dpc0n395,1758737929733,200,0.256486,0.276515,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,98,98,0,0,12
+req_01k5yf652ze5299jfn53crarx2,1758737929311,200,0.254972,0.315657,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,116,116,0,0,34
+req_01k5yf64j3f1sswwf3hymknfw1,1758737928771,200,0.286561,0.467122,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,1190,1190,0,0,100
+req_01k5yf4ahvf1f9qyvtgzxtp256,1758737869371,200,0.268143,0.449671,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,227,227,0,0,100
+req_01k5yf4a5vf3crfw0xr8s1zks8,1758737868987,200,0.256215,0.296461,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,76,76,0,0,22
+req_01k5yf49swf3ctmxwa8cmqzwmm,1758737868604,200,0.261048,0.285555,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,76,76,0,0,14
+req_01k5yf496qf3css4kacmfej5m5,1758737867991,200,0.268379,0.449372,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,218,218,0,0,100
+req_01k5yf481cf3c9z289zyapax64,1758737866796,200,1.037725,1.099938,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,102,102,0,0,35
+req_01k5yf32ndf2xr86dr2ygg5mnj,1758737828525,200,0.263384,0.30002,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,86,86,0,0,21
+req_01k5yf32b9e46t9gxhk3w0er0q,1758737828201,200,0.25383,0.270788,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,91,91,0,0,10
+req_01k5yf31zvf2xs7sftnmat6d1y,1758737827835,200,0.2541,0.298978,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,91,91,0,0,25
+req_01k5yf31kpe46v4043naaymx01,1758737827446,200,0.258137,0.299017,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,72,72,0,0,23
+req_01k5yf312yf2x8p43ysqpd0sep,1758737826910,200,0.347178,0.43003,gemma2-9b-it,key_01k5yeq8w4e5rstcvfa2tqh5x8,92,92,0,0,46
