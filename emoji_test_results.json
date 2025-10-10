@@ -1,0 +1,1002 @@
+[
+  {
+    "sample_id": 1,
+    "instruction": "When did Virgin Australia start operating?",
+    "original_response": "Virgin Australia commenced services on 31 August 2000 as Virgin Blue, with two aircraft on a single route.",
+    "original_tokens": 23,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Virgin Australia ops on 31 Aug 2000 Virgin Blue, with 2 planes on 1 route.",
+        "emoji_tokens": 22,
+        "reduction": 1,
+        "reduction_pct": 4.3478260869565215
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Virgin Blue started 31 Aug 2000 with 2 aircraft on 1 route.",
+        "emoji_tokens": 18,
+        "reduction": 5,
+        "reduction_pct": 21.73913043478261
+      }
+    }
+  },
+  {
+    "sample_id": 2,
+    "instruction": "Which is a species of fish? Tope or Rope",
+    "original_response": "Tope",
+    "original_tokens": 2,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Tope",
+        "emoji_tokens": 2,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Tope",
+        "emoji_tokens": 2,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 3,
+    "instruction": "Why can camels survive for long without water?",
+    "original_response": "Camels use the fat in their humps to keep them filled with energy and hydration for long periods of time.",
+    "original_tokens": 23,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Camels use fat in humps to keep them filled with 🔋 & 💦 long-term.",
+        "emoji_tokens": 20,
+        "reduction": 3,
+        "reduction_pct": 13.043478260869565
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Camels use fat in humps for 🔋 & 💦 long-term.",
+        "emoji_tokens": 16,
+        "reduction": 7,
+        "reduction_pct": 30.434782608695656
+      }
+    }
+  },
+  {
+    "sample_id": 4,
+    "instruction": "Alice's parents have three daughters: Amy, Jessy, and what’s the name of the third daughter?",
+    "original_response": "The name of the third daughter is Alice",
+    "original_tokens": 8,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Third daughter is Alice",
+        "emoji_tokens": 4,
+        "reduction": 4,
+        "reduction_pct": 50.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "The 3rd daughter is Alice.",
+        "emoji_tokens": 8,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 5,
+    "instruction": "When was Tomoaki Komorida born?",
+    "original_response": "Tomoaki Komorida was born on July 10,1981.",
+    "original_tokens": 15,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Tomoaki Komorida born July 10, 1981.",
+        "emoji_tokens": 14,
+        "reduction": 1,
+        "reduction_pct": 6.666666666666667
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Tomoaki Komorida 📅 Jul 10, 1981.",
+        "emoji_tokens": 16,
+        "reduction": -1,
+        "reduction_pct": -6.666666666666667
+      }
+    }
+  },
+  {
+    "sample_id": 6,
+    "instruction": "If I have more pieces at the time of stalemate, have I won?",
+    "original_response": "No. \nStalemate is a drawn position. It doesn't matter who has captured more pieces or is in a winning position",
+    "original_tokens": 26,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "No. Stalemate = draw. Piece count or win status irrelevant.",
+        "emoji_tokens": 15,
+        "reduction": 11,
+        "reduction_pct": 42.30769230769231
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "No. Stalemate = draw. Piece count irrelevant.",
+        "emoji_tokens": 12,
+        "reduction": 14,
+        "reduction_pct": 53.84615384615385
+      }
+    }
+  },
+  {
+    "sample_id": 7,
+    "instruction": "Given a reference text about Lollapalooza, where does it take place, who started it and what is it?",
+    "original_response": "Lollapalooze is an annual musical festival held in Grant Park in Chicago, Illinois. It was started in 1991 as a farewell tour by Perry Farrell, singe of the group Jane's Addiction. The festival includes an array of musical genres including alternative rock, heavy metal, punk rock, hip hop, and electronic dance music. The festivals welcomes an estimated 400,000 people each year and sells out annually. Some notable headliners include: the Red Hot Chili Peppers, Chance the Rapper, Metallica, and Lady Gage. Lollapalooza is one of the largest and most iconic festivals in the world and a staple of Chicago.",
+    "original_tokens": 138,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Lollapalooza: annual music fest in Grant Park, Chicago. Started 1991 by Perry Farrell (Jane's Addiction) as farewell tour. Features alt rock, metal, punk, hip‑hop, EDM. Draws ~400k ppl yearly, sells out. Headliners: RHCP, Chance, Metallica, Lady Gage. One of world’s biggest, iconic Chicago staple.",
+        "emoji_tokens": 82,
+        "reduction": 56,
+        "reduction_pct": 40.57971014492754
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Lollapalooza is an annual music fest in Grant Park, Chicago, IL. Started in 1991 as Perry Farrell's Jane's Addiction farewell tour. Features alt rock, metal, punk, hip hop, EDM. Hosts ~400K attendees yearly. Headliners: Red Hot Chili Peppers, Chance the Rapper, Metallica, Lady Gaga. One of world's largest & iconic festivals.",
+        "emoji_tokens": 85,
+        "reduction": 53,
+        "reduction_pct": 38.405797101449274
+      }
+    }
+  },
+  {
+    "sample_id": 8,
+    "instruction": "Who gave the UN the land in NY to build their HQ",
+    "original_response": "John D Rockerfeller",
+    "original_tokens": 6,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "John D Rockerfeller",
+        "emoji_tokens": 6,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "John D Rockerfeller",
+        "emoji_tokens": 6,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 9,
+    "instruction": "Why mobile is bad for human",
+    "original_response": "We are always engaged one phone which is not good.",
+    "original_tokens": 11,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "We always engaged one phone, not good.",
+        "emoji_tokens": 9,
+        "reduction": 2,
+        "reduction_pct": 18.181818181818183
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Always on phones isn't good.",
+        "emoji_tokens": 7,
+        "reduction": 4,
+        "reduction_pct": 36.36363636363637
+      }
+    }
+  },
+  {
+    "sample_id": 10,
+    "instruction": "Who was John Moses Browning?",
+    "original_response": "John Moses Browning is one of the most well-known designer of modern firearms.  He started building firearms in his father's shop at the age of 13, and was awarded his first patent when he was 24.\n\nHe  designed the first reliable automatic pistol, and the first gas-operated firearm, as well inventing or improving single-shot, lever-action, and pump-action rifles and shotguns.\n\nToday, he is most well-known for the M1911 pistol, the Browning Automatic Rifle, and the Auto-5 shotgun, all of which are in still in current production in either their original design, or with minor changes.  His M1911 and Hi-Power pistols designs are some of the most reproduced firearms in the world today.",
+    "original_tokens": 152,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "John Moses Browning: famed firearms designer. Began at 13 in dad's shop; first patent at 24. Invented first reliable auto pistol 🚀 & gas‑op firearm 🔧; improved single‑shot, lever‑action, pump‑action rifles/shotguns. Known for M1911, BAR, Auto‑5 still in prod; M1911 & Hi‑Power among most reproduced worldwide 🌍.",
+        "emoji_tokens": 89,
+        "reduction": 63,
+        "reduction_pct": 41.44736842105263
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "John Moses Browning, a renowned firearms designer, began building guns at 13 and received his first patent at 24. He designed the 1st reliable auto pistol & gas-operated firearm, and improved single-shot, lever-action, and pump-action rifles & shotguns. Best known for the M1911 pistol, BAR, and Auto-5 shotgun—all still in production. His M1911 & Hi-Power pistols are among the most reproduced firearms globally.",
+        "emoji_tokens": 94,
+        "reduction": 58,
+        "reduction_pct": 38.15789473684211
+      }
+    }
+  },
+  {
+    "sample_id": 11,
+    "instruction": "Who is Thomas Jefferson?",
+    "original_response": "Thomas Jefferson (April 13, 1743 – July 4, 1826) was an American statesman, diplomat, lawyer, architect, philosopher, and Founding Father who served as the third president of the United States from 1801 to 1809. Among the Committee of Five charged by the Second Continental Congress with authoring the Declaration of Independence, Jefferson was the Declaration's primary author. Following the American Revolutionary War and prior to becoming the nation's third president in 1801, Jefferson was the first United States secretary of state under George Washington and then the nation's second vice president under John Adams.\n\nAmong the nation's Founding Fathers, Jefferson is considered unmatched in his intellectual depth and breadth. His passionate writings and advocacy for human rights, including freedom of thought, speech, and religion, were a leading inspiration behind the American Revolution, which ultimately gave rise to the American Revolutionary War, American independence, and the United States Constitution. Jefferson's ideas were globally influential in shaping and inspiring the Age of Enlightenment, which proved transformational in the late 17th and 18th centuries. He was a leading proponent of democracy, republicanism, and individual rights, and produced formative documents and decisions at the state, national, and international levels.\n\nDuring the American Revolution, Jefferson represented Virginia in the Second Continental Congress in Philadelphia, which adopted the Declaration of Independence on July 4, 1776. As a Virginia legislator, he drafted a state law for religious freedom. He served as the second Governor of Virginia from 1779 to 1781, during the Revolutionary War. In 1785, Jefferson was appointed the United States Minister to France, and subsequently, the nation's first secretary of state under President George Washington from 1790 to 1793. Jefferson and James Madison organized the Democratic-Republican Party to oppose the Federalist Party during the formation of the First Party System. With Madison, he anonymously wrote the Kentucky and Virginia Resolutions in 1798 and 1799, which sought to strengthen states' rights by nullifying the federal Alien and Sedition Acts.\n\nJefferson and Federalist John Adams became friends as well as political rivals, serving in the Continental Congress and drafting the Declaration of Independence together. In the 1796 presidential election between the two, Jefferson came in second, which according to electoral procedure at the time, made him vice president to Adams. Jefferson challenged Adams again in 1800 and won the presidency. After his term in office, Jefferson eventually reconciled with Adams and they shared a correspondence that lasted 14 years. He and Adams both died on the same day, July 4, 1826, which was also the 50th anniversary of Declaration of Independence.\n\nAs president, Jefferson pursued the nation's shipping and trade interests against Barbary pirates and aggressive British trade policies. Starting in 1803, he promoted a western expansionist policy with the Louisiana Purchase, which doubled the nation's claimed land area. To make room for settlement, Jefferson began the process of Indian tribal removal from the newly acquired territory. As a result of peace negotiations with France, his administration reduced military forces. He was re-elected in 1804, but his second term was beset with difficulties at home, including the trial of former vice president Aaron Burr. In 1807, American foreign trade was diminished when Jefferson implemented the Embargo Act in response to British threats to U.S. shipping. The same year, Jefferson signed the Act Prohibiting Importation of Slaves.\n\nJefferson was a plantation owner, lawyer, and politician, and mastered many disciplines including surveying, mathematics, horticulture, and mechanics. He was also an architect in the Palladian tradition. Jefferson's keen interest in religion and philosophy led to his appointment as president of the American Philosophical Society. He largely shunned organized religion but was influenced by Christianity, Epicureanism, and deism. Jefferson rejected fundamental Christianity, denying Christ's divinity. A philologist, Jefferson knew several languages. He was a prolific letter writer and corresponded with many prominent people, including Edward Carrington, John Taylor of Caroline, and James Madison. In 1785, Jefferson authored Notes on the State of Virginia, considered perhaps the most important American book published before 1800. Jefferson championed the ideals, values, and teachings of the Enlightenment.\n\nSince the 1790s, Jefferson was rumored to have had children by his sister-in-law and slave Sally Hemings, leading to what is known as the Jefferson-Hemings controversy. A 1998 DNA test concluded that one of Sally Hemings's children, Eston Hemings, was of the Jefferson male line. According to scholarly consensus, based on documentary and statistical evaluation, as well as oral history, Jefferson probably fathered at least six children with Hemings, including four that survived to adulthood.\n\nAfter retiring from public office, Jefferson founded the University of Virginia. Presidential scholars and historians generally praise Jefferson's public achievements, including his advocacy of religious freedom and tolerance in Virginia, his peaceful acquisition of the Louisiana Territory from France without war or controversy, and his ambitious and successful Lewis and Clark Expedition. Some modern historians are critical of Jefferson's personal involvement with slavery. Jefferson is consistently ranked among the top ten presidents of American history.",
+    "original_tokens": 1070,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Thomas Jefferson (Apr 13 1743 – Jul 4 1826) was an American statesman, diplomat, lawyer, architect, philosopher & Founding Father. He was the 3rd U.S. president (1801‑09), first U.S. secretary of state (1790‑93), 2nd VP (1797‑01) and a key author of the Declaration of Independence. Jefferson championed liberty, religious freedom, democracy, and individual rights. He drafted the Kentucky & Virginia Resolutions, founded the Democratic‑Republican Party, and led the Louisiana Purchase (1803) which doubled U.S. territory. He enacted the Embargo Act (1807) and the Act Prohibiting Importation of Slaves. Jefferson was a plantation owner, lawyer, architect (Palladian), and scholar; he founded the University of Virginia. He had a controversial relationship with Sally Hemings, fathering several children. Jefferson is ranked among the top U.S. presidents.",
+        "emoji_tokens": 210,
+        "reduction": 860,
+        "reduction_pct": 80.37383177570094
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Thomas Jefferson (April 13, 1743 – July 4, 1826) was an American statesman, diplomat, lawyer, architect, philosopher, and Founding Father who served as the 3rd U.S. president (1801–1809). Primary author of the Declaration of Independence, he was also 1st U.S. secretary of state under George Washington and 2nd vice president under John Adams.\n\nA leading Founding Father, Jefferson was renowned for his intellectual breadth and advocacy for human rights, freedom of thought, speech, and religion. His ideas inspired the American Revolution and shaped the Enlightenment. He championed democracy, republicanism, and individual rights, contributing to key state, national, and international documents.\n\nDuring the Revolution, he represented Virginia in the Second Continental Congress and drafted Virginia’s law for religious freedom. Served as Virginia’s 2nd governor (1779–1781), U.S. Minister to France (1785), and 1st secretary of state (1790–1793). With James Madison, he founded the Democratic-Republican Party and authored the Kentucky and Virginia Resolutions (1798–1799) to oppose the Alien and Sedition Acts.\n\nJefferson and John Adams were rivals-turned-friends, both serving in Congress and drafting the Declaration. Jefferson became vice president in 1796 and president in 1800. They both died on July 4, 1826, the 50th anniversary of the Declaration.\n\nAs president, Jefferson pursued trade interests against British policies and Barbary pirates. In 1803, he oversaw the Louisiana Purchase, doubling U.S. territory. He initiated Indian tribal removal to make room for settlers. His administration reduced military forces after peace with France. Re-elected in 1804, his second term faced challenges, including the trial of Aaron Burr. In 1807, he signed the Embargo Act and the Act Prohibiting Importation of Slaves.\n\nA polymath, Jefferson mastered surveying, mathematics, horticulture, mechanics, and architecture. He was influenced by Christianity, Epicureanism, and deism, rejecting fundamental Christianity. A skilled linguist, he wrote extensively and corresponded with many prominent figures. His 1785 work *Notes on the State of Virginia* was a landmark American text.\n\nRumors since the 1790s suggested Jefferson fathered children with Sally Hemings, his sister-in-law and slave. A 1998 DNA test confirmed one child, Eston Hemings, was of Jefferson’s male line. Scholars believe Jefferson likely fathered at least six children with Hemings.\n\nAfter retiring, Jefferson founded the University of Virginia. Historians praise his achievements, including promoting religious freedom, acquiring Louisiana peacefully, and supporting the Lewis and Clark Expedition. Some criticize his involvement with slavery. Jefferson is consistently ranked among the top 10 U.S. presidents.",
+        "emoji_tokens": 587,
+        "reduction": 483,
+        "reduction_pct": 45.140186915887845
+      }
+    }
+  },
+  {
+    "sample_id": 12,
+    "instruction": "Who was Kyle Van Zyl playing against when he scored 36 of hisa teams 61 points?",
+    "original_response": "Kyle Van Zyl was playing against Boland U21 when he scored 36 points, leading his team to victory in a 61-3 win.",
+    "original_tokens": 31,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Kyle Van Zyl vs Boland U21 when he scored 36 pts, led team to 61-3 win.",
+        "emoji_tokens": 25,
+        "reduction": 6,
+        "reduction_pct": 19.35483870967742
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Kyle Van Zyl vs Boland U21, 36 of 61 pts, 61-3 win.",
+        "emoji_tokens": 23,
+        "reduction": 8,
+        "reduction_pct": 25.806451612903224
+      }
+    }
+  },
+  {
+    "sample_id": 13,
+    "instruction": "From the passage list down the areas for which Dar es Salaam is Tanzania's most prominent city. List the results in comma separated format.",
+    "original_response": "arts, fashion, media, film, television, finance",
+    "original_tokens": 11,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "arts, fashion, media, film, television, finance",
+        "emoji_tokens": 11,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "arts, fashion, media, film, TV, finance",
+        "emoji_tokens": 11,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 14,
+    "instruction": "What is a polygon?",
+    "original_response": "A polygon is a form in Geometry.  It is a single dimensional plane made of connecting lines and any number of vertices.  It is a closed chain of connected line segments or edges.  The vertices of the polygon are formed where two edges meet.  Examples of polygons are hexagons, pentagons, and octagons.  Any plane that does not contain edges or vertices is not a polygon.  An example of a non-polygon is a circle.",
+    "original_tokens": 96,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Polygon: 2D shape in Geometry, closed chain of line segments (edges) with vertices where edges meet. Examples: hexagon, pentagon, octagon. Non‑polygon: shape without edges/vertices, e.g., circle.",
+        "emoji_tokens": 49,
+        "reduction": 47,
+        "reduction_pct": 48.95833333333333
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "A polygon is a Geometry form: a 2D plane w/ connected line segments (edges) & vertices where edges meet. Examples: hexagons, pentagons, octagons. Circles ⭕ are non-polygons.",
+        "emoji_tokens": 51,
+        "reduction": 45,
+        "reduction_pct": 46.875
+      }
+    }
+  },
+  {
+    "sample_id": 15,
+    "instruction": "How do I start running?",
+    "original_response": "Make sure you get comfortable running shoes and attire. Start with achievable goal in mind like a 5K race. If you never ran before, start gradually from a walk, to brisk walk, light jog aiming for 15-30mins initially. Slowly increase your running time and distance as your fitness level improves. One of the most important things is cool down and gentle stretching. Always listen to your body, and take rest days when needed to prevent injury.",
+    "original_tokens": 93,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Get comfy running shoes & attire.  \nStart with goal: 5K race.  \nIf new, start walking → brisk walk → light jog, 15‑30min.  \nGradually ↑ run time & dist as fitness ↑.  \nKey: cool down & stretch.  \nListen to body & rest days to avoid injury.",
+        "emoji_tokens": 67,
+        "reduction": 26,
+        "reduction_pct": 27.956989247311824
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Get comfy shoes & attire. Start w/ achievable goal (e.g., 5K). New? Begin w/ walk → brisk walk → light jog (15-30min). Gradually ↑ time/dist as fitness ↑. Cool down & stretch. Listen to body; rest when needed to prevent injury.",
+        "emoji_tokens": 62,
+        "reduction": 31,
+        "reduction_pct": 33.33333333333333
+      }
+    }
+  },
+  {
+    "sample_id": 16,
+    "instruction": "Which episodes of season four of Game of Thrones did Michelle MacLaren direct?",
+    "original_response": "She directed \"Oathkeeper\" and \"First of His Name\" the fourth and fifth episodes of season four, respectively.",
+    "original_tokens": 25,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Directed Oathkeeper & First of His Name (eps 4 & 5)",
+        "emoji_tokens": 17,
+        "reduction": 8,
+        "reduction_pct": 32.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Directed \"Oathkeeper\" & \"First of His Name\" (eps 4 & 5, S4).",
+        "emoji_tokens": 24,
+        "reduction": 1,
+        "reduction_pct": 4.0
+      }
+    }
+  },
+  {
+    "sample_id": 17,
+    "instruction": "What is process mining?",
+    "original_response": "Process mining brings together data mining, data science and process management to find process efficiencies.",
+    "original_tokens": 17,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Process mining combines data mining, data science & process mgmt to find efficiencies.",
+        "emoji_tokens": 16,
+        "reduction": 1,
+        "reduction_pct": 5.88235294117647
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Process mining combines data mining, data science & process mgmt to find process efficiencies.",
+        "emoji_tokens": 17,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 18,
+    "instruction": "What are some unique curtain tie backs that you can make yourself?",
+    "original_response": "There are many items you can use to make a curtain tie back. Some ideas for this include a chain, a circle and pin, jute rope, wooden beaded rope, a necklack or bracelet, a door knob, a length of a leather belt, macrame rope, or a string of artificial flowers.",
+    "original_tokens": 65,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Use 🔗, circle+pin, 🪢, 🪵✨, 💍, 🚪, 🪖, 🪢, 🌸.",
+        "emoji_tokens": 37,
+        "reduction": 28,
+        "reduction_pct": 43.07692307692308
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Chain, circle & pin, jute rope, wooden beaded rope, necklace/bracelet, door knob, leather belt strip, macrame rope, or fake flower string.",
+        "emoji_tokens": 36,
+        "reduction": 29,
+        "reduction_pct": 44.61538461538462
+      }
+    }
+  },
+  {
+    "sample_id": 19,
+    "instruction": "What is a dispersive prism?",
+    "original_response": "A dispersive prism is an optical prism that disperses the light's different wavelengths at different angles. When white light is shined through a dispersive prism it will separate into the different colors of the rainbow.",
+    "original_tokens": 42,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "A dispersive prism is an optical prism that disperses light wavelengths at different angles. White light thru prism splits into 🌈 colors.",
+        "emoji_tokens": 28,
+        "reduction": 14,
+        "reduction_pct": 33.33333333333333
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "A dispersive prism is an optical prism that disperses light wavelengths at different angles. White light through it splits into rainbow colors.",
+        "emoji_tokens": 26,
+        "reduction": 16,
+        "reduction_pct": 38.095238095238095
+      }
+    }
+  },
+  {
+    "sample_id": 20,
+    "instruction": "Identify which instrument is string or percussion: Cantaro, Gudok",
+    "original_response": "Gudok is string, Cantaro is percussion.",
+    "original_tokens": 11,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Gudok string, Cantaro percussion.",
+        "emoji_tokens": 9,
+        "reduction": 2,
+        "reduction_pct": 18.181818181818183
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Gudok is string, Cantaro is percussion.",
+        "emoji_tokens": 11,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 21,
+    "instruction": "Give me the top 5 golf equipment company names.",
+    "original_response": "Titleist, Taylormade, Callaway, Ping, Cobra",
+    "original_tokens": 14,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Titleist, Taylormade, Callaway, Ping, Cobra",
+        "emoji_tokens": 14,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Titleist, Taylormade, Callaway, Ping, Cobra",
+        "emoji_tokens": 14,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 22,
+    "instruction": "What individual has won the most Olympic gold medals in the history of the games?",
+    "original_response": "Michael Phelps has won the most gold medals of all time with 23 golds.",
+    "original_tokens": 17,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Michael Phelps has 23 golds, most ever.",
+        "emoji_tokens": 11,
+        "reduction": 6,
+        "reduction_pct": 35.294117647058826
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Michael Phelps has won the most gold medals of all time with 23 golds.",
+        "emoji_tokens": 17,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 23,
+    "instruction": "Which Dutch artist painted “Girl with a Pearl Earring”?",
+    "original_response": "Vermeer",
+    "original_tokens": 2,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Vermeer",
+        "emoji_tokens": 2,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Vermeer",
+        "emoji_tokens": 2,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 24,
+    "instruction": "What happens when the sun goes down?",
+    "original_response": "When the sun sets, the evening starts.",
+    "original_tokens": 9,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "When sun sets, evening starts.",
+        "emoji_tokens": 7,
+        "reduction": 2,
+        "reduction_pct": 22.22222222222222
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Sunset → evening.",
+        "emoji_tokens": 5,
+        "reduction": 4,
+        "reduction_pct": 44.44444444444444
+      }
+    }
+  },
+  {
+    "sample_id": 25,
+    "instruction": "What is a verb?",
+    "original_response": "A verb is an action word that describes an activity.  Examples of verbs are the following: swimming, hiking, biking, roller skating, or skydiving.  All of these single and combination word examples are tied to an activity that any living thing can do.  For example, a dog can bike ride with a human when the human is pedaling the bike.  Verb use is not limited to humans or people only but applies to all living things.",
+    "original_tokens": 93,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Verb = action word ⚙️. Examples: swim, hike, bike, skate, skydiv. Can be single or combo words. Any living thing can perform. Eg dog bike ride with human pedaling. Verb use ≠ limited to humans; applies to all living things.",
+        "emoji_tokens": 57,
+        "reduction": 36,
+        "reduction_pct": 38.70967741935484
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "A verb is an action word describing activity. Examples: swimming, hiking, biking, roller skating, skydiving. All are activities any living thing can do. A dog can bike ride with a human pedaling. Verbs apply to all living things, not just humans.",
+        "emoji_tokens": 56,
+        "reduction": 37,
+        "reduction_pct": 39.784946236559136
+      }
+    }
+  },
+  {
+    "sample_id": 26,
+    "instruction": "Extract the owner of Lamborghini and a listing of the different types of Huracan cars that Lamborghini has produced for its Motorsport division.",
+    "original_response": "Vokswagen Group owns Lamborghini through its subsidiary, Audi.\n\nLamborghini has produced the following Huracan motorsport models:\n- Huracán LP 620-2 Super Trofeo EVO\n- Huracán LP 620-2 Super Trofeo EVO2\n- Huracán Super Trofeo GT2\n- Huracán GT3\n- Huracán GT3 Evo\n- Huracán GT3 Evo 2",
+    "original_tokens": 95,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Volkswagen Group owns Lamborghini via Audi.  \nHuracan LP 620-2 ST EVO, Huracan LP 620-2 ST EVO2, Huracan ST GT2, Huracan GT3, Huracan GT3 Evo, Huracan GT3 Evo 2",
+        "emoji_tokens": 64,
+        "reduction": 31,
+        "reduction_pct": 32.631578947368425
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Volkswagen Group owns Lamborghini through subsidiary Audi.\n\nHuracan motorsport models:\n- Huracán LP 620-2 Super Trofeo EVO\n- Huracán LP 620-2 Super Trofeo EVO2\n- Huracán Super Trofeo GT2\n- Huracán GT3\n- Huracán GT3 Evo\n- Huracán GT3 Evo 2",
+        "emoji_tokens": 86,
+        "reduction": 9,
+        "reduction_pct": 9.473684210526317
+      }
+    }
+  },
+  {
+    "sample_id": 27,
+    "instruction": "Which of the following is useful for transportation: a glass of wine, a lamp, a train, an iced cube tray, a plane, a bicycle, an apple and a scooter.",
+    "original_response": "The useful objects for transportation in the list are train, plane, bicyle and scooter.",
+    "original_tokens": 18,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Useful for transport: train, plane, bike, scooter.",
+        "emoji_tokens": 13,
+        "reduction": 5,
+        "reduction_pct": 27.77777777777778
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Train, plane, bike, scooter.",
+        "emoji_tokens": 8,
+        "reduction": 10,
+        "reduction_pct": 55.55555555555556
+      }
+    }
+  },
+  {
+    "sample_id": 28,
+    "instruction": "Identify which instrument is string or woodwind: Panduri, Zurna",
+    "original_response": "Zurna is woodwind, Panduri is string.",
+    "original_tokens": 12,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Zurna is woodwind, Panduri is string.",
+        "emoji_tokens": 12,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Zurna is woodwind, Panduri is string.",
+        "emoji_tokens": 12,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 29,
+    "instruction": "What is the average lifespan of a Golden Retriever?",
+    "original_response": "The average lifespan of a Golden Retriever is 12 to 13 years.",
+    "original_tokens": 17,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "The average lifespan of a Golden Retriever is 12 to 13 years.",
+        "emoji_tokens": 17,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Avg lifespan of Golden Retriever: 12–13 yrs.",
+        "emoji_tokens": 14,
+        "reduction": 3,
+        "reduction_pct": 17.647058823529413
+      }
+    }
+  },
+  {
+    "sample_id": 30,
+    "instruction": "Who became king of Holland in 1806?",
+    "original_response": "William I of the Netherlands became king of Holland in 1806.",
+    "original_tokens": 14,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "William I of Netherlands became king of Holland 1806.",
+        "emoji_tokens": 12,
+        "reduction": 2,
+        "reduction_pct": 14.285714285714285
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "William I of the Netherlands became king of Holland in 1806.",
+        "emoji_tokens": 14,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 31,
+    "instruction": "What is best Playstation or Xbox",
+    "original_response": "Playstation and Xbox are two competing game consoles, where which is \"best\" will depend on the preferences of the gamer.  From a graphics and performance perspective they are comparable, with Sony's Playstation technically leading, though most gamers would be unlikely to notice a significant difference.  From a game library perspective, both consoles have their respective first-party titles that appeal to different demographics.  For example, Microsoft has seen great popularity due to popular title Halo being exclusively available on the console.  On the other hand, Playstation has popular exclusive titles such as God of War and Gran Turismo.  Ultimately the decision of which console is best will likely come down to which games titles the purchaser prefers.",
+    "original_tokens": 139,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Playstation vs Xbox: both similar in graphics/perf; Sony slightly ahead but difference minimal. Library: Xbox → Halo, others; PS → God of War, GT. Choice depends on exclusive titles you prefer.",
+        "emoji_tokens": 43,
+        "reduction": 96,
+        "reduction_pct": 69.06474820143885
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Playstation & Xbox are competing consoles; \"best\" depends on gamer preferences. Graphics/perf are comparable, Sony leads technically, but most won’t notice. Both have exclusive titles: Xbox has Halo, PS has God of War & Gran Turismo. Choice depends on preferred games.",
+        "emoji_tokens": 57,
+        "reduction": 82,
+        "reduction_pct": 58.992805755395686
+      }
+    }
+  },
+  {
+    "sample_id": 32,
+    "instruction": "Who played Billy the Kid in The Left Handed Gun",
+    "original_response": "Paul Newman",
+    "original_tokens": 2,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Paul Newman",
+        "emoji_tokens": 2,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Paul Newman",
+        "emoji_tokens": 2,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 33,
+    "instruction": "why did Syd Barrett left the Pink Floyd?",
+    "original_response": "Syd Barrett was one of the main members of the Pink Floyd. He has used drugs a lot and after a while he was not able to perform with the team. Even though the band gave him multiple chances, he could not keep up with the band. In the end, they had to ask him to leave the band. The main reason that he has left the team is his health problems and addiction to drugs.",
+    "original_tokens": 84,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Syd Barrett left Pink Floyd due to drug addiction & health issues. Despite multiple chances, he couldn't keep up, so the band asked him to leave.",
+        "emoji_tokens": 32,
+        "reduction": 52,
+        "reduction_pct": 61.904761904761905
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Syd Barrett was a key Pink Floyd member who heavily used drugs. Over time, he couldn't perform with the band. Despite multiple chances, he couldn't keep up. Eventually, the band asked him to leave due to health issues & drug addiction.",
+        "emoji_tokens": 51,
+        "reduction": 33,
+        "reduction_pct": 39.285714285714285
+      }
+    }
+  },
+  {
+    "sample_id": 34,
+    "instruction": "what is REST API",
+    "original_response": "REST API is an architectural style for building network APIs. In practice, most REST APIs are using JSON over HTTP. REST APIs have several properties that make them very popular.\n\nHTTP is the foundational and the most popular network protocol across the internet. By using HTTP, REST APIs can fully utilize the internet infrastructure, which greatly reduce the complexity and operational costs. For example, using HTTPS for transport security, and using URL for request routing.\n\nJSON is a simple, stable, and intuitive data format , which is not expected to change ever. This offers great ease of use and stability to REST APIs. For high performance applications, binary formats can be used instead, such as protobuf or thrift.\n\nREST APIs are often designed as CRUD APIs, where API operations are commonly expressed as Create, Retrieve, Update, and Delete operations on resources. CRUD operations are naturally mapped to HTTP methods (POST, GET, PUT/PATCH, and DELETE), and API resources can be naturally identified using URLs.",
+    "original_tokens": 194,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "REST API = architectural style for network APIs. Uses JSON over HTTP. HTTP gives infra, HTTPS sec, URLs route. JSON simple, stable. Binary like protobuf for high perf. CRUD: Create, Retrieve, Update, Delete mapped to POST, GET, PUT/PATCH, DELETE; resources via URLs.",
+        "emoji_tokens": 61,
+        "reduction": 133,
+        "reduction_pct": 68.55670103092784
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "REST API is an architectural style for network APIs, using JSON over HTTP. It leverages HTTP infrastructure, reducing complexity & costs via HTTPS for security and URLs for routing. JSON is simple, stable, and intuitive, offering ease of use. For performance, binary formats like protobuf may be used. REST APIs are often CRUD-based, mapping to HTTP methods (POST, GET, PUT/PATCH, DELETE) via URLs.",
+        "emoji_tokens": 84,
+        "reduction": 110,
+        "reduction_pct": 56.70103092783505
+      }
+    }
+  },
+  {
+    "sample_id": 35,
+    "instruction": "What is underwriting?",
+    "original_response": "Underwriting (UW) services are provided by some large financial institutions, such as banks, insurance companies and investment houses, whereby they guarantee payment in case of damage or financial loss and accept the financial risk for liability arising from such guarantee. An underwriting arrangement may be created in a number of situations including insurance, issues of security in a public offering, and bank lending, among others. The person or institution that agrees to sell a minimum number of securities of the company for commission is called the underwriter.\n\nThe term \"underwriting\" derives from the Lloyd's of London insurance market. Financial backers (or risk takers), who would accept some of the risk on a given venture (historically a sea voyage with associated risks of shipwreck) in exchange for a premium, would literally write their names under the risk information that was written on a Lloyd's slip created for this purpose.",
+    "original_tokens": 179,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Underwriting (UW) = banks, insurers, investment houses guarantee payment for loss & take risk. Used in insurance, public securities, bank lending. Underwriter = sells min. securities for commission. Term from Lloyd's: backers write names under risk slip for premium.",
+        "emoji_tokens": 55,
+        "reduction": 124,
+        "reduction_pct": 69.27374301675978
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Underwriting (UW) is a financial service where institutions (banks, insurers, etc.) guarantee payment for losses & accept related risks. It applies to insurance, securities issuance, & lending. The underwriter agrees to sell a min. # of securities for a fee. The term comes from Lloyd's of London, where risk-takers signed under risk info on Lloyd's slips to take on voyage risks for a premium.",
+        "emoji_tokens": 85,
+        "reduction": 94,
+        "reduction_pct": 52.513966480446925
+      }
+    }
+  },
+  {
+    "sample_id": 36,
+    "instruction": "Give me a list of some characteristics of a good coffee shop?",
+    "original_response": "Some characteristics of good coffee shops include:\n- Very good coffee, either freshly roasted locally or acquired from a quality roaster\n- High end coffee grinders, brewing machines, and a high quality espresso machine and well-trained baristas\n- Different coffee roast options (i.e. medium roast, dark roast) and brewing methods (i.e. drip coffee and pour-over) available\n- A variety of cafe fare, such as pastries and croissants, available for purchase to accompany coffee\n- Ample seating, with power outlets available by most seats.",
+    "original_tokens": 113,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "- Great coffee: fresh local roast or top roaster\n- High‑end gear: grinders, brewers, espresso machine + skilled baristas\n- Roast & brew options: med, dark, drip, pour‑over\n- Food: pastries, croissants, etc. to pair\n- Seating: plenty + power outlets near seats 🪑🔌",
+        "emoji_tokens": 78,
+        "reduction": 35,
+        "reduction_pct": 30.973451327433626
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Good coffee shops have:  \n- Great coffee (fresh local or quality roaster)  \n- High-end grinders, brewers, espresso machines & skilled baristas  \n- Varied roasts (med, dark) & brew methods (drip, pour-over)  \n- Cafe fare (pastries, croissants)  \n- Ample seating w/ power outlets",
+        "emoji_tokens": 74,
+        "reduction": 39,
+        "reduction_pct": 34.51327433628318
+      }
+    }
+  },
+  {
+    "sample_id": 37,
+    "instruction": "Please summarize what Linkedin does.",
+    "original_response": "Linkedin is a social platform that business professionals create profiles on and network with other business professionals. It is used to network, career development, and for jobseekers to find jobs. Linkedin has over 900 million users from over 200 countries. Linkedin can be used to post resumes/CVs, organizing events, joining groups, writing articles, publishing job postings, posting picture, posting videos, and more!",
+    "original_tokens": 82,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Linkedin: social platform for biz pros to create profiles & network. Used for networking, career dev, jobseekers. 900M users in 200+ countries. Features: post 📄, 📅, 👥, 📝, 💼, 📸, 🎥, etc.",
+        "emoji_tokens": 66,
+        "reduction": 16,
+        "reduction_pct": 19.51219512195122
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "LinkedIn is a social platform for professionals to create profiles, network, and advance careers. Used for job searches, resume posting, event organization, group joining, article writing, job postings, and media sharing. Has >900M users across 200+ countries.",
+        "emoji_tokens": 52,
+        "reduction": 30,
+        "reduction_pct": 36.58536585365854
+      }
+    }
+  },
+  {
+    "sample_id": 38,
+    "instruction": "Who saved Andromeda from the sea monster",
+    "original_response": "Perseus",
+    "original_tokens": 3,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Perseus",
+        "emoji_tokens": 3,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Perseus",
+        "emoji_tokens": 3,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      }
+    }
+  },
+  {
+    "sample_id": 39,
+    "instruction": "How can I contribute to Spark?",
+    "original_response": "Yes, Spark is an open source project and anyone can contribute to it.",
+    "original_tokens": 15,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Spark is open source; anyone can contribute.",
+        "emoji_tokens": 9,
+        "reduction": 6,
+        "reduction_pct": 40.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Yes, Spark is open-source; all may contribute.",
+        "emoji_tokens": 11,
+        "reduction": 4,
+        "reduction_pct": 26.666666666666668
+      }
+    }
+  },
+  {
+    "sample_id": 40,
+    "instruction": "Who are ''The Lumières\" ?",
+    "original_response": "The Lumières (literally in English: The Lights) was a cultural, philosophical, literary and intellectual movement beginning in the second half of the 17th century, originating in western Europe and spreading throughout the rest of Europe. It included philosophers such as Baruch Spinoza, David Hume, John Locke, Edward Gibbon, Voltaire, Jean-Jacques Rousseau, Denis Diderot, Pierre Bayle and Isaac Newton. This movement is influenced by the scientific revolution in southern Europe arising directly from the Italian renaissance with people like Galileo Galilei. Over time it came to mean the Siècle des Lumières, in English the Age of Enlightenment.[Note 1]\n\nMembers of the movement saw themselves as a progressive élite, and battled against religious and political persecution, fighting against what they saw as the irrationality, arbitrariness, obscurantism and superstition of the previous centuries. They redefined the study of knowledge to fit the ethics and aesthetics of their time. Their works had great influence at the end of the 18th century, in the American Declaration of Independence and the French Revolution.\n\nThis intellectual and cultural renewal by the Lumières movement was, in its strictest sense, limited to Europe. These ideas were well understood in Europe, but beyond France the idea of \"enlightenment\" had generally meant a light from outside, whereas in France it meant a light coming from within oneself.\n\nIn the most general terms, in science and philosophy, the Enlightenment aimed for the triumph of reason over faith and belief; in politics and economics, the triumph of the bourgeois over nobility and clergy.",
+    "original_tokens": 335,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "The Lumières = Enlightenment, a 17th‑century Euro‑cultural/philosophical movement. Key figures: Spinoza, Hume, Locke, Gibbon, Voltaire, Rousseau, Diderot, Bayle, Newton. Influenced by Sci. Revolution & Italian Renaissance (Galileo). Aimed to triumph reason over faith, bourgeois over nobility. Impacted US Declaration & French Revolution. 🌍📚✨",
+        "emoji_tokens": 96,
+        "reduction": 239,
+        "reduction_pct": 71.34328358208955
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "The Lumières (The Lights) was a cultural, philosophical, & intellectual movement from late 17th c. Europe, led by thinkers like Spinoza, Locke, Voltaire, & Rousseau. Influenced by the sci rev & Renaissance (Galileo), it promoted reason over faith, & bourgeois over nobility. Key in the Am Decl of Indep & French Rev. In France, \"enlightenment\" meant inner reason; elsewhere, it was seen as external.",
+        "emoji_tokens": 99,
+        "reduction": 236,
+        "reduction_pct": 70.44776119402985
+      }
+    }
+  },
+  {
+    "sample_id": 41,
+    "instruction": "Using examples taken from the text give me a summary of the main arguments in favour of slavery reparations in the United States and the anticipated cost of enacting such reparations",
+    "original_response": "In spite of progressive changes since the end of enforcement of Jim Crow and the successes of the fight for civil rights there are still inherent racial inequalities in the USA which negatively affect the civil, political, economic, social and cultural rights of African Americans today.  A United Nations report of 2016 did not endorse a specific reparations proposal, but did call out that there is an ideology of white supremacy present in the population of the United States that inhibits social cohesion.  Further arguments have been made identifying slavery as a cause of mass incarcerations, poverty and other ills that affect today’s African Americans.\nIt could be argued that there is an inherent acknowledgement that the case exists to examine the impact of slavery on the social, political and economic life of the United States in the annual submission to Congress of the \"Commission to Study and Develop Reparation Proposals for African-Americans Act”.  There are also individual cities within the USA which have instituted reparations.  Estimates of the cost to African Americans of the United States’ history of discrimination have been estimated variously at $1.4 trillion, $4.7 trillion, $5.7 trillion, $14.2 trillion and $17.1 trillion.  These estimates express the projected cost in $ to restore the black community to the economic position it would have if it had not been subjected to slavery and discrimination.",
+    "original_tokens": 277,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Slavery reparations: racial inequalities persist post‑Jim Crow; UN 2016 cites white‑supremacy ideology harming cohesion; slavery linked to mass inc., 💸, 🩺. Commission to Study & Develop Reparation Proposals for African‑Americans Act reviews impact. Some U.S. cities enacted reparations. Costs: $1.4T, $4.7T, $5.7T, $14.2T, $17.1T to restore black community to pre‑slavery econ pos.",
+        "emoji_tokens": 113,
+        "reduction": 164,
+        "reduction_pct": 59.205776173285194
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Racial inequalities persist in the US, affecting African Americans’ civil, political, economic, social & cultural rights. A 2016 UN report noted white supremacy hinders social cohesion. Slavery is linked to mass incarceration, poverty & other issues. The \"Reparation Proposals Act\" acknowledges slavery’s impact. Cities have enacted reparations. Cost estimates range from $1.4T to $17.1T to restore economic equity.",
+        "emoji_tokens": 89,
+        "reduction": 188,
+        "reduction_pct": 67.87003610108303
+      }
+    }
+  },
+  {
+    "sample_id": 42,
+    "instruction": "When was the wheel invented?",
+    "original_response": "No one knows when the wheel was first made. Archaeological evidence seems to show that the wheel was first used to make pottery in Mesopotamia about 7,000 years ago, during the Neolithic period. Later, it was used to make chariots. Chariot wheels have been found in Sumer as early as 3000 BC. The wheel is one of the most important inventions in human history. It was very useful for making pottery and getting around on land. It is also a key part of machines.",
+    "original_tokens": 108,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "No one knows exact date. Earliest evidence: pottery wheel in Mesopotamia ~7k yrs ago (Neolithic). Chariot wheels found in Sumer ~3000 BC. Wheel = key invention for pottery, transport, & machinery.",
+        "emoji_tokens": 53,
+        "reduction": 55,
+        "reduction_pct": 50.92592592592593
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "No one knows when the wheel was first made. Archaeological evidence shows it was first used for pottery in Mesopotamia ~7,000 years ago (Neolithic). Later used for chariots; chariot wheels found in Sumer as early as 3000 BC. The wheel is one of humanity’s most important inventions, vital for pottery, land travel, and machinery.",
+        "emoji_tokens": 78,
+        "reduction": 30,
+        "reduction_pct": 27.77777777777778
+      }
+    }
+  },
+  {
+    "sample_id": 43,
+    "instruction": "write a scene between two actors discussing movie Inception",
+    "original_response": "Actress 1: \"Oh my god, have you seen Inception?\"\n\nActor 2: \"Yes! That movie blew my mind. What did you think of it?\"\n\nActress 1: \"Honestly, I was so confused for most of it. But it was so interesting, I couldn't look away. I had to know what was going on.\"\n\nActor 2: \"That's exactly how I felt. It's one of those movies that you have to pay attention to every detail, or you'll get lost.\"\n\nActress 1: \"Absolutely. And the way they played with time and reality was so cool. I don't think I've ever seen a movie like that before.\"\n\nActor 2: \"Yeah, the concept of entering someone's dreams to implant an idea was mind-boggling. And the way they executed it was so well done.\"\n\nActress 1: \"It was. And the cast was amazing too. Leonardo DiCaprio was incredible as usual, and I loved seeing Ellen Page in a different type of role.\"\n\nActor 2: \"Definitely. And the action scenes were so intense. The zero-gravity hallway fight was insane.\"\n\nActress 1: \"Oh my god, yes. I was on the edge of my seat for that one. And the ending...I still can't decide what it means.\"\n\nActor 2: \"I know, right? It's one of those movies that leaves you with so many questions. But that's part of what makes it so great.\"\n\nActress 1: \"Exactly. I love when movies challenge me to think and leave me wanting more. Inception definitely did that.\"\n\nActor 2: \"Agreed. It's definitely one of my all-time favorites. I could watch it a hundred times and still discover something new.\"\n\nActress 1: \"Same here. It's just one of those movies that sticks with you long after it's over.\"",
+    "original_tokens": 398,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Actress 1: \"Inception? 🔥\"\n\nActor 2: \"Yes! Mind‑blown. What did u think?\"\n\nActress 1: \"Confused at first, but hooked. Needed to know every detail.\"\n\nActor 2: \"Same. Must pay attention or get lost.\"\n\nActress 1: \"Time & reality tricks were 🔥. Never seen that before.\"\n\nActor 2: \"Dream‑implant concept = mind‑boggle. Execution was 🔝.\"\n\nActress 1: \"Cast stellar. DiCaprio as always, Page in a new role.\"\n\nActor 2: \"Action intense. Zero‑gravity hallway fight = insane.\"\n\nActress 1: \"Edge‑of‑seat. Ending… still ambiguous.\"\n\nActor 2: \"Leaves many questions. That's why it's great.\"\n\nActress 1: \"Love films that challenge & leave you wanting more. Inception did that.\"\n\nActor 2: \"Agreed. All‑time fave. Can watch 100× & still find new stuff.\"\n\nActress 1: \"Same. Sticks with you long after it's over.\"",
+        "emoji_tokens": 251,
+        "reduction": 147,
+        "reduction_pct": 36.93467336683417
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "A1: \"Oh my god, have you seen *Inception*?\"  \nA2: \"Yes! That movie blew my mind. What’d you think?\"  \nA1: \"Honestly, I was confused most of it. But too interesting to look away.\"  \nA2: \"Same. Miss one detail, you’re lost.\"  \nA1: \"Agreed. Time & reality twists were cool. Never seen anything like it.\"  \nA2: \"Dream-planting concept was mind-blowing. Execution flawless.\"  \nA1: \"Agreed. Cast was stellar. DiCaprio was great. Loved Ellen Page’s role.\"  \nA2: \"Zero-G hallway fight? Insane.\"  \nA1: \"Yes! Edge-of-seat moment. Ending? Still clueless.\"  \nA2: \"Right? Leaves you with so many questions. Part of its greatness.\"  \nA1: \"Love when a movie makes you think & crave more. *Inception* did that.\"  \nA2: \"Agreed. One of my faves. Watch it 100x, still find new stuff.\"  \nA1: \"Same. Sticks with you forever.\"",
+        "emoji_tokens": 245,
+        "reduction": 153,
+        "reduction_pct": 38.44221105527638
+      }
+    }
+  },
+  {
+    "sample_id": 44,
+    "instruction": "Did dinosaurs have lips?",
+    "original_response": "Recent research suggests that the popular perception that dinosaurs had exposed teeth may be incorrect, and the current hypothesis is that the Tyrannosaurus rex did indeed have lips. A 2023 study by Dr Mark Witton of the University of Portsmouth said popular depictions of dinosaurs in movies like Jurassic Park are out of date. The study examined a large tooth that had spent over 500 days in the mouth of a Tyrannosaurus rex with no evidence of substantial wear, which is consistent with all findings of teeth found in the theropod family of dinosaurs. When contrasted with alligators and crocodiles, who have no lips and have more easily damaged teeth the theory says the evidence points to theropods, including Tyrannosaurus rex did indeed have lips. There would have been expected to be wear on the thin enamel on the teeth far more consistent with modern animals like crocodiles if dinosaurs had no lips.",
+    "original_tokens": 186,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Recent research shows T. rex & other theropods likely had lips. A 2023 study of a 500‑day‑old T. rex tooth showed no wear, unlike alligators/crocodiles that lack lips and wear teeth more. This supports the lip hypothesis.",
+        "emoji_tokens": 57,
+        "reduction": 129,
+        "reduction_pct": 69.35483870967742
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Recent research suggests the popular belief that dinosaurs had exposed teeth may be incorrect. Current hypothesis: Tyrannosaurus rex had lips. A 2023 study by Dr. Mark Witton (Univ. of Portsmouth) said movie depictions (e.g., Jurassic Park) are outdated. The study examined a large T. rex tooth with no significant wear after 500+ days in the mouth—consistent with theropod teeth. Contrasting alligators/crocs (no lips, more fragile teeth), the evidence points to theropods, including T. rex, having lips. If dinosaurs lacked lips, tooth wear would match modern crocs, but it doesn’t.",
+        "emoji_tokens": 136,
+        "reduction": 50,
+        "reduction_pct": 26.881720430107524
+      }
+    }
+  },
+  {
+    "sample_id": 45,
+    "instruction": "Are lilies safe for cats?",
+    "original_response": "No, lilies are toxic to cats if consumed and should not be kept in a household with cats",
+    "original_tokens": 20,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "No, lilies toxic to cats if consumed; avoid in home with cats.",
+        "emoji_tokens": 16,
+        "reduction": 4,
+        "reduction_pct": 20.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "No, lilies are toxic to cats & shouldn't be in homes with cats.",
+        "emoji_tokens": 17,
+        "reduction": 3,
+        "reduction_pct": 15.0
+      }
+    }
+  },
+  {
+    "sample_id": 46,
+    "instruction": "What is Sunshine Recession?",
+    "original_response": "It is known as the deepest period in which sunspots are not virtually visible. Deepest period is related to sun cycle's process called solar minimum",
+    "original_tokens": 29,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Deepest phase where sunspots invisible = solar min",
+        "emoji_tokens": 11,
+        "reduction": 18,
+        "reduction_pct": 62.06896551724138
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Sunshine Recession = deepest period w/ few/no sunspots, part of solar minimum.",
+        "emoji_tokens": 19,
+        "reduction": 10,
+        "reduction_pct": 34.48275862068966
+      }
+    }
+  },
+  {
+    "sample_id": 47,
+    "instruction": "What is the currency in use in the Netherlands?",
+    "original_response": "The currency in use in the Netherlands is the euro.",
+    "original_tokens": 11,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Netherlands uses euro.",
+        "emoji_tokens": 5,
+        "reduction": 6,
+        "reduction_pct": 54.54545454545454
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "The currency in the Netherlands is the euro.",
+        "emoji_tokens": 9,
+        "reduction": 2,
+        "reduction_pct": 18.181818181818183
+      }
+    }
+  },
+  {
+    "sample_id": 48,
+    "instruction": "What is the best tv series in the world",
+    "original_response": "Dexter- The Dexter is so exciting to watch that it should be the best TV series in the world",
+    "original_tokens": 21,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Dexter - exciting to watch, best TV series 🌍",
+        "emoji_tokens": 13,
+        "reduction": 8,
+        "reduction_pct": 38.095238095238095
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Dexter – so thrilling it's the best TV series.",
+        "emoji_tokens": 12,
+        "reduction": 9,
+        "reduction_pct": 42.857142857142854
+      }
+    }
+  },
+  {
+    "sample_id": 49,
+    "instruction": "Who was the first to record the Needles and Pins song?",
+    "original_response": "The first artist to record Needles and Pins song was DeShannon.",
+    "original_tokens": 15,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "First to record Needles & Pins was DeShannon.",
+        "emoji_tokens": 12,
+        "reduction": 3,
+        "reduction_pct": 20.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "DeShannon first recorded \"Needles and Pins.\"",
+        "emoji_tokens": 11,
+        "reduction": 4,
+        "reduction_pct": 26.666666666666668
+      }
+    }
+  },
+  {
+    "sample_id": 50,
+    "instruction": "Provide me a list of the different types of harnesses used in rock climbing",
+    "original_response": "Minimalistic Harness: has gear loops that are sewn on\nLightweight Harness: has leg loops that are removable\nBig Wall Harness: uses padded waist belts and leg loops\nFull Body Harness: mostly for children with small pelvises, or for scenarios that risk inversion\nChest Harness: to be used with a sit harness\nCaving Harness: made of ultra durable material and multiple attachment points\nCanyon Harness: has a built-in seat protector for rappeling.",
+    "original_tokens": 97,
+    "models": {
+      "openai/gpt-oss-20b": {
+        "emoji_response": "Min Harness: gear loops sewn on  \nLW Harness: leg loops removable  \nBW Harness: padded waist & leg loops  \nFB Harness: for kids with small pelvises or inversion risk  \nCh Harness: used with sit harness  \nCav Harness: ultra durable, multi‑attach pts  \nCany Harness: seat protector for rappeling",
+        "emoji_tokens": 69,
+        "reduction": 28,
+        "reduction_pct": 28.865979381443296
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Minimalist: gear loops sewn-on  \nLightweight: removable leg loops  \nBig Wall: padded waist & leg loops  \nFull Body: for small pelvises or inversion risk  \nChest: used w/ sit harness  \nCaving: ultra-durable, multi-attach  \nCanyon: built-in seat protector for rappel",
+        "emoji_tokens": 68,
+        "reduction": 29,
+        "reduction_pct": 29.896907216494846
+      }
+    }
+  }
+]
