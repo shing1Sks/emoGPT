@@ -6,16 +6,16 @@
     "original_tokens": 23,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Virgin Australia ops on 31 Aug 2000 Virgin Blue, with 2 planes on 1 route.",
-        "emoji_tokens": 22,
-        "reduction": 1,
-        "reduction_pct": 4.3478260869565215
+        "emoji_response": "Virgin Australia 🎟️ on 📅 31 Aug 2000 as Virgin Blue, ✈️✈️ on a single route.",
+        "emoji_tokens": 31,
+        "reduction": -8,
+        "reduction_pct": -34.78260869565217
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Virgin Blue started 31 Aug 2000 with 2 aircraft on 1 route.",
-        "emoji_tokens": 18,
-        "reduction": 5,
-        "reduction_pct": 21.73913043478261
+        "emoji_response": "Virgin Australia started on 31 Aug 2000 as Virgin Blue, with 2 aircraft on 1 route.",
+        "emoji_tokens": 23,
+        "reduction": 0,
+        "reduction_pct": 0.0
       }
     }
   },
@@ -46,16 +46,16 @@
     "original_tokens": 23,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Camels use fat in humps to keep them filled with 🔋 & 💦 long-term.",
-        "emoji_tokens": 20,
-        "reduction": 3,
-        "reduction_pct": 13.043478260869565
+        "emoji_response": "🐫 use fat in humps → 🔋 & 💦 for ⏰",
+        "emoji_tokens": 18,
+        "reduction": 5,
+        "reduction_pct": 21.73913043478261
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Camels use fat in humps for 🔋 & 💦 long-term.",
-        "emoji_tokens": 16,
-        "reduction": 7,
-        "reduction_pct": 30.434782608695656
+        "emoji_response": "Camels use fat in humps → 🔋 & 💦 for ⏰.",
+        "emoji_tokens": 18,
+        "reduction": 5,
+        "reduction_pct": 21.73913043478261
       }
     }
   },
@@ -66,16 +66,16 @@
     "original_tokens": 8,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Third daughter is Alice",
-        "emoji_tokens": 4,
-        "reduction": 4,
-        "reduction_pct": 50.0
-      },
-      "qwen/qwen3-32b": {
-        "emoji_response": "The 3rd daughter is Alice.",
+        "emoji_response": "The name of the third daughter is Alice",
         "emoji_tokens": 8,
         "reduction": 0,
         "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "The third daughter is Alice.",
+        "emoji_tokens": 6,
+        "reduction": 2,
+        "reduction_pct": 25.0
       }
     }
   },
@@ -86,16 +86,16 @@
     "original_tokens": 15,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Tomoaki Komorida born July 10, 1981.",
+        "emoji_response": "Tomoaki Komorida was born on July 10,1981.",
+        "emoji_tokens": 15,
+        "reduction": 0,
+        "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "Tomoaki Komorida born 7/10/1981.",
         "emoji_tokens": 14,
         "reduction": 1,
         "reduction_pct": 6.666666666666667
-      },
-      "qwen/qwen3-32b": {
-        "emoji_response": "Tomoaki Komorida 📅 Jul 10, 1981.",
-        "emoji_tokens": 16,
-        "reduction": -1,
-        "reduction_pct": -6.666666666666667
       }
     }
   },
@@ -106,16 +106,16 @@
     "original_tokens": 26,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "No. Stalemate = draw. Piece count or win status irrelevant.",
-        "emoji_tokens": 15,
-        "reduction": 11,
-        "reduction_pct": 42.30769230769231
+        "emoji_response": "No. Stalemate is 🟤. It doesn't matter who has 📦 or is in a 🏆.",
+        "emoji_tokens": 27,
+        "reduction": -1,
+        "reduction_pct": -3.8461538461538463
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "No. Stalemate = draw. Piece count irrelevant.",
-        "emoji_tokens": 12,
-        "reduction": 14,
-        "reduction_pct": 53.84615384615385
+        "emoji_response": "No. Stalemate = draw 🤝. Doesn't matter who has more pieces or advantage.",
+        "emoji_tokens": 21,
+        "reduction": 5,
+        "reduction_pct": 19.230769230769234
       }
     }
   },
@@ -126,16 +126,16 @@
     "original_tokens": 138,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Lollapalooza: annual music fest in Grant Park, Chicago. Started 1991 by Perry Farrell (Jane's Addiction) as farewell tour. Features alt rock, metal, punk, hip‑hop, EDM. Draws ~400k ppl yearly, sells out. Headliners: RHCP, Chance, Metallica, Lady Gage. One of world’s biggest, iconic Chicago staple.",
-        "emoji_tokens": 82,
-        "reduction": 56,
-        "reduction_pct": 40.57971014492754
+        "emoji_response": "Lollapalooza 🎸 is an annual festival in Grant Park, Chicago, IL. Started 1991 by Perry Farrell, ex‑Jane's Addiction, it’s a farewell tour turned event. Features alt rock, metal, punk, hip hop, EDM. Draws ~400k people yearly, sells out. Headliners: RHCP, Chance, Metallica, Lady Gage. One of the world’s biggest, iconic Chicago staple.",
+        "emoji_tokens": 93,
+        "reduction": 45,
+        "reduction_pct": 32.608695652173914
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Lollapalooza is an annual music fest in Grant Park, Chicago, IL. Started in 1991 as Perry Farrell's Jane's Addiction farewell tour. Features alt rock, metal, punk, hip hop, EDM. Hosts ~400K attendees yearly. Headliners: Red Hot Chili Peppers, Chance the Rapper, Metallica, Lady Gaga. One of world's largest & iconic festivals.",
-        "emoji_tokens": 85,
-        "reduction": 53,
-        "reduction_pct": 38.405797101449274
+        "emoji_response": "Lollapalooza is an annual music fest 🎸 in Grant Park, Chicago, IL. Started in 1991 as a farewell tour by Perry Farrell 🎤 (Jane's Addiction). Features alt rock, metal, punk, hip hop, EDM 🎶. Hosts ~400K attendees yearly 🎉. Headliners: Red Hot Chili Peppers, Chance the Rapper, Metallica, Lady Gaga. One of world's largest & iconic festivals 🌍.",
+        "emoji_tokens": 102,
+        "reduction": 36,
+        "reduction_pct": 26.08695652173913
       }
     }
   },
@@ -166,16 +166,16 @@
     "original_tokens": 11,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "We always engaged one phone, not good.",
+        "emoji_response": "We always engaged on phone which not good.",
         "emoji_tokens": 9,
         "reduction": 2,
         "reduction_pct": 18.181818181818183
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Always on phones isn't good.",
-        "emoji_tokens": 7,
-        "reduction": 4,
-        "reduction_pct": 36.36363636363637
+        "emoji_response": "Always on 📱 ≠ good.",
+        "emoji_tokens": 8,
+        "reduction": 3,
+        "reduction_pct": 27.27272727272727
       }
     }
   },
@@ -186,16 +186,16 @@
     "original_tokens": 152,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "John Moses Browning: famed firearms designer. Began at 13 in dad's shop; first patent at 24. Invented first reliable auto pistol 🚀 & gas‑op firearm 🔧; improved single‑shot, lever‑action, pump‑action rifles/shotguns. Known for M1911, BAR, Auto‑5 still in prod; M1911 & Hi‑Power among most reproduced worldwide 🌍.",
-        "emoji_tokens": 89,
-        "reduction": 63,
-        "reduction_pct": 41.44736842105263
+        "emoji_response": "John Moses Browning was a legendary firearm designer. Started in dad's shop at 13, got first patent at 24. Designed first reliable auto pistol 🎯, first gas‑operated gun 🔧, and improved single‑shot, lever‑action, pump‑action rifles & shotguns. Today best known for M1911, BAR, Auto‑5, still in production. His M1911 & Hi‑Power are among most reproduced pistols worldwide.",
+        "emoji_tokens": 95,
+        "reduction": 57,
+        "reduction_pct": 37.5
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "John Moses Browning, a renowned firearms designer, began building guns at 13 and received his first patent at 24. He designed the 1st reliable auto pistol & gas-operated firearm, and improved single-shot, lever-action, and pump-action rifles & shotguns. Best known for the M1911 pistol, BAR, and Auto-5 shotgun—all still in production. His M1911 & Hi-Power pistols are among the most reproduced firearms globally.",
-        "emoji_tokens": 94,
-        "reduction": 58,
-        "reduction_pct": 38.15789473684211
+        "emoji_response": "John Moses Browning, a firearms designer, began building guns at 13 and got his 1st patent at 24. He designed the 1st reliable auto pistol 🔫 & gas-operated firearm, improving single-shot, lever-action, and pump-action rifles/shotguns. Known for M1911 pistol 🔫, BAR ⚔️, and Auto-5 shotgun 🔫, all still in production. His M1911 & Hi-Power pistol designs are among the most reproduced firearms globally.",
+        "emoji_tokens": 104,
+        "reduction": 48,
+        "reduction_pct": 31.57894736842105
       }
     }
   },
@@ -206,16 +206,16 @@
     "original_tokens": 1070,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Thomas Jefferson (Apr 13 1743 – Jul 4 1826) was an American statesman, diplomat, lawyer, architect, philosopher & Founding Father. He was the 3rd U.S. president (1801‑09), first U.S. secretary of state (1790‑93), 2nd VP (1797‑01) and a key author of the Declaration of Independence. Jefferson championed liberty, religious freedom, democracy, and individual rights. He drafted the Kentucky & Virginia Resolutions, founded the Democratic‑Republican Party, and led the Louisiana Purchase (1803) which doubled U.S. territory. He enacted the Embargo Act (1807) and the Act Prohibiting Importation of Slaves. Jefferson was a plantation owner, lawyer, architect (Palladian), and scholar; he founded the University of Virginia. He had a controversial relationship with Sally Hemings, fathering several children. Jefferson is ranked among the top U.S. presidents.",
-        "emoji_tokens": 210,
-        "reduction": 860,
-        "reduction_pct": 80.37383177570094
+        "emoji_response": "Thomas Jefferson 📅 1743‑1826, 🇺🇸 Founding Father, 3rd 🇺🇸 President (1801‑09). Primary author of the Declaration of Independence. Served as 1st U.S. Secretary of State under Washington, 2nd VP under Adams. Renowned for intellectual depth, advocacy of freedom of thought, speech, religion, and individual rights. Key proponent of democracy, republicanism, and Enlightenment ideas. Drafted Virginia religious freedom law, served as 2nd Governor of Virginia (1779‑81). Minister to France (1785), organized Democratic‑Republican Party with Madison, co‑authored Kentucky & Virginia Resolutions (1798‑99). Friend & rival of Adams; elected VP (1796), President (1800). Reconciled with Adams; both died 4/4/1826, 50th anniversary of Declaration. As president: fought Barbary pirates, opposed British trade, promoted western expansion via Louisiana Purchase (1803), doubled land area. Initiated Indian removal, enacted Embargo Act (1807), signed Act Prohibiting Importation of Slaves. Plantation owner, lawyer, politician, surveyor, mathematician, horticulturist, mechanic, architect (Palladian). President of American Philosophical Society; influenced by Christianity, Epicureanism, deism; rejected Christ's divinity. Polyglot, prolific letter writer. Authored Notes on the State of Virginia (1785). Rumored father of Sally Hemings' children; DNA confirmed Eston Hemings. Founded University of Virginia. Ranked among top ten U.S. presidents; praised for religious freedom, Louisiana acquisition, Lewis & Clark Expedition; criticized for slavery involvement.",
+        "emoji_tokens": 362,
+        "reduction": 708,
+        "reduction_pct": 66.16822429906543
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Thomas Jefferson (April 13, 1743 – July 4, 1826) was an American statesman, diplomat, lawyer, architect, philosopher, and Founding Father who served as the 3rd U.S. president (1801–1809). Primary author of the Declaration of Independence, he was also 1st U.S. secretary of state under George Washington and 2nd vice president under John Adams.\n\nA leading Founding Father, Jefferson was renowned for his intellectual breadth and advocacy for human rights, freedom of thought, speech, and religion. His ideas inspired the American Revolution and shaped the Enlightenment. He championed democracy, republicanism, and individual rights, contributing to key state, national, and international documents.\n\nDuring the Revolution, he represented Virginia in the Second Continental Congress and drafted Virginia’s law for religious freedom. Served as Virginia’s 2nd governor (1779–1781), U.S. Minister to France (1785), and 1st secretary of state (1790–1793). With James Madison, he founded the Democratic-Republican Party and authored the Kentucky and Virginia Resolutions (1798–1799) to oppose the Alien and Sedition Acts.\n\nJefferson and John Adams were rivals-turned-friends, both serving in Congress and drafting the Declaration. Jefferson became vice president in 1796 and president in 1800. They both died on July 4, 1826, the 50th anniversary of the Declaration.\n\nAs president, Jefferson pursued trade interests against British policies and Barbary pirates. In 1803, he oversaw the Louisiana Purchase, doubling U.S. territory. He initiated Indian tribal removal to make room for settlers. His administration reduced military forces after peace with France. Re-elected in 1804, his second term faced challenges, including the trial of Aaron Burr. In 1807, he signed the Embargo Act and the Act Prohibiting Importation of Slaves.\n\nA polymath, Jefferson mastered surveying, mathematics, horticulture, mechanics, and architecture. He was influenced by Christianity, Epicureanism, and deism, rejecting fundamental Christianity. A skilled linguist, he wrote extensively and corresponded with many prominent figures. His 1785 work *Notes on the State of Virginia* was a landmark American text.\n\nRumors since the 1790s suggested Jefferson fathered children with Sally Hemings, his sister-in-law and slave. A 1998 DNA test confirmed one child, Eston Hemings, was of Jefferson’s male line. Scholars believe Jefferson likely fathered at least six children with Hemings.\n\nAfter retiring, Jefferson founded the University of Virginia. Historians praise his achievements, including promoting religious freedom, acquiring Louisiana peacefully, and supporting the Lewis and Clark Expedition. Some criticize his involvement with slavery. Jefferson is consistently ranked among the top 10 U.S. presidents.",
-        "emoji_tokens": 587,
-        "reduction": 483,
-        "reduction_pct": 45.140186915887845
+        "emoji_response": "Thomas Jefferson (April 13, 1743 – July 4, 1826) was an American statesman, diplomat, lawyer, architect, philosopher, and Founding Father who served as the 3rd U.S. president (1801–1809). As a member of the Committee of Five, he authored the Declaration of Independence. Before presidency, he was 1st U.S. Secretary of State under George Washington and 2nd Vice President under John Adams.\n\nAmong Founding Fathers, Jefferson is unmatched in intellectual depth. His writings on human rights, freedom of thought, speech, and religion inspired the American Revolution, leading to independence and the Constitution. His ideas shaped the Age of Enlightenment. A proponent of democracy, republicanism, and individual rights, he influenced key documents and decisions at all levels.\n\nDuring the Revolution, Jefferson represented Virginia in the Second Continental Congress, which adopted the Declaration on July 4, 1776. As a Virginia legislator, he drafted a religious freedom law. He was 2nd Governor of Virginia (1779–1781) during the war. In 1785, he became U.S. Minister to France, then 1st Secretary of State (1790–1793). With James Madison, he founded the Democratic-Republican Party to oppose the Federalists. They anonymously wrote the Kentucky and Virginia Resolutions (1798–1799) to nullify the Alien and Sedition Acts.\n\nJefferson and Adams were rivals-turned-friends, serving together in Congress and drafting the Declaration. In 1796, Jefferson came second in the election, becoming VP. He defeated Adams in 1800 to become president. After retirement, he reconciled with Adams; both died on July 4, 1826, the 50th anniversary of the Declaration.\n\nAs president, Jefferson pursued trade interests against Barbary pirates and British policies. In 1803, he oversaw the Louisiana Purchase, doubling U.S. territory. He initiated Indian removal for settlement. After peace with France, he reduced military forces. Re-elected in 1804, his second term faced challenges like Aaron Burr’s trial. In 1807, he signed the Embargo Act and the Act Prohibiting Importation of Slaves.\n\nJefferson was a plantation owner, lawyer, and polymath skilled in surveying, math, horticulture, mechanics, and architecture. He was influenced by Christianity, Epicureanism, and deism but rejected fundamental Christianity. A polyglot and prolific writer, he corresponded with figures like Madison and authored *Notes on the State of Virginia* (1785), a key pre-1800 American text. He championed Enlightenment ideals.\n\nSince the 1790s, rumors linked Jefferson to Sally Hemings, his sister-in-law and enslaved woman. A 1998 DNA test confirmed Eston Hemings was Jefferson’s descendant. Scholars agree he likely fathered six children with Hemings, four of whom survived.\n\nAfter retirement, Jefferson founded the University of Virginia. Historians praise his advocacy for religious freedom, the peaceful Louisiana Purchase, and the Lewis & Clark Expedition. Critics highlight his involvement with slavery. Jefferson ranks among top 10 U.S. presidents.",
+        "emoji_tokens": 655,
+        "reduction": 415,
+        "reduction_pct": 38.78504672897196
       }
     }
   },
@@ -226,16 +226,16 @@
     "original_tokens": 31,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Kyle Van Zyl vs Boland U21 when he scored 36 pts, led team to 61-3 win.",
-        "emoji_tokens": 25,
-        "reduction": 6,
-        "reduction_pct": 19.35483870967742
+        "emoji_response": "Kyle Van Zyl vs Boland U21 today, scored 36 pts, led 👥 to 🏆 61-3.",
+        "emoji_tokens": 28,
+        "reduction": 3,
+        "reduction_pct": 9.67741935483871
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Kyle Van Zyl vs Boland U21, 36 of 61 pts, 61-3 win.",
-        "emoji_tokens": 23,
-        "reduction": 8,
-        "reduction_pct": 25.806451612903224
+        "emoji_response": "Kyle Van Zyl vs Boland U21 → 36 pts (61-3 win).",
+        "emoji_tokens": 19,
+        "reduction": 12,
+        "reduction_pct": 38.70967741935484
       }
     }
   },
@@ -266,16 +266,16 @@
     "original_tokens": 96,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Polygon: 2D shape in Geometry, closed chain of line segments (edges) with vertices where edges meet. Examples: hexagon, pentagon, octagon. Non‑polygon: shape without edges/vertices, e.g., circle.",
-        "emoji_tokens": 49,
-        "reduction": 47,
-        "reduction_pct": 48.95833333333333
+        "emoji_response": "Polygon: a 🟦 shape in Geometry made of ➡️ forming a 🔒 chain. Vertices 🟢 occur where ➡️ meet. 📐 examples: hexagon, pentagon, octagon. Anything without ➡️/🟢 (e.g., 🔵) isn’t a polygon.",
+        "emoji_tokens": 67,
+        "reduction": 29,
+        "reduction_pct": 30.208333333333332
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "A polygon is a Geometry form: a 2D plane w/ connected line segments (edges) & vertices where edges meet. Examples: hexagons, pentagons, octagons. Circles ⭕ are non-polygons.",
-        "emoji_tokens": 51,
-        "reduction": 45,
-        "reduction_pct": 46.875
+        "emoji_response": "A polygon is a 2D shape in geometry 📐. It’s a closed chain of line segments 🔗 or edges, connected at vertices ⚒️. Vertices form where 2 edges meet. Examples: hexagons, pentagons, octagons. A shape w/o edges/vertices ❌ or w/ curves like a circle ⭕ is not a polygon.",
+        "emoji_tokens": 82,
+        "reduction": 14,
+        "reduction_pct": 14.583333333333334
       }
     }
   },
@@ -286,16 +286,16 @@
     "original_tokens": 93,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Get comfy running shoes & attire.  \nStart with goal: 5K race.  \nIf new, start walking → brisk walk → light jog, 15‑30min.  \nGradually ↑ run time & dist as fitness ↑.  \nKey: cool down & stretch.  \nListen to body & rest days to avoid injury.",
-        "emoji_tokens": 67,
-        "reduction": 26,
-        "reduction_pct": 27.956989247311824
+        "emoji_response": "Get 👟 & 👚. Start goal 5K. If new, 🚶‍♂️→🚶‍♂️💨→🏃‍♂️ 15‑30 min. 📈 time & dist as fitness ↑. 🧘. Listen to body, rest days to 🚫💥.",
+        "emoji_tokens": 79,
+        "reduction": 14,
+        "reduction_pct": 15.053763440860216
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Get comfy shoes & attire. Start w/ achievable goal (e.g., 5K). New? Begin w/ walk → brisk walk → light jog (15-30min). Gradually ↑ time/dist as fitness ↑. Cool down & stretch. Listen to body; rest when needed to prevent injury.",
-        "emoji_tokens": 62,
-        "reduction": 31,
-        "reduction_pct": 33.33333333333333
+        "emoji_response": "Get comfy shoes & gear. Start w/ achievable goal (5K). New? Begin w/ walk → brisk walk → light jog (15-30 mins). ↑ time/dist as fitness ↑. Cool down & stretch 🧘. Listen to body & rest 🛌 to avoid injury.",
+        "emoji_tokens": 60,
+        "reduction": 33,
+        "reduction_pct": 35.483870967741936
       }
     }
   },
@@ -306,16 +306,16 @@
     "original_tokens": 25,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Directed Oathkeeper & First of His Name (eps 4 & 5)",
-        "emoji_tokens": 17,
-        "reduction": 8,
-        "reduction_pct": 32.0
+        "emoji_response": "🎬 Oathkeeper & First of His Name (eps 4 & 5, S4)",
+        "emoji_tokens": 28,
+        "reduction": -3,
+        "reduction_pct": -12.0
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Directed \"Oathkeeper\" & \"First of His Name\" (eps 4 & 5, S4).",
-        "emoji_tokens": 24,
-        "reduction": 1,
-        "reduction_pct": 4.0
+        "emoji_response": "Directed 🎬 \"Oathkeeper\" & \"First of His Name\" (eps 4 & 5, S4).",
+        "emoji_tokens": 27,
+        "reduction": -2,
+        "reduction_pct": -8.0
       }
     }
   },
@@ -326,16 +326,16 @@
     "original_tokens": 17,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Process mining combines data mining, data science & process mgmt to find efficiencies.",
-        "emoji_tokens": 16,
-        "reduction": 1,
-        "reduction_pct": 5.88235294117647
+        "emoji_response": "Process mining 🤝 🔍, 🧪 & ⚙️ to find 💡.",
+        "emoji_tokens": 21,
+        "reduction": -4,
+        "reduction_pct": -23.52941176470588
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Process mining combines data mining, data science & process mgmt to find process efficiencies.",
-        "emoji_tokens": 17,
-        "reduction": 0,
-        "reduction_pct": 0.0
+        "emoji_response": "Process mining combines data mining, data science & process mgmt → find process efficiencies. 🔄📊🔍",
+        "emoji_tokens": 25,
+        "reduction": -8,
+        "reduction_pct": -47.05882352941176
       }
     }
   },
@@ -346,16 +346,16 @@
     "original_tokens": 65,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Use 🔗, circle+pin, 🪢, 🪵✨, 💍, 🚪, 🪖, 🪢, 🌸.",
-        "emoji_tokens": 37,
-        "reduction": 28,
-        "reduction_pct": 43.07692307692308
+        "emoji_response": "Use 🔗, 🔵+📌, 🌿, 🌲+✨, 💍, 🚪, 🐍, 🧶, or 🌸.",
+        "emoji_tokens": 42,
+        "reduction": 23,
+        "reduction_pct": 35.38461538461539
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Chain, circle & pin, jute rope, wooden beaded rope, necklace/bracelet, door knob, leather belt strip, macrame rope, or fake flower string.",
-        "emoji_tokens": 36,
-        "reduction": 29,
-        "reduction_pct": 44.61538461538462
+        "emoji_response": "Use chain, 🔗circle+pin, 🪢jute rope, 🪵beaded rope, jewelry 🎒, door knob 🔑, leather belt 🧦, macrame 🧶, or fake flowers 🌸.",
+        "emoji_tokens": 52,
+        "reduction": 13,
+        "reduction_pct": 20.0
       }
     }
   },
@@ -366,13 +366,13 @@
     "original_tokens": 42,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "A dispersive prism is an optical prism that disperses light wavelengths at different angles. White light thru prism splits into 🌈 colors.",
-        "emoji_tokens": 28,
-        "reduction": 14,
-        "reduction_pct": 33.33333333333333
+        "emoji_response": "Dispersive prism splits light into colors. White light → rainbow.",
+        "emoji_tokens": 14,
+        "reduction": 28,
+        "reduction_pct": 66.66666666666666
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "A dispersive prism is an optical prism that disperses light wavelengths at different angles. White light through it splits into rainbow colors.",
+        "emoji_response": "A dispersive prism is an optical prism that splits light into its wavelengths → different angles. White light → prism → rainbow colors.",
         "emoji_tokens": 26,
         "reduction": 16,
         "reduction_pct": 38.095238095238095
@@ -386,10 +386,10 @@
     "original_tokens": 11,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Gudok string, Cantaro percussion.",
-        "emoji_tokens": 9,
-        "reduction": 2,
-        "reduction_pct": 18.181818181818183
+        "emoji_response": "Gudok is string, Cantaro is percussion.",
+        "emoji_tokens": 11,
+        "reduction": 0,
+        "reduction_pct": 0.0
       },
       "qwen/qwen3-32b": {
         "emoji_response": "Gudok is string, Cantaro is percussion.",
@@ -432,10 +432,10 @@
         "reduction_pct": 35.294117647058826
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Michael Phelps has won the most gold medals of all time with 23 golds.",
-        "emoji_tokens": 17,
-        "reduction": 0,
-        "reduction_pct": 0.0
+        "emoji_response": "Michael Phelps has won the most 🏅 with 23 golds.",
+        "emoji_tokens": 15,
+        "reduction": 2,
+        "reduction_pct": 11.76470588235294
       }
     }
   },
@@ -466,16 +466,16 @@
     "original_tokens": 9,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "When sun sets, evening starts.",
-        "emoji_tokens": 7,
-        "reduction": 2,
-        "reduction_pct": 22.22222222222222
+        "emoji_response": "When the sun sets, the evening starts.",
+        "emoji_tokens": 9,
+        "reduction": 0,
+        "reduction_pct": 0.0
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Sunset → evening.",
-        "emoji_tokens": 5,
-        "reduction": 4,
-        "reduction_pct": 44.44444444444444
+        "emoji_response": "Sunset → evening. 🌇",
+        "emoji_tokens": 8,
+        "reduction": 1,
+        "reduction_pct": 11.11111111111111
       }
     }
   },
@@ -486,16 +486,16 @@
     "original_tokens": 93,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Verb = action word ⚙️. Examples: swim, hike, bike, skate, skydiv. Can be single or combo words. Any living thing can perform. Eg dog bike ride with human pedaling. Verb use ≠ limited to humans; applies to all living things.",
-        "emoji_tokens": 57,
-        "reduction": 36,
-        "reduction_pct": 38.70967741935484
+        "emoji_response": "A verb is an action word that describes an activity. 📌 Examples: swimming, hiking, biking, roller skating, skydiving. All these single & combo word examples tied to an activity any living thing can do. E.g., a 🐶 can bike ride with a 👤 when the 👤 pedals the bike 🚴. Verb use not limited to humans only but applies to all living things.",
+        "emoji_tokens": 85,
+        "reduction": 8,
+        "reduction_pct": 8.60215053763441
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "A verb is an action word describing activity. Examples: swimming, hiking, biking, roller skating, skydiving. All are activities any living thing can do. A dog can bike ride with a human pedaling. Verbs apply to all living things, not just humans.",
-        "emoji_tokens": 56,
-        "reduction": 37,
-        "reduction_pct": 39.784946236559136
+        "emoji_response": "A verb = action word describing activity. Ex: swimming, hiking, biking, roller skating, skydiving. All are activities any living thing can do. E.g., a dog can bike ride w/ human when human pedals. Verbs apply to all living things, not just humans.",
+        "emoji_tokens": 59,
+        "reduction": 34,
+        "reduction_pct": 36.55913978494624
       }
     }
   },
@@ -506,13 +506,13 @@
     "original_tokens": 95,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Volkswagen Group owns Lamborghini via Audi.  \nHuracan LP 620-2 ST EVO, Huracan LP 620-2 ST EVO2, Huracan ST GT2, Huracan GT3, Huracan GT3 Evo, Huracan GT3 Evo 2",
-        "emoji_tokens": 64,
-        "reduction": 31,
-        "reduction_pct": 32.631578947368425
+        "emoji_response": "Vokswagen Group owns Lamborghini via sub Audi. Lamborghini produced 🏎️ Huracán models: • LP 620‑2 Super Trofeo 🏁 EVO • LP 620‑2 Super Trofeo 🏁 EVO2 • Super Trofeo 🏁 GT2 • GT3 • GT3 Evo • GT3 Evo 2",
+        "emoji_tokens": 98,
+        "reduction": -3,
+        "reduction_pct": -3.1578947368421053
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Volkswagen Group owns Lamborghini through subsidiary Audi.\n\nHuracan motorsport models:\n- Huracán LP 620-2 Super Trofeo EVO\n- Huracán LP 620-2 Super Trofeo EVO2\n- Huracán Super Trofeo GT2\n- Huracán GT3\n- Huracán GT3 Evo\n- Huracán GT3 Evo 2",
+        "emoji_response": "Volkswagen Group owns Lamborghini via subsidiary Audi.\n\nHuracan motorsport models:\n- Huracán LP 620-2 Super Trofeo EVO\n- Huracán LP 620-2 Super Trofeo EVO2\n- Huracán Super Trofeo GT2\n- Huracán GT3\n- Huracán GT3 Evo\n- Huracán GT3 Evo 2",
         "emoji_tokens": 86,
         "reduction": 9,
         "reduction_pct": 9.473684210526317
@@ -526,16 +526,16 @@
     "original_tokens": 18,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Useful for transport: train, plane, bike, scooter.",
+        "emoji_response": "Useful transport objs: train, plane, bicycle, scooter.",
         "emoji_tokens": 13,
         "reduction": 5,
         "reduction_pct": 27.77777777777778
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Train, plane, bike, scooter.",
-        "emoji_tokens": 8,
-        "reduction": 10,
-        "reduction_pct": 55.55555555555556
+        "emoji_response": "The useful objects for transportation: 🚆, ✈️, 🚲, 🛴.",
+        "emoji_tokens": 22,
+        "reduction": -4,
+        "reduction_pct": -22.22222222222222
       }
     }
   },
@@ -552,7 +552,7 @@
         "reduction_pct": 0.0
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Zurna is woodwind, Panduri is string.",
+        "emoji_response": "Zurna = woodwind, Panduri = string.",
         "emoji_tokens": 12,
         "reduction": 0,
         "reduction_pct": 0.0
@@ -572,10 +572,10 @@
         "reduction_pct": 0.0
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Avg lifespan of Golden Retriever: 12–13 yrs.",
-        "emoji_tokens": 14,
-        "reduction": 3,
-        "reduction_pct": 17.647058823529413
+        "emoji_response": "Avg lifespan of 🐾 Golden Retriever: 12–13 yrs.",
+        "emoji_tokens": 17,
+        "reduction": 0,
+        "reduction_pct": 0.0
       }
     }
   },
@@ -586,16 +586,16 @@
     "original_tokens": 14,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "William I of Netherlands became king of Holland 1806.",
-        "emoji_tokens": 12,
-        "reduction": 2,
-        "reduction_pct": 14.285714285714285
-      },
-      "qwen/qwen3-32b": {
         "emoji_response": "William I of the Netherlands became king of Holland in 1806.",
         "emoji_tokens": 14,
         "reduction": 0,
         "reduction_pct": 0.0
+      },
+      "qwen/qwen3-32b": {
+        "emoji_response": "William I of the Netherlands became king of 🇳🇱 in 1806.",
+        "emoji_tokens": 19,
+        "reduction": -5,
+        "reduction_pct": -35.714285714285715
       }
     }
   },
@@ -606,16 +606,16 @@
     "original_tokens": 139,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Playstation vs Xbox: both similar in graphics/perf; Sony slightly ahead but difference minimal. Library: Xbox → Halo, others; PS → God of War, GT. Choice depends on exclusive titles you prefer.",
+        "emoji_response": "🎮 vs 🎮: both similar in 🔧; Sony slightly ahead but difference minimal. 📚: Xbox = Halo, PS = God of War & GT. Choice depends on preferred titles.",
         "emoji_tokens": 43,
         "reduction": 96,
         "reduction_pct": 69.06474820143885
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Playstation & Xbox are competing consoles; \"best\" depends on gamer preferences. Graphics/perf are comparable, Sony leads technically, but most won’t notice. Both have exclusive titles: Xbox has Halo, PS has God of War & Gran Turismo. Choice depends on preferred games.",
-        "emoji_tokens": 57,
-        "reduction": 82,
-        "reduction_pct": 58.992805755395686
+        "emoji_response": "Play & Xbox are competing consoles; \"best\" depends on gamer preferences. Graphics/perf: 🎮 Sony leads slightly, but most won’t notice. Game library: Both have exclusive titles. Xbox: 🎮 Halo. Play: 🎮 God of War, Gran Turismo. Choice depends on preferred games.",
+        "emoji_tokens": 66,
+        "reduction": 73,
+        "reduction_pct": 52.51798561151079
       }
     }
   },
@@ -646,16 +646,16 @@
     "original_tokens": 84,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Syd Barrett left Pink Floyd due to drug addiction & health issues. Despite multiple chances, he couldn't keep up, so the band asked him to leave.",
-        "emoji_tokens": 32,
-        "reduction": 52,
-        "reduction_pct": 61.904761904761905
+        "emoji_response": "Syd Barrett, key member of Pink Floyd, used drugs heavily 🚬 & health issues 🏥. After repeated attempts, he couldn't perform ❌. Band asked him to leave 🚪. Main reason: health & addiction.",
+        "emoji_tokens": 50,
+        "reduction": 34,
+        "reduction_pct": 40.476190476190474
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Syd Barrett was a key Pink Floyd member who heavily used drugs. Over time, he couldn't perform with the band. Despite multiple chances, he couldn't keep up. Eventually, the band asked him to leave due to health issues & drug addiction.",
-        "emoji_tokens": 51,
-        "reduction": 33,
-        "reduction_pct": 39.285714285714285
+        "emoji_response": "Syd Barrett was a main Pink Floyd member. He used drugs heavily and couldn't perform. Despite chances, he couldn't keep up. Eventually, he was asked to leave. Main reason: health issues & drug addiction.",
+        "emoji_tokens": 45,
+        "reduction": 39,
+        "reduction_pct": 46.42857142857143
       }
     }
   },
@@ -666,16 +666,16 @@
     "original_tokens": 194,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "REST API = architectural style for network APIs. Uses JSON over HTTP. HTTP gives infra, HTTPS sec, URLs route. JSON simple, stable. Binary like protobuf for high perf. CRUD: Create, Retrieve, Update, Delete mapped to POST, GET, PUT/PATCH, DELETE; resources via URLs.",
-        "emoji_tokens": 61,
-        "reduction": 133,
-        "reduction_pct": 68.55670103092784
+        "emoji_response": "REST API 📡 is an architectural style for network APIs, usually JSON over HTTP. HTTP ⚡ powers it, reducing complexity. JSON 📦 is stable, but binary like protobuf can be used. CRUD ops ↔ POST, GET, PUT/PATCH, DELETE on URLs.",
+        "emoji_tokens": 58,
+        "reduction": 136,
+        "reduction_pct": 70.10309278350515
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "REST API is an architectural style for network APIs, using JSON over HTTP. It leverages HTTP infrastructure, reducing complexity & costs via HTTPS for security and URLs for routing. JSON is simple, stable, and intuitive, offering ease of use. For performance, binary formats like protobuf may be used. REST APIs are often CRUD-based, mapping to HTTP methods (POST, GET, PUT/PATCH, DELETE) via URLs.",
-        "emoji_tokens": 84,
-        "reduction": 110,
-        "reduction_pct": 56.70103092783505
+        "emoji_response": "REST API is an architectural style for building network APIs. Most use JSON over HTTP. REST APIs are popular due to their simplicity and use of standard web protocols.\n\nHTTP is foundational and widely used. REST APIs leverage HTTP to use existing infrastructure, reducing complexity and costs. Examples include HTTPS for security and URLs for routing.\n\nJSON is simple, stable, and intuitive, offering ease of use. For performance, binary formats like protobuf or thrift can be used.\n\nREST APIs often follow CRUD (Create, Retrieve, Update, Delete) mapped to HTTP methods: POST, GET, PUT/PATCH, DELETE. Resources are identified via URLs.",
+        "emoji_tokens": 125,
+        "reduction": 69,
+        "reduction_pct": 35.56701030927835
       }
     }
   },
@@ -686,16 +686,16 @@
     "original_tokens": 179,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Underwriting (UW) = banks, insurers, investment houses guarantee payment for loss & take risk. Used in insurance, public securities, bank lending. Underwriter = sells min. securities for commission. Term from Lloyd's: backers write names under risk slip for premium.",
-        "emoji_tokens": 55,
-        "reduction": 124,
-        "reduction_pct": 69.27374301675978
+        "emoji_response": "Underwriting (UW) = 🏦, 🏥, 🏢 guarantee payment for loss, accept ⚖️. Used in 🏥, 📈, 💰. Underwriter sells min securities for commission. Term from Lloyd's London: backers write names under risk slip for 💵.",
+        "emoji_tokens": 66,
+        "reduction": 113,
+        "reduction_pct": 63.128491620111724
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Underwriting (UW) is a financial service where institutions (banks, insurers, etc.) guarantee payment for losses & accept related risks. It applies to insurance, securities issuance, & lending. The underwriter agrees to sell a min. # of securities for a fee. The term comes from Lloyd's of London, where risk-takers signed under risk info on Lloyd's slips to take on voyage risks for a premium.",
-        "emoji_tokens": 85,
-        "reduction": 94,
-        "reduction_pct": 52.513966480446925
+        "emoji_response": "Underwriting (UW) is a financial service where institutions like banks, insurers, or investment firms guarantee payment for losses and take on the risk in exchange. It applies to insurance, public securities offerings, loans, etc. The underwriter agrees to sell a minimum of securities for commission. The term comes from Lloyd's of London, where backers signed under risk info on slips to accept risk for a premium.",
+        "emoji_tokens": 82,
+        "reduction": 97,
+        "reduction_pct": 54.18994413407822
       }
     }
   },
@@ -706,16 +706,16 @@
     "original_tokens": 113,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "- Great coffee: fresh local roast or top roaster\n- High‑end gear: grinders, brewers, espresso machine + skilled baristas\n- Roast & brew options: med, dark, drip, pour‑over\n- Food: pastries, croissants, etc. to pair\n- Seating: plenty + power outlets near seats 🪑🔌",
-        "emoji_tokens": 78,
-        "reduction": 35,
-        "reduction_pct": 30.973451327433626
+        "emoji_response": "Good coffee shop traits: ☕️ fresh roasts, top grinders & espresso, skilled baristas. Roast & brew options: medium, dark, drip, pour‑over. Menu: 🍰 pastries, croissants. Seating: 🪑 ample, power outlets near seats.",
+        "emoji_tokens": 62,
+        "reduction": 51,
+        "reduction_pct": 45.13274336283185
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Good coffee shops have:  \n- Great coffee (fresh local or quality roaster)  \n- High-end grinders, brewers, espresso machines & skilled baristas  \n- Varied roasts (med, dark) & brew methods (drip, pour-over)  \n- Cafe fare (pastries, croissants)  \n- Ample seating w/ power outlets",
-        "emoji_tokens": 74,
-        "reduction": 39,
-        "reduction_pct": 34.51327433628318
+        "emoji_response": "Good coffee shops have:  \n- ✅ Great ☕ (freshly roasted locally or from quality roasters)  \n- ✅ High-end grinders, brewers, & espresso machines + trained baristas  \n- ✅ Multiple ☕ roasts (med, dark) & brew methods (drip, pour-over)  \n- ✅ Cafe food like pastries & croissants  \n- ✅ Enough seating + power outlets nearby",
+        "emoji_tokens": 88,
+        "reduction": 25,
+        "reduction_pct": 22.123893805309734
       }
     }
   },
@@ -726,16 +726,16 @@
     "original_tokens": 82,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Linkedin: social platform for biz pros to create profiles & network. Used for networking, career dev, jobseekers. 900M users in 200+ countries. Features: post 📄, 📅, 👥, 📝, 💼, 📸, 🎥, etc.",
-        "emoji_tokens": 66,
-        "reduction": 16,
-        "reduction_pct": 19.51219512195122
+        "emoji_response": "Linkedin = social platform for biz pros to create profiles & network. Used for networking, career dev, & jobseekers to find jobs. 900M users in 🌍 200+ countries. Features: 📄, 🎉, 👥, 📝, 💼, 🖼️, 🎥, etc.",
+        "emoji_tokens": 73,
+        "reduction": 9,
+        "reduction_pct": 10.975609756097562
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "LinkedIn is a social platform for professionals to create profiles, network, and advance careers. Used for job searches, resume posting, event organization, group joining, article writing, job postings, and media sharing. Has >900M users across 200+ countries.",
-        "emoji_tokens": 52,
-        "reduction": 30,
-        "reduction_pct": 36.58536585365854
+        "emoji_response": "LinkedIn: Pro networking platform for career growth, job hunting, and business connections. Over 900M+ users 🌍. Post resumes 📄, join groups 👥, publish jobs 📢, share content 📷/📹, and more.",
+        "emoji_tokens": 56,
+        "reduction": 26,
+        "reduction_pct": 31.70731707317073
       }
     }
   },
@@ -766,13 +766,13 @@
     "original_tokens": 15,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Spark is open source; anyone can contribute.",
-        "emoji_tokens": 9,
-        "reduction": 6,
-        "reduction_pct": 40.0
+        "emoji_response": "Yes, Spark is an open source project & anyone can contribute to it.",
+        "emoji_tokens": 15,
+        "reduction": 0,
+        "reduction_pct": 0.0
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Yes, Spark is open-source; all may contribute.",
+        "emoji_response": "Yes, Spark is open-source; anyone can contribute.",
         "emoji_tokens": 11,
         "reduction": 4,
         "reduction_pct": 26.666666666666668
@@ -786,16 +786,16 @@
     "original_tokens": 335,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "The Lumières = Enlightenment, a 17th‑century Euro‑cultural/philosophical movement. Key figures: Spinoza, Hume, Locke, Gibbon, Voltaire, Rousseau, Diderot, Bayle, Newton. Influenced by Sci. Revolution & Italian Renaissance (Galileo). Aimed to triumph reason over faith, bourgeois over nobility. Impacted US Declaration & French Revolution. 🌍📚✨",
-        "emoji_tokens": 96,
-        "reduction": 239,
-        "reduction_pct": 71.34328358208955
+        "emoji_response": "The Lumières (lit. “Lights”) were a 17th‑century European cultural & intellectual movement 🌍, featuring thinkers like Spinoza, Hume, Locke, Gibbon, Voltaire, Rousseau, Diderot, Bayle & Newton. Influenced by the scientific revolution & Italian Renaissance (Galileo) 🔬, it became the Age of Enlightenment (Siècle des Lumières) ✨. Members saw themselves as a progressive elite, opposing religious & political persecution, and redefining knowledge to fit their ethics & aesthetics. Their ideas shaped the American Declaration of Independence & French Revolution, promoting reason over faith and the bourgeois over nobility & clergy.",
+        "emoji_tokens": 142,
+        "reduction": 193,
+        "reduction_pct": 57.611940298507456
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "The Lumières (The Lights) was a cultural, philosophical, & intellectual movement from late 17th c. Europe, led by thinkers like Spinoza, Locke, Voltaire, & Rousseau. Influenced by the sci rev & Renaissance (Galileo), it promoted reason over faith, & bourgeois over nobility. Key in the Am Decl of Indep & French Rev. In France, \"enlightenment\" meant inner reason; elsewhere, it was seen as external.",
-        "emoji_tokens": 99,
-        "reduction": 236,
-        "reduction_pct": 70.44776119402985
+        "emoji_response": "The Lumières (French for \"The Lights\") was a cultural, philosophical, & intellectual movement in late 17th/18th-century Europe 🌍. Key thinkers included Spinoza, Locke, Voltaire, Rousseau, & Diderot 🧠. It was influenced by the Scientific Revolution 🧪 (Galileo, Newton) and linked to the Renaissance 🎨. The movement opposed religion, superstition, and tyranny ⚖️, promoting reason, ethics, and bourgeois values. It shaped the American Declaration of Independence 🇺🇸 and French Revolution 🇫🇷. Though rooted in Europe, its ideals spread globally 🌐. In France, \"enlightenment\" meant inner reason 🔦; elsewhere, it often meant external guidance.",
+        "emoji_tokens": 164,
+        "reduction": 171,
+        "reduction_pct": 51.04477611940299
       }
     }
   },
@@ -806,16 +806,16 @@
     "original_tokens": 277,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Slavery reparations: racial inequalities persist post‑Jim Crow; UN 2016 cites white‑supremacy ideology harming cohesion; slavery linked to mass inc., 💸, 🩺. Commission to Study & Develop Reparation Proposals for African‑Americans Act reviews impact. Some U.S. cities enacted reparations. Costs: $1.4T, $4.7T, $5.7T, $14.2T, $17.1T to restore black community to pre‑slavery econ pos.",
-        "emoji_tokens": 113,
-        "reduction": 164,
-        "reduction_pct": 59.205776173285194
+        "emoji_response": "Arguments for reparations: racial inequality persists post‑Jim Crow; UN 2016 report cites white‑supremacy ideology harming cohesion; slavery linked to mass incarceration, poverty, ills. Reparation proposals appear in annual Congressional submissions & city programs. Cost estimates range: $1.4 T, $4.7 T, $5.7 T, $14.2 T, $17.1 T to restore black economic position.",
+        "emoji_tokens": 103,
+        "reduction": 174,
+        "reduction_pct": 62.8158844765343
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Racial inequalities persist in the US, affecting African Americans’ civil, political, economic, social & cultural rights. A 2016 UN report noted white supremacy hinders social cohesion. Slavery is linked to mass incarceration, poverty & other issues. The \"Reparation Proposals Act\" acknowledges slavery’s impact. Cities have enacted reparations. Cost estimates range from $1.4T to $17.1T to restore economic equity.",
-        "emoji_tokens": 89,
-        "reduction": 188,
-        "reduction_pct": 67.87003610108303
+        "emoji_response": "Despite progress post–Jim Crow & civil rights gains, racial inequalities persist in the US, harming African Americans’ civil, political, economic, social & cultural rights. A 2016 UN report noted white supremacy hinders social cohesion, & linked slavery to mass incarceration & poverty. The \"Reparation Proposals Act\" acknowledges slavery’s ongoing impact, & some US cities have enacted reparations. Cost estimates range from $1.4T to $17.1T to restore economic equity.",
+        "emoji_tokens": 99,
+        "reduction": 178,
+        "reduction_pct": 64.25992779783394
       }
     }
   },
@@ -826,16 +826,16 @@
     "original_tokens": 108,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "No one knows exact date. Earliest evidence: pottery wheel in Mesopotamia ~7k yrs ago (Neolithic). Chariot wheels found in Sumer ~3000 BC. Wheel = key invention for pottery, transport, & machinery.",
-        "emoji_tokens": 53,
-        "reduction": 55,
-        "reduction_pct": 50.92592592592593
+        "emoji_response": "Nobody knows when 🛞 first made. Evidence shows it first used for 🎨 in Mesopotamia ≈7k yrs ago, Neolithic. Later for 🏇. Chariot wheels found in Sumer ≈3000 BC. 🛞 is key invention, useful for 🎨, transport, & machines.",
+        "emoji_tokens": 73,
+        "reduction": 35,
+        "reduction_pct": 32.407407407407405
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "No one knows when the wheel was first made. Archaeological evidence shows it was first used for pottery in Mesopotamia ~7,000 years ago (Neolithic). Later used for chariots; chariot wheels found in Sumer as early as 3000 BC. The wheel is one of humanity’s most important inventions, vital for pottery, land travel, and machinery.",
-        "emoji_tokens": 78,
-        "reduction": 30,
-        "reduction_pct": 27.77777777777778
+        "emoji_response": "No one knows when the wheel was first made. 🏺 wheels found in Mesopotamia ~7,000 yrs ago (Neolithic). Later used in 🛒 chariots, with wheels in Sumer by 3000 BC. ⚙️ is key invention for pottery, travel 🚗, and machinery.",
+        "emoji_tokens": 69,
+        "reduction": 39,
+        "reduction_pct": 36.11111111111111
       }
     }
   },
@@ -846,16 +846,16 @@
     "original_tokens": 398,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Actress 1: \"Inception? 🔥\"\n\nActor 2: \"Yes! Mind‑blown. What did u think?\"\n\nActress 1: \"Confused at first, but hooked. Needed to know every detail.\"\n\nActor 2: \"Same. Must pay attention or get lost.\"\n\nActress 1: \"Time & reality tricks were 🔥. Never seen that before.\"\n\nActor 2: \"Dream‑implant concept = mind‑boggle. Execution was 🔝.\"\n\nActress 1: \"Cast stellar. DiCaprio as always, Page in a new role.\"\n\nActor 2: \"Action intense. Zero‑gravity hallway fight = insane.\"\n\nActress 1: \"Edge‑of‑seat. Ending… still ambiguous.\"\n\nActor 2: \"Leaves many questions. That's why it's great.\"\n\nActress 1: \"Love films that challenge & leave you wanting more. Inception did that.\"\n\nActor 2: \"Agreed. All‑time fave. Can watch 100× & still find new stuff.\"\n\nActress 1: \"Same. Sticks with you long after it's over.\"",
-        "emoji_tokens": 251,
-        "reduction": 147,
-        "reduction_pct": 36.93467336683417
+        "emoji_response": "Actress 1: \"Oh my god, have you seen 🎬 Inception?\"  \nActor 2: \"Yes! That 🎬 blew my mind. What did you think?\"  \nActress 1: \"Honestly, I was so confused for most of it. But it was so interesting, I couldn't look away. I had to know what was going on.\"  \nActor 2: \"Exactly. It's one of those 🎬 you have to pay attention to every detail or you'll get lost.\"  \nActress 1: \"Absolutely. And the way they played with ⏱️ & 🌍 was so cool. I don't think I've ever seen a 🎬 like that before.\"  \nActor 2: \"Yeah, the concept of entering 💤 to implant an idea was mind‑boggling. And the execution was so well done.\"  \nActress 1: \"It was. And the cast was amazing too. Leonardo DiCaprio was incredible as usual, and I loved seeing Ellen Page in a different type of role.\"  \nActor 2: \"Definitely. And the action scenes were so intense. The 🚶‍♂️🪐 hallway fight was insane.\"  \nActress 1: \"Oh my god, yes. I was 😬 for that one. And the 🎞️…I still can't decide what it means.\"  \nActor 2: \"I know, right? It's one of those 🎬 that leaves you with so many ❓. But that's part of what makes it 🌟.\"  \nActress 1: \"Exactly. I love when 🎬 challenge me to think and leave me wanting more. Inception definitely did that.\"  \nActor 2: \"Agreed. It's definitely one of my 🏆. I could watch it a hundred times and still discover something new.\"  \nActress 1: \"Same here. It's just one of those 🎬 that sticks with you long after it's over.\"",
+        "emoji_tokens": 440,
+        "reduction": -42,
+        "reduction_pct": -10.552763819095476
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "A1: \"Oh my god, have you seen *Inception*?\"  \nA2: \"Yes! That movie blew my mind. What’d you think?\"  \nA1: \"Honestly, I was confused most of it. But too interesting to look away.\"  \nA2: \"Same. Miss one detail, you’re lost.\"  \nA1: \"Agreed. Time & reality twists were cool. Never seen anything like it.\"  \nA2: \"Dream-planting concept was mind-blowing. Execution flawless.\"  \nA1: \"Agreed. Cast was stellar. DiCaprio was great. Loved Ellen Page’s role.\"  \nA2: \"Zero-G hallway fight? Insane.\"  \nA1: \"Yes! Edge-of-seat moment. Ending? Still clueless.\"  \nA2: \"Right? Leaves you with so many questions. Part of its greatness.\"  \nA1: \"Love when a movie makes you think & crave more. *Inception* did that.\"  \nA2: \"Agreed. One of my faves. Watch it 100x, still find new stuff.\"  \nA1: \"Same. Sticks with you forever.\"",
-        "emoji_tokens": 245,
-        "reduction": 153,
-        "reduction_pct": 38.44221105527638
+        "emoji_response": "A1: \"OMG, seen *Inception*?\"  \nA2: \"Yes! 🤯. Thoughts?\"  \nA1: \"Confused most of it, but 🤍 it. Had to know what was up.\"  \nA2: \"Same. Miss 1 detail & you’re lost.\"  \nA1: \"Time & reality twists 🔥. Never seen anything like it.\"  \nA2: \"Dream hacking idea 🤯. Execution was 🔥.\"  \nA1: \"Cast was 🔥. DiCaprio slaying, Ellen Page in a new role.\"  \nA2: \"Zero-g hallway fight 🤸♂️💥. Edge-of-seat stuff.\"  \nA1: \"Ending? Still not sure. 😵\"  \nA2: \"Leaves you with so many questions. That’s the magic.\"  \nA1: \"Loves the challenge. *Inception* = mind blown.\"  \nA2: \"100% fave. Watched it 100x & still find new stuff.\"  \nA1: \"Same. Sticks with you forever.\"",
+        "emoji_tokens": 232,
+        "reduction": 166,
+        "reduction_pct": 41.70854271356784
       }
     }
   },
@@ -866,16 +866,16 @@
     "original_tokens": 186,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Recent research shows T. rex & other theropods likely had lips. A 2023 study of a 500‑day‑old T. rex tooth showed no wear, unlike alligators/crocodiles that lack lips and wear teeth more. This supports the lip hypothesis.",
-        "emoji_tokens": 57,
-        "reduction": 129,
-        "reduction_pct": 69.35483870967742
+        "emoji_response": "🐉 had lips? Recent research says dinos may not have exposed teeth; T. rex likely had lips. 2023 study by Dr Mark Witton (Portsmouth) shows a 500‑day‑old T. rex tooth with no wear, matching theropod teeth. Alligators & crocs lack lips & show more wear, so evidence points to theropods, including T. rex, having lips. If dinos had no lips, we’d see more enamel wear like crocs.",
+        "emoji_tokens": 109,
+        "reduction": 77,
+        "reduction_pct": 41.39784946236559
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Recent research suggests the popular belief that dinosaurs had exposed teeth may be incorrect. Current hypothesis: Tyrannosaurus rex had lips. A 2023 study by Dr. Mark Witton (Univ. of Portsmouth) said movie depictions (e.g., Jurassic Park) are outdated. The study examined a large T. rex tooth with no significant wear after 500+ days in the mouth—consistent with theropod teeth. Contrasting alligators/crocs (no lips, more fragile teeth), the evidence points to theropods, including T. rex, having lips. If dinosaurs lacked lips, tooth wear would match modern crocs, but it doesn’t.",
-        "emoji_tokens": 136,
-        "reduction": 50,
-        "reduction_pct": 26.881720430107524
+        "emoji_response": "Recent research suggests the popular view of dinosaurs with exposed teeth may be wrong; current theory says T. rex had lips. A 2023 study by Dr. Mark Witton said movie depictions (e.g., Jurassic Park) are outdated. The study examined a large T. rex tooth with no significant wear after 500+ days in the mouth—consistent with findings in theropod teeth. Unlike alligators/crocs (no lips, more fragile teeth), the lack of enamel wear supports the idea that theropods, including T. rex, had lips. If they lacked lips, tooth wear would resemble modern crocs.",
+        "emoji_tokens": 128,
+        "reduction": 58,
+        "reduction_pct": 31.182795698924732
       }
     }
   },
@@ -886,16 +886,16 @@
     "original_tokens": 20,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "No, lilies toxic to cats if consumed; avoid in home with cats.",
-        "emoji_tokens": 16,
-        "reduction": 4,
-        "reduction_pct": 20.0
+        "emoji_response": "No, lilies 🐱☠️ if eaten. Keep away from home 🏠🐱.",
+        "emoji_tokens": 24,
+        "reduction": -4,
+        "reduction_pct": -20.0
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "No, lilies are toxic to cats & shouldn't be in homes with cats.",
-        "emoji_tokens": 17,
-        "reduction": 3,
-        "reduction_pct": 15.0
+        "emoji_response": "No, lilies toxic to 🐱 if eaten ☠️. Keep away from cats.",
+        "emoji_tokens": 20,
+        "reduction": 0,
+        "reduction_pct": 0.0
       }
     }
   },
@@ -906,16 +906,16 @@
     "original_tokens": 29,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Deepest phase where sunspots invisible = solar min",
-        "emoji_tokens": 11,
-        "reduction": 18,
-        "reduction_pct": 62.06896551724138
+        "emoji_response": "Known as the very deepest period when 🌑. Deepest period links to solar extremely min.",
+        "emoji_tokens": 20,
+        "reduction": 9,
+        "reduction_pct": 31.03448275862069
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Sunshine Recession = deepest period w/ few/no sunspots, part of solar minimum.",
-        "emoji_tokens": 19,
-        "reduction": 10,
-        "reduction_pct": 34.48275862068966
+        "emoji_response": "Sunshine Recession = deepest period of solar minimum, when ☀️ spots are nearly invisible.",
+        "emoji_tokens": 20,
+        "reduction": 9,
+        "reduction_pct": 31.03448275862069
       }
     }
   },
@@ -926,16 +926,16 @@
     "original_tokens": 11,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Netherlands uses euro.",
-        "emoji_tokens": 5,
-        "reduction": 6,
-        "reduction_pct": 54.54545454545454
+        "emoji_response": "Netherlands currency: euro.",
+        "emoji_tokens": 6,
+        "reduction": 5,
+        "reduction_pct": 45.45454545454545
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "The currency in the Netherlands is the euro.",
-        "emoji_tokens": 9,
-        "reduction": 2,
-        "reduction_pct": 18.181818181818183
+        "emoji_response": "The currency in the Netherlands is €.",
+        "emoji_tokens": 8,
+        "reduction": 3,
+        "reduction_pct": 27.27272727272727
       }
     }
   },
@@ -946,16 +946,16 @@
     "original_tokens": 21,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Dexter - exciting to watch, best TV series 🌍",
-        "emoji_tokens": 13,
-        "reduction": 8,
-        "reduction_pct": 38.095238095238095
+        "emoji_response": "Dexter- 🎉 Dexter is 🔥 to watch, should be 🌟 TV series worldwide for all.",
+        "emoji_tokens": 24,
+        "reduction": -3,
+        "reduction_pct": -14.285714285714285
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Dexter – so thrilling it's the best TV series.",
-        "emoji_tokens": 12,
-        "reduction": 9,
-        "reduction_pct": 42.857142857142854
+        "emoji_response": "Dexter – so exciting, should be 🏆 best TV series.",
+        "emoji_tokens": 15,
+        "reduction": 6,
+        "reduction_pct": 28.57142857142857
       }
     }
   },
@@ -966,16 +966,16 @@
     "original_tokens": 15,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "First to record Needles & Pins was DeShannon.",
-        "emoji_tokens": 12,
-        "reduction": 3,
-        "reduction_pct": 20.0
+        "emoji_response": "First artist to record Needles & Pins was DeShannon.",
+        "emoji_tokens": 13,
+        "reduction": 2,
+        "reduction_pct": 13.333333333333334
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "DeShannon first recorded \"Needles and Pins.\"",
-        "emoji_tokens": 11,
-        "reduction": 4,
-        "reduction_pct": 26.666666666666668
+        "emoji_response": "First to record \"Needles and Pins\" was DeShannon.",
+        "emoji_tokens": 14,
+        "reduction": 1,
+        "reduction_pct": 6.666666666666667
       }
     }
   },
@@ -986,16 +986,16 @@
     "original_tokens": 97,
     "models": {
       "openai/gpt-oss-20b": {
-        "emoji_response": "Min Harness: gear loops sewn on  \nLW Harness: leg loops removable  \nBW Harness: padded waist & leg loops  \nFB Harness: for kids with small pelvises or inversion risk  \nCh Harness: used with sit harness  \nCav Harness: ultra durable, multi‑attach pts  \nCany Harness: seat protector for rappeling",
-        "emoji_tokens": 69,
-        "reduction": 28,
-        "reduction_pct": 28.865979381443296
+        "emoji_response": "Minimalistic Harness: gear loops sewn on  \nLightweight Harness: removable leg loops  \nBig Wall Harness: padded waist belts & leg loops  \nFull Body Harness: for kids or inversion risk  \nChest Harness: used with sit harness  \nCaving Harness: ultra‑durable material, many attachment points  \nCanyon Harness: built‑in seat protector for rappelling 🚀🪂",
+        "emoji_tokens": 81,
+        "reduction": 16,
+        "reduction_pct": 16.49484536082474
       },
       "qwen/qwen3-32b": {
-        "emoji_response": "Minimalist: gear loops sewn-on  \nLightweight: removable leg loops  \nBig Wall: padded waist & leg loops  \nFull Body: for small pelvises or inversion risk  \nChest: used w/ sit harness  \nCaving: ultra-durable, multi-attach  \nCanyon: built-in seat protector for rappel",
-        "emoji_tokens": 68,
-        "reduction": 29,
-        "reduction_pct": 29.896907216494846
+        "emoji_response": "Minimalist: gear loops sewn-on  \nLightweight: remov. leg loops  \nBig Wall: padded waist & leg loops  \nFull Body: for kids/small pelvis, inversion risk  \nChest: used w/ sit harness  \nCaving: ultra-dur. + multi-attach  \nCanyon: built-in seat protector for rappel 🪂",
+        "emoji_tokens": 74,
+        "reduction": 23,
+        "reduction_pct": 23.711340206185564
       }
     }
   }
